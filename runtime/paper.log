@@ -31,3 +31,7 @@
 2026-12-28T17:59:22Z BUY PAPER MEOWZILLA tier=B MOMENTUM seat=SNIPER leverage=x1 notional=11.00 EUR size=11.00 EUR (0.1992 SOL) px=$0.0025115305 slip=26.07bps fee=0.0276 EUR
 2026-12-28T18:00:22Z paper_trader V4 Expert demarre pid=13188 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
 2026-12-28T18:11:35Z SELL PAPER MEOWZILLA seat=EXIT reason=TIME_STOP leg=+0.1424 EUR total=+0.1148 EUR (+1.55%) slip=26.06bps fee=0.0276 EUR
+2026-12-28T18:51:37Z paper_trader V4 Expert demarre pid=23064 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T18:51:43Z BUY PAPER WAGMI tier=A+ RUNNER seat=SNIPER leverage=x10 notional=160.20 EUR size=16.02 EUR (0.2902 SOL) px=$8.6432059e-05 slip=120.85bps fee=0.2760 EUR
+2026-12-28T18:55:50Z PARTIAL_TP1_40 WAGMI realised=+9.5585 EUR (+15.35%) slip=60.2bps fee=0.2755 EUR remaining=9.61 EUR
+2026-12-28T19:06:55Z SELL PAPER WAGMI seat=EXIT reason=TP1_BE_STOP leg=-1.8197 EUR total=+7.4628 EUR (-1.61%) slip=82.37bps fee=0.2757 EUR
