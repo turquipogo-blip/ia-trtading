@@ -15,3 +15,16 @@
 2026-12-28T13:16:24Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
 2026-12-28T13:16:28Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
 2026-12-28T13:16:29Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T14:09:57Z paper_trader V4 Expert demarre pid=28256 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T14:10:21Z MARKET REGIME -> DEFENSIVE (SOL 15m=n/a, 60m=-14.31%)
+2026-12-28T14:10:36Z MARKET REGIME -> NORMAL (SOL 15m=n/a, 60m=+0.29%)
+2026-12-28T14:10:41Z MARKET REGIME -> DEFENSIVE (SOL 15m=n/a, 60m=-14.36%)
+2026-12-28T14:10:56Z MARKET REGIME -> NORMAL (SOL 15m=n/a, 60m=+0.29%)
+2026-12-28T14:11:45Z BUY PAPER SI tier=A+ RUNNER seat=SNIPER leverage=x20 notional=304.00 EUR size=15.20 EUR (0.2753 SOL) px=$0.00012886062 slip=170.53bps fee=0.5521 EUR
+2026-12-28T17:23:58Z paper_trader V4 Expert demarre pid=26812 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T17:23:59Z PARTIAL_TP1_40 SI realised=+28.5997 EUR (+23.97%) slip=65.04bps fee=0.5532 EUR remaining=9.12 EUR
+2026-12-28T17:26:23Z BUY PAPER Trump tier=A+ RUNNER seat=SNIPER leverage=x20 notional=497.20 EUR size=24.86 EUR (0.4497 SOL) px=$0.00013965393 slip=246.07bps fee=0.5528 EUR
+2026-12-28T17:27:30Z PARTIAL_TP1_40 Trump realised=+18.2174 EUR (+9.44%) slip=107.79bps fee=0.5532 EUR remaining=14.92 EUR
+2026-12-28T17:28:31Z SELL PAPER SI seat=EXIT reason=TP1_BE_STOP leg=-3.3081 EUR total=+24.7395 EUR (-1.51%) slip=92.58bps fee=0.5528 EUR
+2026-12-28T17:29:41Z SELL PAPER Trump seat=EXIT reason=TP1_BE_STOP leg=-10.8926 EUR total=+6.7720 EUR (-3.47%) slip=159.6bps fee=0.5527 EUR
+2026-12-28T17:39:36Z paper_trader V4 Expert demarre pid=20760 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
