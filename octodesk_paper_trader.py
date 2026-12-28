@@ -291,6 +291,10 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "tp1_pct": tp1_pct,
         "tp1_fraction": tp1_frac,
         "tp1_be_floor_pct": max(0.0, float(merged.get("tp1_be_floor_pct", 1.8))),
+        "pre_tp_trail_arm_pct": max(1.0, float(merged.get("pre_tp_trail_arm_pct", 4.0))),
+        "pre_tp_trail_distance_pct": max(0.5, float(merged.get("pre_tp_trail_distance_pct", 2.0))),
+        "post_tp1_trail_arm_pct": max(1.0, float(merged.get("post_tp1_trail_arm_pct", 5.0))),
+        "post_tp1_trail_distance_pct": max(0.5, float(merged.get("post_tp1_trail_distance_pct", 2.5))),
         "tp2_pct": max(tp1_pct + 2.0, float(merged.get("tp2_pct", 28.0))),
         "tp2_fraction": tp2_frac,
         "partial_tp_pct": tp1_pct,
@@ -760,10 +764,15 @@ def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, 
             return "MOONBAG_TRAIL"
         return None
 
-    # Stage 2 : Post-TP1 (60% restant) — vise TP2 @ +28% avec plancher BE @ +1.8%
+    # Stage 2 : Post-TP1 (60% restant). Le trailing protege le gain
+    # au lieu d'attendre passivement TP2 pendant un retournement.
     if pos.get("tp1_taken"):
         if raw_pnl_pct >= pcfg["tp2_pct"]:
             return "PARTIAL_TP2_35"
+        post_arm = float(pcfg.get("post_tp1_trail_arm_pct", 5.0))
+        post_dist = float(pcfg.get("post_tp1_trail_distance_pct", 2.5))
+        if peak_pnl_pct >= post_arm and (peak_pnl_pct - raw_pnl_pct) >= post_dist:
+            return "TP1_TRAIL_STOP"
         if raw_pnl_pct <= pcfg["tp1_be_floor_pct"]:
             return "TP1_BE_STOP"
         return None
@@ -771,6 +780,10 @@ def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, 
     # Stage 1 : Pre-TP1 (100% de la position)
     if raw_pnl_pct >= pcfg["tp1_pct"]:
         return "PARTIAL_TP1_40"
+    pre_arm = float(pcfg.get("pre_tp_trail_arm_pct", 4.0))
+    pre_dist = float(pcfg.get("pre_tp_trail_distance_pct", 2.0))
+    if peak_pnl_pct >= pre_arm and (peak_pnl_pct - raw_pnl_pct) >= pre_dist:
+        return "PEAK_TRAIL_STOP"
     if peak_pnl_pct >= pcfg["breakeven_arm_pct"] and raw_pnl_pct <= pcfg["breakeven_floor_pct"]:
         return "BREAKEVEN_STOP"
     if raw_pnl_pct <= pcfg["stop_loss_pct"]:
