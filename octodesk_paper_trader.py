@@ -734,7 +734,16 @@ def _settle_leveraged_exit(pos: dict, margin: float, fraction: float, exit_px: f
 
 
 def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, hold_min: float) -> str | None:
-    """Moteur de sortie asymetrique V4 Expert : 3 paliers (TP1 40% @ +10%, TP2 35% @ +28%, Moonbag 25%)."""
+    """Sorties V4 : les seuils de stratégie sont des % de marge, pas des % du sous-jacent.
+
+    À x20, +0,5 % sur le token représente environ +10 % sur la marge.
+    Cette conversion rend TP/SL atteignables avant le seuil de liquidation.
+    """
+    leverage = max(1.0, _position_leverage(pos))
+    strategy_pnl_pct = raw_pnl_pct * leverage
+    strategy_peak_pct = peak_pnl_pct * leverage
+
+    # La liquidation reste un dernier filet de sécurité, jamais un objectif de sortie.
     if is_liquidatable(pos):
         return "LIQUIDATED"
     if pos["entry_liquidity_usd"] > 0 and pos["current_liquidity_usd"] > 0:
@@ -742,35 +751,35 @@ def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, 
         if liq_drop >= pcfg["rug_liquidity_drop_pct"] / 100.0:
             return "RUG_ALERT"
 
-    # Stage 3 : Moonbag 25% restant (apres TP2) — pas de time-stop
+    # Stage 3 : Moonbag 25% restant — plancher et trailing exprimes en ROI de marge.
     if pos.get("tp2_taken"):
-        if raw_pnl_pct <= pcfg["moonbag_be_floor_pct"]:
+        if strategy_pnl_pct <= pcfg["moonbag_be_floor_pct"]:
             return "MOONBAG_BE"
         trail_dist = (
             pcfg["moonbag_trail_tight_pct"]
-            if peak_pnl_pct >= pcfg["moonbag_tight_arm_pct"]
+            if strategy_peak_pct >= pcfg["moonbag_tight_arm_pct"]
             else pcfg["moonbag_trail_wide_pct"]
         )
-        if (peak_pnl_pct - raw_pnl_pct) >= trail_dist:
+        if (strategy_peak_pct - strategy_pnl_pct) >= trail_dist:
             return "MOONBAG_TRAIL"
         return None
 
-    # Stage 2 : Post-TP1 (60% restant) — vise TP2 @ +28% avec plancher BE @ +1.8%
+    # Stage 2 : Post-TP1 (60% restant).
     if pos.get("tp1_taken"):
-        if raw_pnl_pct >= pcfg["tp2_pct"]:
+        if strategy_pnl_pct >= pcfg["tp2_pct"]:
             return "PARTIAL_TP2_35"
-        if raw_pnl_pct <= pcfg["tp1_be_floor_pct"]:
+        if strategy_pnl_pct <= pcfg["tp1_be_floor_pct"]:
             return "TP1_BE_STOP"
         return None
 
-    # Stage 1 : Pre-TP1 (100% de la position)
-    if raw_pnl_pct >= pcfg["tp1_pct"]:
+    # Stage 1 : TP1 / protection / stop-loss, tous compares au ROI de marge.
+    if strategy_pnl_pct >= pcfg["tp1_pct"]:
         return "PARTIAL_TP1_40"
-    if peak_pnl_pct >= pcfg["breakeven_arm_pct"] and raw_pnl_pct <= pcfg["breakeven_floor_pct"]:
+    if strategy_peak_pct >= pcfg["breakeven_arm_pct"] and strategy_pnl_pct <= pcfg["breakeven_floor_pct"]:
         return "BREAKEVEN_STOP"
-    if raw_pnl_pct <= pcfg["stop_loss_pct"]:
+    if strategy_pnl_pct <= pcfg["stop_loss_pct"]:
         return "STOP_LOSS"
-    if hold_min >= pcfg["max_hold_minutes"] and raw_pnl_pct < pcfg["stagnation_max_pnl_pct"]:
+    if hold_min >= pcfg["max_hold_minutes"] and strategy_pnl_pct < pcfg["stagnation_max_pnl_pct"]:
         return "TIME_STOP"
     return None
 
