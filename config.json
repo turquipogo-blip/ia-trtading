@@ -12,7 +12,7 @@
   "paper_engine": {
     "enabled": true,
     "engine_version": "v4-expert",
-    "leverage": 1.0,
+    "leverage": 10.0,
     "max_leverage": 20.0,
     "starting_balance_eur": 100,
     "position_size_eur": 11,

@@ -28,3 +28,6 @@
 2026-12-28T17:28:31Z SELL PAPER SI seat=EXIT reason=TP1_BE_STOP leg=-3.3081 EUR total=+24.7395 EUR (-1.51%) slip=92.58bps fee=0.5528 EUR
 2026-12-28T17:29:41Z SELL PAPER Trump seat=EXIT reason=TP1_BE_STOP leg=-10.8926 EUR total=+6.7720 EUR (-3.47%) slip=159.6bps fee=0.5527 EUR
 2026-12-28T17:39:36Z paper_trader V4 Expert demarre pid=20760 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T17:59:22Z BUY PAPER MEOWZILLA tier=B MOMENTUM seat=SNIPER leverage=x1 notional=11.00 EUR size=11.00 EUR (0.1992 SOL) px=$0.0025115305 slip=26.07bps fee=0.0276 EUR
+2026-12-28T18:00:22Z paper_trader V4 Expert demarre pid=13188 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T18:11:35Z SELL PAPER MEOWZILLA seat=EXIT reason=TIME_STOP leg=+0.1424 EUR total=+0.1148 EUR (+1.55%) slip=26.06bps fee=0.0276 EUR
