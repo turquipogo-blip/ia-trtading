@@ -1,0 +1,19 @@
+{
+  "name": "pumpgrok",
+  "owner": {
+    "name": "PumpDesk"
+  },
+  "plugins": [
+    {
+      "name": "pumpgrok",
+      "description": "PumpDesk, The Actuarial Hedging Desk for Memecoin and Cryptocurrency: a self-learning, self-improving Solana trading desk run by ten AI agent seats (CHIEF, SCOUT, RISK, WHALE, SNIPER, RUG, EXIT, SHILL, SIGNAL, JOURNAL), with 35 skills, a hard security constitution and RISK absolute veto. Paper first; live only through a gated arm record.",
+      "version": "0.1.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/swcstudiospace/PumpDesk.git"
+      },
+      "homepage": "https://github.com/swcstudiospace/PumpDesk",
+      "keywords": ["solana", "memecoin", "pump.fun", "trading-desk", "jupiter"]
+    }
+  ]
+}

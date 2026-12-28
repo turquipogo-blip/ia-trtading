@@ -1,0 +1,17 @@
+2026-12-28T12:48:56Z paper_trader V4 Expert demarre pid=23788 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T13:02:52Z BUY PAPER three tier=B MOMENTUM seat=SNIPER leverage=x20 notional=220.00 EUR size=11.00 EUR (0.2001 SOL) px=$0.00071021478 slip=41.21bps fee=0.5496 EUR
+2026-12-28T13:10:53Z SELL PAPER three seat=EXIT reason=TIME_STOP leg=-4.4265 EUR total=-4.9761 EUR (-1.72%) slip=41.29bps fee=0.6446 EUR
+2026-12-28T13:15:36Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:37Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:41Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:43Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:47Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:48Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:52Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:15:54Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:18Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:19Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:23Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:24Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:28Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'
+2026-12-28T13:16:29Z levier inchange: config.json illisible ou JSON invalide: [Errno 2] No such file or directory: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\config.json'

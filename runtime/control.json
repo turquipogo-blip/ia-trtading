@@ -1,0 +1,12 @@
+{
+  "schema": "octodesk.control.v1",
+  "halted": false,
+  "halted_by": null,
+  "halt_reason": null,
+  "halted_at_utc": null,
+  "blocked_mints": {},
+  "priority_leads": [],
+  "overrides": {},
+  "seat_notes": {},
+  "updated_at_utc": null
+}
