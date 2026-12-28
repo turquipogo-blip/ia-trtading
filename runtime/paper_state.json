@@ -6,153 +6,153 @@
   "simulated_only": true,
   "wallet_connected": false,
   "live_blocked": true,
-  "last_scan_at": "2026-12-28T19:15:37Z",
+  "last_scan_at": "2026-12-28T19:25:10Z",
   "last_error": null,
-  "scans_count": 1098,
-  "coins_scanned_total": 133703,
-  "discovery_pool_size": 112,
-  "discovery_query_idx": 6,
+  "scans_count": 1203,
+  "coins_scanned_total": 146522,
+  "discovery_pool_size": 140,
+  "discovery_query_idx": 0,
   "discovery_pool": {
-    "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP": 1798485333.0151532,
-    "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": 1798485333.0151532,
-    "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump": 1798485333.0151532,
-    "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798485333.0151532,
-    "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798485333.0151532,
-    "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump": 1798485333.0151532,
-    "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump": 1798485333.0151532,
-    "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798485333.0151532,
-    "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump": 1798485333.0151532,
-    "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798485333.0151532,
-    "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump": 1798485333.0151532,
-    "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798485333.0151532,
-    "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798485333.0151532,
-    "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798485333.0151532,
-    "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": 1798485333.0151532,
-    "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump": 1798485333.0151532,
-    "EfFaRx6fidcrkAvzMVCGxPbmWMchCPV3cdwYczFTnWFa": 1798485333.0151532,
-    "modU6fpB3qW4SgKozdL9qJVYge8jFSmCFhkkejkpump": 1798485333.0151532,
-    "9QDeMEj4CpSzs35rWawJSaKVU4cCkLUpX3a4iHgopump": 1798485333.0151532,
-    "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE": 1798485333.0151532,
-    "8ZuTtbFUYLmeeVbRstkVYJDDgErcfQbbVmNxuqumpump": 1798485333.0151532,
-    "5xNcFoixwmmEBTmT8udtYCPgntyDwUnaRLzB3eLSpump": 1798485333.0151532,
-    "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump": 1798485333.0151532,
-    "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump": 1798485333.0151532,
-    "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi": 1798485333.0151532,
-    "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump": 1798485333.0151532,
-    "E76Hhpofwr3v9Ukiv2imXESmgXaLCUyhs4yefrcypump": 1798485333.0151532,
-    "6RKRToQV9MoqsaaJVXgtFJzQ6aFMgDMGPpsFhhh7pump": 1798485333.0151532,
-    "67aupykxX4EQcMRnZcsqqpo1qcEwhate52CrBJXPpump": 1798485333.0151532,
-    "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798485333.0151532,
-    "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798485333.0151532,
-    "hLJ6VjghVkswKktpTb1g5oeg5ndTc5mR3xRptJysUqp": 1798485333.0151532,
-    "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump": 1798485333.0151532,
-    "DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump": 1798485333.0151532,
-    "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": 1798485333.0151532,
-    "2UZuRrgZsxqeVwXRd7CyiWuVwvHQfmpPxZJMEHcCMtxQ": 1798485333.0151532,
-    "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798485333.0151532,
-    "9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump": 1798485333.0151532,
-    "7EbQAerwkvRtRy6fYpjwbVQaHcByY5L1a8WGqevqpump": 1798485333.0151532,
-    "95EEUZZWwruz8UjwJPf3TUosWr5vcHEDRN8Q62MApump": 1798485333.0151532,
-    "7G3j2xZ7rNGgZeHvoTTgpN6yFZNaUPaGzpre25gPpump": 1798485333.0151532,
-    "9r47VWA3i84iajZcksXpA3csAxV1rfHRemmxL1d9pump": 1798485333.0151532,
-    "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": 1798485333.0151532,
-    "HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL": 1798485333.0151532,
-    "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": 1798485333.0151532,
-    "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1798485333.0151532,
-    "B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B": 1798485333.0151532,
-    "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1798485333.0151532,
-    "CRAMvzDsSpXYsFpcoDr6vFLJMBeftez1E7277xwPpump": 1798485333.0151532,
-    "A13oRB9FFaiUjfi6LdCg6p9ka1u8SfGkUFs4SKvPpump": 1798485333.0151532,
-    "5TfqNKZbn9AnNtzq8bbkyhKgcPGTfNDc9wNzFrTBpump": 1798485333.0151532,
-    "655MQLuAYMfTYasaDsQsd1hVQMZs8hvGx8KvNfsQF8o9": 1798485333.0151532,
-    "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1798485333.0151532,
-    "9HoxtrY2UcSFEdTATMLJPPLY3krjPouAfuZQhjKu2MNk": 1798485333.0151532,
-    "AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump": 1798485333.0151532,
-    "FukdyCAWqEfQf4vk2UZMUCD9se8gpcuDknyLbqgCpump": 1798485333.0151532,
-    "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz": 1798485333.0151532,
-    "9si33LAzHoEjhctyEHAv5NSbFxPNj3FFFtMmTuttpump": 1798485333.0151532,
-    "EpEfnZxQyiBXppSKi8sncc8w4corn1UJbF9G91fQpump": 1798485333.0151532,
-    "EnZdvnQAW9fK35JYcpyV1uvKSc1HBBUNMVkJ5bw6pump": 1798485333.0151532,
-    "DuopC2ZuH4xSvENArZ5NVc3ttWHnHYuDFWhVGjzMh3Nv": 1798485333.0151532,
-    "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump": 1798485333.0151532,
-    "BKmYE8w1GEQ6khhLkvMj4ULvV4Gq7zLfJZSgsHE5pump": 1798485333.0151532,
-    "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump": 1798485333.0151532,
-    "BQJfL1yiHbJQ8AciHLcKxaCbQrWP2ws8oZHHYgbBpump": 1798485333.0151532,
-    "DazCXb81KijgbLgGhWAccZcDp7tCcrBMKrrXjVujpump": 1798485333.0151532,
-    "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV": 1798485323.051448,
-    "3v39wuiJ4kGzsmd1w4DCFDWfGC2ScaJ9mXfZJaXvoREV": 1798485323.051448,
-    "3jS313hFd479YBszbGkuoxJwG6zoq6XApMM2nWm28REV": 1798485323.051448,
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798485323.051448,
-    "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": 1798485323.051448,
-    "vB43vPwYpQLhCvPz54prGbLy3HmCBj3BgTbB446METC": 1798485323.051448,
-    "NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump": 1798485323.051448,
-    "Lrxqnh6ZHKbGy3dcrCED43nsoLkM1LTzU2jRfWe8qUC": 1798485323.051448,
-    "CsZ5LZkDS7h9TDKjrbL7VAwQZ9nsRu8vJLhRYfmGaN8K": 1798485323.051448,
-    "54meDtup2K7pqyhUK24AymoLzMPtrkhNTbEzQ6gSpump": 1798485323.051448,
-    "bsAwuVJMPAazbQSVpPQND69mvwftQutZhxpWqsf2BUE": 1798485323.051448,
-    "Dks3MVw9fkog3Kc3eubQfpdZkVpQJnCcs5DTymd6cZDs": 1798485323.051448,
-    "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL": 1798485323.051448,
-    "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 1798485312.9812992,
-    "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1": 1798485312.9812992,
-    "48Z9BTfEnrD6oSxdGrnn6DaX6aQHt7QimqwM5rqZpump": 1798485312.9812992,
-    "8woyPeENFq6CDe1Q2YcNYyLgdsiM2QEDzKTCExHopump": 1798485312.9812992,
-    "EeZWczYGjAhxYEVAwqeSe9Jv3yyPpCQdpjyYZdwrpump": 1798485312.9812992,
-    "A7ch78RNmfq1oZNfYubyuj46Jiyt3NCeqnXrFdDPpump": 1798485312.9812992,
-    "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798485312.9812992,
-    "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798485312.9812992,
-    "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798485312.9812992,
-    "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798485312.9812992,
-    "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798485312.9812992,
-    "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1798485312.9812992,
-    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798485312.9812992,
-    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798485312.9812992,
-    "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798485312.9812992,
-    "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798485312.9812992,
-    "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798485312.9812992,
-    "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798485312.9812992,
-    "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798485312.9812992,
-    "7HgfXftRBBqsYtAEYcqjGLQrNJLL6Tww9ek4rE3Apump": 1798485312.9812992,
-    "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1798485312.9812992,
-    "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798485312.9812992,
-    "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798485312.9812992,
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798485312.9812992,
-    "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump": 1798485312.9812992,
-    "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798485312.9812992,
-    "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798485312.9812992,
-    "XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump": 1798485312.9812992,
-    "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": 1798485312.9812992,
-    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1798485312.9812992,
-    "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump": 1798485312.9812992,
-    "Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ": 1798485302.7352827,
-    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": 1798485302.7352827,
-    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798485302.7352827,
-    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798485302.7352827,
-    "6WUYAijtViymKgxruGVwNVE6gyVoGABGKeRfiHGxpump": 1798485302.7352827,
-    "8pyD4TXJ2FRLAr4w7jfkA4B7nmrYE9q9buhzerx4pump": 1798485302.7352827,
-    "7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump": 1798485302.7352827,
-    "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump": 1798485302.7352827,
-    "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1798485302.7352827,
-    "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1798485302.7352827,
-    "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1798485302.7352827,
-    "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798485302.7352827,
-    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp": 1798485302.7352827,
-    "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump": 1798485302.7352827,
-    "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump": 1798485302.7352827,
-    "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798485302.7352827,
-    "4HAn1kg21sGwLdk5BT1NUVrp2yohJSt9AoLJUPxppump": 1798485302.7352827,
-    "BTbbBigQDVX8Gq7z4ySJW8N9ixAdMpaiDSHhQ3KLpump": 1798485302.7352827,
-    "37M7CWLoK9eKYbL3AoMpwHuMPc9ujEtPNKSJojLbpump": 1798485302.7352827,
-    "28BbYkWNBiQCqEFmztJGzFUeYzjxJKFttev7src4pump": 1798485302.7352827,
-    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg": 1798485302.7352827,
-    "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump": 1798485302.7352827,
-    "AxriehR6Xw3adzHopnvMn7GcpRFcD41ddpiTWMg6pump": 1798485302.7352827,
-    "CLaimsymaoceYVrGNXBUGKsSpnK11pHrSxz4J6PzoZxq": 1798485302.7352827,
-    "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1798485302.7352827,
-    "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1798485302.7352827,
-    "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798485241.5503514,
-    "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": 1798485241.5503514,
-    "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798485241.5503514,
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1798485241.5503514
+    "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP": 1798485910.8499725,
+    "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": 1798485910.8499725,
+    "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump": 1798485910.8499725,
+    "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798485910.8499725,
+    "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798485910.8499725,
+    "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump": 1798485910.8499725,
+    "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump": 1798485910.8499725,
+    "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798485910.8499725,
+    "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump": 1798485910.8499725,
+    "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798485910.8499725,
+    "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump": 1798485910.8499725,
+    "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798485910.8499725,
+    "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798485910.8499725,
+    "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798485910.8499725,
+    "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": 1798485910.8499725,
+    "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump": 1798485910.8499725,
+    "EfFaRx6fidcrkAvzMVCGxPbmWMchCPV3cdwYczFTnWFa": 1798485910.8499725,
+    "modU6fpB3qW4SgKozdL9qJVYge8jFSmCFhkkejkpump": 1798485910.8499725,
+    "9QDeMEj4CpSzs35rWawJSaKVU4cCkLUpX3a4iHgopump": 1798485910.8499725,
+    "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE": 1798485910.8499725,
+    "8ZuTtbFUYLmeeVbRstkVYJDDgErcfQbbVmNxuqumpump": 1798485910.8499725,
+    "5xNcFoixwmmEBTmT8udtYCPgntyDwUnaRLzB3eLSpump": 1798485910.8499725,
+    "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump": 1798485910.8499725,
+    "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump": 1798485910.8499725,
+    "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi": 1798485910.8499725,
+    "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump": 1798485910.8499725,
+    "E76Hhpofwr3v9Ukiv2imXESmgXaLCUyhs4yefrcypump": 1798485910.8499725,
+    "6RKRToQV9MoqsaaJVXgtFJzQ6aFMgDMGPpsFhhh7pump": 1798485910.8499725,
+    "67aupykxX4EQcMRnZcsqqpo1qcEwhate52CrBJXPpump": 1798485910.8499725,
+    "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798485910.8499725,
+    "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798485910.8499725,
+    "hLJ6VjghVkswKktpTb1g5oeg5ndTc5mR3xRptJysUqp": 1798485910.8499725,
+    "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump": 1798485910.8499725,
+    "DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump": 1798485910.8499725,
+    "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": 1798485910.8499725,
+    "2UZuRrgZsxqeVwXRd7CyiWuVwvHQfmpPxZJMEHcCMtxQ": 1798485910.8499725,
+    "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798485910.8499725,
+    "9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump": 1798485910.8499725,
+    "7EbQAerwkvRtRy6fYpjwbVQaHcByY5L1a8WGqevqpump": 1798485910.8499725,
+    "95EEUZZWwruz8UjwJPf3TUosWr5vcHEDRN8Q62MApump": 1798485910.8499725,
+    "7G3j2xZ7rNGgZeHvoTTgpN6yFZNaUPaGzpre25gPpump": 1798485910.8499725,
+    "9r47VWA3i84iajZcksXpA3csAxV1rfHRemmxL1d9pump": 1798485910.8499725,
+    "C4AvwVyGvDbC3XovuL4yEd2crkSupAwFL9f6RC7jpump": 1798485910.8499725,
+    "6NoodZAZMNnRQdXnsRrGT9N56Drb4Wmho8fv47kzpump": 1798485910.8499725,
+    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": 1798485910.8499725,
+    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798485910.8499725,
+    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798485910.8499725,
+    "6WUYAijtViymKgxruGVwNVE6gyVoGABGKeRfiHGxpump": 1798485910.8499725,
+    "8pyD4TXJ2FRLAr4w7jfkA4B7nmrYE9q9buhzerx4pump": 1798485910.8499725,
+    "7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump": 1798485910.8499725,
+    "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump": 1798485910.8499725,
+    "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1798485910.8499725,
+    "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1798485910.8499725,
+    "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1798485910.8499725,
+    "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798485910.8499725,
+    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp": 1798485910.8499725,
+    "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump": 1798485910.8499725,
+    "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump": 1798485910.8499725,
+    "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798485910.8499725,
+    "BbgzqWho3eUDHqwp4JCeLxAegKkLyUVr3uCLGLjFpump": 1798485910.8499725,
+    "61VDcA9DBq2kEXwB5XTL1FFiBqPUE9dmLU3v1KJgpump": 1798485910.8499725,
+    "839nBR4KCRvPdny5F1qvi54SCueGekVirdzNLjRzpump": 1798485910.8499725,
+    "7JK2UaJaDpYhhNX1Z6nxikovMEnMxqJbxREUFHMopump": 1798485910.8499725,
+    "DUdftja2MVbCXmhS3qGPquyYM8LDbEZP1scE2nnRpump": 1798485910.8499725,
+    "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump": 1798485910.8499725,
+    "4btUt5tQrN9MSfiHzZMdHf2ognjQZrWErjSJ9aiApump": 1798485910.8499725,
+    "HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL": 1798485910.8499725,
+    "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": 1798485910.8499725,
+    "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1798485910.8499725,
+    "B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B": 1798485910.8499725,
+    "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1798485910.8499725,
+    "CRAMvzDsSpXYsFpcoDr6vFLJMBeftez1E7277xwPpump": 1798485910.8499725,
+    "A13oRB9FFaiUjfi6LdCg6p9ka1u8SfGkUFs4SKvPpump": 1798485910.8499725,
+    "5TfqNKZbn9AnNtzq8bbkyhKgcPGTfNDc9wNzFrTBpump": 1798485910.8499725,
+    "655MQLuAYMfTYasaDsQsd1hVQMZs8hvGx8KvNfsQF8o9": 1798485910.8499725,
+    "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1798485910.8499725,
+    "9HoxtrY2UcSFEdTATMLJPPLY3krjPouAfuZQhjKu2MNk": 1798485910.8499725,
+    "AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump": 1798485910.8499725,
+    "FukdyCAWqEfQf4vk2UZMUCD9se8gpcuDknyLbqgCpump": 1798485910.8499725,
+    "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz": 1798485910.8499725,
+    "9si33LAzHoEjhctyEHAv5NSbFxPNj3FFFtMmTuttpump": 1798485910.8499725,
+    "EpEfnZxQyiBXppSKi8sncc8w4corn1UJbF9G91fQpump": 1798485910.8499725,
+    "EnZdvnQAW9fK35JYcpyV1uvKSc1HBBUNMVkJ5bw6pump": 1798485910.8499725,
+    "DuopC2ZuH4xSvENArZ5NVc3ttWHnHYuDFWhVGjzMh3Nv": 1798485910.8499725,
+    "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump": 1798485910.8499725,
+    "BKmYE8w1GEQ6khhLkvMj4ULvV4Gq7zLfJZSgsHE5pump": 1798485910.8499725,
+    "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump": 1798485910.8499725,
+    "BQJfL1yiHbJQ8AciHLcKxaCbQrWP2ws8oZHHYgbBpump": 1798485910.8499725,
+    "8Z1vEzg3fxRHuAcBRP7t7kP6Z8TSbSo2Ao4KUAMwpump": 1798485910.8499725,
+    "BxmktwhkcpqkViAk4nLxXenn1XPvzVfvSCoTMFJzyKBF": 1798485910.8499725,
+    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg": 1798485910.8499725,
+    "412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": 1798485910.8499725,
+    "2AF7CqwieUjUPALL7icuZtL3X7wENdjUjGBMmfV2pump": 1798485910.8499725,
+    "ZQfQzebFEyPW4CnqsjhjZ8ojtuK8GzHzwv9qE4spump": 1798485910.8499725,
+    "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1798485910.8499725,
+    "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV": 1798485900.694286,
+    "3v39wuiJ4kGzsmd1w4DCFDWfGC2ScaJ9mXfZJaXvoREV": 1798485900.694286,
+    "3jS313hFd479YBszbGkuoxJwG6zoq6XApMM2nWm28REV": 1798485900.694286,
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798485900.694286,
+    "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": 1798485900.694286,
+    "vB43vPwYpQLhCvPz54prGbLy3HmCBj3BgTbB446METC": 1798485900.694286,
+    "NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump": 1798485900.694286,
+    "Lrxqnh6ZHKbGy3dcrCED43nsoLkM1LTzU2jRfWe8qUC": 1798485890.9645147,
+    "CsZ5LZkDS7h9TDKjrbL7VAwQZ9nsRu8vJLhRYfmGaN8K": 1798485890.9645147,
+    "54meDtup2K7pqyhUK24AymoLzMPtrkhNTbEzQ6gSpump": 1798485890.9645147,
+    "bsAwuVJMPAazbQSVpPQND69mvwftQutZhxpWqsf2BUE": 1798485890.9645147,
+    "Dks3MVw9fkog3Kc3eubQfpdZkVpQJnCcs5DTymd6cZDs": 1798485890.9645147,
+    "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL": 1798485890.9645147,
+    "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 1798485890.9645147,
+    "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1": 1798485890.9645147,
+    "3opWtGJu8Yond5izUJhxShFqVWWRxtX99iUHtTS8pump": 1798485890.9645147,
+    "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798485880.947396,
+    "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798485880.947396,
+    "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798485880.947396,
+    "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798485880.947396,
+    "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798485880.947396,
+    "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1798485880.947396,
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798485880.947396,
+    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798485880.947396,
+    "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798485880.947396,
+    "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798485880.947396,
+    "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798485880.947396,
+    "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798485880.947396,
+    "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798485880.947396,
+    "7HgfXftRBBqsYtAEYcqjGLQrNJLL6Tww9ek4rE3Apump": 1798485880.947396,
+    "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1798485880.947396,
+    "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798485880.947396,
+    "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798485880.947396,
+    "BkfRYojYPzvUZ6wVXmEfWzxoU4B2p2KzcNSTuN1Yaixz": 1798485880.947396,
+    "CLaimsymaoceYVrGNXBUGKsSpnK11pHrSxz4J6PzoZxq": 1798485880.947396,
+    "2wzVMXhLypmP92mXNCq4fuFcd9TCC972AbMfuiH3pump": 1798485880.947396,
+    "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798485880.947396,
+    "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": 1798485880.947396,
+    "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798485880.947396,
+    "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798485880.947396,
+    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1798485880.947396,
+    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798485880.947396,
+    "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1798485880.947396,
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798485851.3825502,
+    "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump": 1798485851.3825502
   },
   "discovery_mints": [
     "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
@@ -197,7 +197,30 @@
     "95EEUZZWwruz8UjwJPf3TUosWr5vcHEDRN8Q62MApump",
     "7G3j2xZ7rNGgZeHvoTTgpN6yFZNaUPaGzpre25gPpump",
     "9r47VWA3i84iajZcksXpA3csAxV1rfHRemmxL1d9pump",
-    "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump",
+    "C4AvwVyGvDbC3XovuL4yEd2crkSupAwFL9f6RC7jpump",
+    "6NoodZAZMNnRQdXnsRrGT9N56Drb4Wmho8fv47kzpump",
+    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "6WUYAijtViymKgxruGVwNVE6gyVoGABGKeRfiHGxpump",
+    "8pyD4TXJ2FRLAr4w7jfkA4B7nmrYE9q9buhzerx4pump",
+    "7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump",
+    "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump",
+    "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+    "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+    "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+    "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+    "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
+    "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
+    "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+    "BbgzqWho3eUDHqwp4JCeLxAegKkLyUVr3uCLGLjFpump",
+    "61VDcA9DBq2kEXwB5XTL1FFiBqPUE9dmLU3v1KJgpump",
+    "839nBR4KCRvPdny5F1qvi54SCueGekVirdzNLjRzpump",
+    "7JK2UaJaDpYhhNX1Z6nxikovMEnMxqJbxREUFHMopump",
+    "DUdftja2MVbCXmhS3qGPquyYM8LDbEZP1scE2nnRpump",
+    "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+    "4btUt5tQrN9MSfiHzZMdHf2ognjQZrWErjSJ9aiApump",
     "HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL",
     "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
     "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -220,7 +243,13 @@
     "BKmYE8w1GEQ6khhLkvMj4ULvV4Gq7zLfJZSgsHE5pump",
     "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
     "BQJfL1yiHbJQ8AciHLcKxaCbQrWP2ws8oZHHYgbBpump",
-    "DazCXb81KijgbLgGhWAccZcDp7tCcrBMKrrXjVujpump",
+    "8Z1vEzg3fxRHuAcBRP7t7kP6Z8TSbSo2Ao4KUAMwpump",
+    "BxmktwhkcpqkViAk4nLxXenn1XPvzVfvSCoTMFJzyKBF",
+    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
+    "412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump",
+    "2AF7CqwieUjUPALL7icuZtL3X7wENdjUjGBMmfV2pump",
+    "ZQfQzebFEyPW4CnqsjhjZ8ojtuK8GzHzwv9qE4spump",
+    "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
     "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
     "3v39wuiJ4kGzsmd1w4DCFDWfGC2ScaJ9mXfZJaXvoREV",
     "3jS313hFd479YBszbGkuoxJwG6zoq6XApMM2nWm28REV",
@@ -236,10 +265,7 @@
     "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL",
     "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
     "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1",
-    "48Z9BTfEnrD6oSxdGrnn6DaX6aQHt7QimqwM5rqZpump",
-    "8woyPeENFq6CDe1Q2YcNYyLgdsiM2QEDzKTCExHopump",
-    "EeZWczYGjAhxYEVAwqeSe9Jv3yyPpCQdpjyYZdwrpump",
-    "A7ch78RNmfq1oZNfYubyuj46Jiyt3NCeqnXrFdDPpump",
+    "3opWtGJu8Yond5izUJhxShFqVWWRxtX99iUHtTS8pump",
     "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
     "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
     "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
@@ -257,51 +283,25 @@
     "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
     "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
     "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-    "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump",
-    "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-    "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-    "XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump",
-    "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
-    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-    "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-    "Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ",
-    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-    "6WUYAijtViymKgxruGVwNVE6gyVoGABGKeRfiHGxpump",
-    "8pyD4TXJ2FRLAr4w7jfkA4B7nmrYE9q9buhzerx4pump",
-    "7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump",
-    "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump",
-    "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-    "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-    "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-    "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
-    "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
-    "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
-    "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
-    "4HAn1kg21sGwLdk5BT1NUVrp2yohJSt9AoLJUPxppump",
-    "BTbbBigQDVX8Gq7z4ySJW8N9ixAdMpaiDSHhQ3KLpump",
-    "37M7CWLoK9eKYbL3AoMpwHuMPc9ujEtPNKSJojLbpump",
-    "28BbYkWNBiQCqEFmztJGzFUeYzjxJKFttev7src4pump",
-    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
-    "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump",
-    "AxriehR6Xw3adzHopnvMn7GcpRFcD41ddpiTWMg6pump",
+    "BkfRYojYPzvUZ6wVXmEfWzxoU4B2p2KzcNSTuN1Yaixz",
     "CLaimsymaoceYVrGNXBUGKsSpnK11pHrSxz4J6PzoZxq",
-    "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
-    "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+    "2wzVMXhLypmP92mXNCq4fuFcd9TCC972AbMfuiH3pump",
     "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
     "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
     "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+    "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+    "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump"
   ],
   "discovery_sources": [
     "boosts/latest",
     "boosts/top",
     "profiles/latest",
-    "search:bonk",
-    "search:pepe sol"
+    "search:pepe sol",
+    "search:ai sol"
   ],
   "circuit_breaker_triggered": false,
   "circuit_breaker_at": null,
@@ -310,462 +310,6 @@
   "tape_pause_active": false,
   "market_regime": "NORMAL",
   "sol_price_history": [
-    [
-      1798479939.19,
-      59.045
-    ],
-    [
-      1798479944.09,
-      59.045
-    ],
-    [
-      1798479949.0,
-      59.045
-    ],
-    [
-      1798479953.77,
-      59.045
-    ],
-    [
-      1798479958.84,
-      58.99
-    ],
-    [
-      1798479963.94,
-      58.99
-    ],
-    [
-      1798479968.5,
-      58.99
-    ],
-    [
-      1798479973.31,
-      58.99
-    ],
-    [
-      1798479978.6,
-      58.99
-    ],
-    [
-      1798479983.51,
-      58.99
-    ],
-    [
-      1798479988.58,
-      58.99
-    ],
-    [
-      1798479993.59,
-      59.011
-    ],
-    [
-      1798479998.72,
-      59.011
-    ],
-    [
-      1798480003.67,
-      59.011
-    ],
-    [
-      1798480009.04,
-      59.011
-    ],
-    [
-      1798480013.89,
-      59.011
-    ],
-    [
-      1798480018.72,
-      59.011
-    ],
-    [
-      1798480023.56,
-      59.011
-    ],
-    [
-      1798480028.67,
-      59.011
-    ],
-    [
-      1798480033.61,
-      59.058
-    ],
-    [
-      1798480038.32,
-      59.058
-    ],
-    [
-      1798480043.28,
-      59.058
-    ],
-    [
-      1798480048.51,
-      59.058
-    ],
-    [
-      1798480053.44,
-      59.058
-    ],
-    [
-      1798480058.35,
-      59.058
-    ],
-    [
-      1798480063.31,
-      59.044
-    ],
-    [
-      1798480068.45,
-      59.091
-    ],
-    [
-      1798480073.51,
-      59.091
-    ],
-    [
-      1798480078.8,
-      59.091
-    ],
-    [
-      1798480083.65,
-      59.091
-    ],
-    [
-      1798480088.46,
-      59.091
-    ],
-    [
-      1798480093.41,
-      59.024
-    ],
-    [
-      1798480098.65,
-      59.024
-    ],
-    [
-      1798480103.66,
-      59.024
-    ],
-    [
-      1798480108.23,
-      59.024
-    ],
-    [
-      1798480113.17,
-      59.024
-    ],
-    [
-      1798480118.16,
-      59.024
-    ],
-    [
-      1798480123.72,
-      59.024
-    ],
-    [
-      1798480128.7,
-      59.024
-    ],
-    [
-      1798480133.5,
-      59.011
-    ],
-    [
-      1798480138.76,
-      59.011
-    ],
-    [
-      1798480143.79,
-      59.011
-    ],
-    [
-      1798480149.1,
-      59.011
-    ],
-    [
-      1798480153.91,
-      59.011
-    ],
-    [
-      1798480159.24,
-      59.011
-    ],
-    [
-      1798480164.07,
-      59.0037
-    ],
-    [
-      1798480169.31,
-      58.99
-    ],
-    [
-      1798480174.32,
-      58.99
-    ],
-    [
-      1798480178.89,
-      58.99
-    ],
-    [
-      1798480183.78,
-      58.99
-    ],
-    [
-      1798480188.95,
-      58.99
-    ],
-    [
-      1798480197.24,
-      58.99
-    ],
-    [
-      1798480202.12,
-      58.97
-    ],
-    [
-      1798480207.11,
-      59.029
-    ],
-    [
-      1798480212.2,
-      58.97
-    ],
-    [
-      1798480217.06,
-      58.97
-    ],
-    [
-      1798480222.28,
-      58.97
-    ],
-    [
-      1798480227.15,
-      58.97
-    ],
-    [
-      1798480232.07,
-      58.97
-    ],
-    [
-      1798480236.82,
-      59.029
-    ],
-    [
-      1798480241.78,
-      59.031
-    ],
-    [
-      1798480246.9,
-      59.031
-    ],
-    [
-      1798480251.51,
-      59.031
-    ],
-    [
-      1798480256.39,
-      59.031
-    ],
-    [
-      1798480261.62,
-      59.031
-    ],
-    [
-      1798480266.49,
-      59.031
-    ],
-    [
-      1798480272.87,
-      59.033
-    ],
-    [
-      1798480277.79,
-      59.033
-    ],
-    [
-      1798480282.9,
-      59.033
-    ],
-    [
-      1798480287.79,
-      59.033
-    ],
-    [
-      1798480293.19,
-      59.033
-    ],
-    [
-      1798480298.01,
-      59.033
-    ],
-    [
-      1798480302.92,
-      59.033
-    ],
-    [
-      1798480307.99,
-      59.059
-    ],
-    [
-      1798480313.31,
-      59.059
-    ],
-    [
-      1798480318.18,
-      59.059
-    ],
-    [
-      1798480323.48,
-      59.059
-    ],
-    [
-      1798480328.38,
-      59.059
-    ],
-    [
-      1798480333.82,
-      59.059
-    ],
-    [
-      1798480338.62,
-      59.059
-    ],
-    [
-      1798480343.59,
-      59.059
-    ],
-    [
-      1798480348.51,
-      59.059
-    ],
-    [
-      1798480353.62,
-      59.059
-    ],
-    [
-      1798480358.52,
-      59.059
-    ],
-    [
-      1798480363.69,
-      59.059
-    ],
-    [
-      1798480368.54,
-      59.059
-    ],
-    [
-      1798480373.41,
-      59.059
-    ],
-    [
-      1798480378.23,
-      59.059
-    ],
-    [
-      1798480383.3,
-      59.06
-    ],
-    [
-      1798480388.33,
-      59.06
-    ],
-    [
-      1798480392.92,
-      59.06
-    ],
-    [
-      1798480397.89,
-      59.06
-    ],
-    [
-      1798480403.3,
-      59.06
-    ],
-    [
-      1798480408.23,
-      59.06
-    ],
-    [
-      1798480413.24,
-      59.06
-    ],
-    [
-      1798480417.95,
-      59.061
-    ],
-    [
-      1798480423.03,
-      59.013
-    ],
-    [
-      1798480428.45,
-      59.013
-    ],
-    [
-      1798480433.61,
-      59.013
-    ],
-    [
-      1798480438.35,
-      59.013
-    ],
-    [
-      1798480443.18,
-      59.013
-    ],
-    [
-      1798480448.06,
-      59.076
-    ],
-    [
-      1798480453.15,
-      59.056
-    ],
-    [
-      1798480458.16,
-      59.056
-    ],
-    [
-      1798480462.77,
-      59.056
-    ],
-    [
-      1798480467.7,
-      59.056
-    ],
-    [
-      1798480472.99,
-      59.056
-    ],
-    [
-      1798480477.82,
-      59.056
-    ],
-    [
-      1798480482.93,
-      59.056
-    ],
-    [
-      1798480487.73,
-      59.075
-    ],
-    [
-      1798480492.87,
-      59.075
-    ],
-    [
-      1798480498.29,
-      59.075
-    ],
-    [
-      1798480503.45,
-      59.075
-    ],
-    [
-      1798480508.3,
-      59.075
-    ],
     [
       1798480513.14,
       59.075
@@ -4409,15 +3953,435 @@
     [
       1798485337.63,
       59.01
+    ],
+    [
+      1798485342.45,
+      58.95
+    ],
+    [
+      1798485347.52,
+      59.01
+    ],
+    [
+      1798485352.41,
+      59.01
+    ],
+    [
+      1798485357.1,
+      59.023
+    ],
+    [
+      1798485410.46,
+      59.051
+    ],
+    [
+      1798485416.06,
+      59.051
+    ],
+    [
+      1798485420.77,
+      59.051
+    ],
+    [
+      1798485425.63,
+      59.051
+    ],
+    [
+      1798485430.53,
+      59.082
+    ],
+    [
+      1798485435.66,
+      59.051
+    ],
+    [
+      1798485440.6,
+      59.051
+    ],
+    [
+      1798485445.7,
+      59.035
+    ],
+    [
+      1798485450.73,
+      59.035
+    ],
+    [
+      1798485456.01,
+      59.035
+    ],
+    [
+      1798485460.9,
+      59.1
+    ],
+    [
+      1798485466.22,
+      59.035
+    ],
+    [
+      1798485471.14,
+      59.035
+    ],
+    [
+      1798485475.78,
+      59.066
+    ],
+    [
+      1798485480.83,
+      59.066
+    ],
+    [
+      1798485486.11,
+      59.066
+    ],
+    [
+      1798485491.06,
+      59.066
+    ],
+    [
+      1798485496.04,
+      59.066
+    ],
+    [
+      1798485501.0,
+      59.13
+    ],
+    [
+      1798485506.24,
+      59.085
+    ],
+    [
+      1798485511.19,
+      59.085
+    ],
+    [
+      1798485516.71,
+      59.085
+    ],
+    [
+      1798485521.52,
+      59.085
+    ],
+    [
+      1798485526.18,
+      59.085
+    ],
+    [
+      1798485530.97,
+      59.073
+    ],
+    [
+      1798485536.32,
+      59.072
+    ],
+    [
+      1798485541.54,
+      59.072
+    ],
+    [
+      1798485546.27,
+      59.072
+    ],
+    [
+      1798485551.2,
+      59.072
+    ],
+    [
+      1798485556.65,
+      59.072
+    ],
+    [
+      1798485561.4,
+      59.072
+    ],
+    [
+      1798485566.31,
+      59.072
+    ],
+    [
+      1798485571.28,
+      59.12
+    ],
+    [
+      1798485576.43,
+      59.17
+    ],
+    [
+      1798485581.44,
+      59.17
+    ],
+    [
+      1798485586.68,
+      59.17
+    ],
+    [
+      1798485591.31,
+      59.17
+    ],
+    [
+      1798485596.09,
+      59.17
+    ],
+    [
+      1798485601.02,
+      59.12
+    ],
+    [
+      1798485606.1,
+      59.17
+    ],
+    [
+      1798485610.99,
+      59.19
+    ],
+    [
+      1798485615.78,
+      59.19
+    ],
+    [
+      1798485620.77,
+      59.19
+    ],
+    [
+      1798485626.15,
+      59.19
+    ],
+    [
+      1798485631.1,
+      59.19
+    ],
+    [
+      1798485635.96,
+      59.19
+    ],
+    [
+      1798485640.72,
+      59.14
+    ],
+    [
+      1798485645.99,
+      59.14
+    ],
+    [
+      1798485651.03,
+      59.14
+    ],
+    [
+      1798485656.14,
+      59.14
+    ],
+    [
+      1798485661.04,
+      59.14
+    ],
+    [
+      1798485665.91,
+      59.14
+    ],
+    [
+      1798485670.71,
+      59.14
+    ],
+    [
+      1798485675.72,
+      59.14
+    ],
+    [
+      1798485680.63,
+      59.17
+    ],
+    [
+      1798485685.48,
+      59.17
+    ],
+    [
+      1798485690.4,
+      59.17
+    ],
+    [
+      1798485695.61,
+      59.17
+    ],
+    [
+      1798485700.82,
+      59.17
+    ],
+    [
+      1798485705.66,
+      59.17
+    ],
+    [
+      1798485710.47,
+      59.12
+    ],
+    [
+      1798485715.74,
+      59.12
+    ],
+    [
+      1798485720.78,
+      59.12
+    ],
+    [
+      1798485726.16,
+      59.12
+    ],
+    [
+      1798485731.05,
+      59.12
+    ],
+    [
+      1798485735.71,
+      59.12
+    ],
+    [
+      1798485740.56,
+      59.16
+    ],
+    [
+      1798485745.73,
+      59.12
+    ],
+    [
+      1798485750.79,
+      59.11
+    ],
+    [
+      1798485756.07,
+      59.11
+    ],
+    [
+      1798485760.86,
+      59.11
+    ],
+    [
+      1798485766.09,
+      59.11
+    ],
+    [
+      1798485770.89,
+      59.11
+    ],
+    [
+      1798485775.9,
+      59.11
+    ],
+    [
+      1798485780.72,
+      59.16
+    ],
+    [
+      1798485785.9,
+      59.16
+    ],
+    [
+      1798485790.98,
+      59.16
+    ],
+    [
+      1798485796.1,
+      59.16
+    ],
+    [
+      1798485800.96,
+      59.16
+    ],
+    [
+      1798485805.96,
+      59.16
+    ],
+    [
+      1798485810.93,
+      59.17
+    ],
+    [
+      1798485816.06,
+      59.17
+    ],
+    [
+      1798485820.99,
+      59.17
+    ],
+    [
+      1798485825.69,
+      59.17
+    ],
+    [
+      1798485830.63,
+      59.17
+    ],
+    [
+      1798485836.64,
+      59.17
+    ],
+    [
+      1798485841.49,
+      59.17
+    ],
+    [
+      1798485846.51,
+      59.17
+    ],
+    [
+      1798485851.38,
+      59.17
+    ],
+    [
+      1798485856.64,
+      59.17
+    ],
+    [
+      1798485861.52,
+      59.17
+    ],
+    [
+      1798485866.29,
+      59.17
+    ],
+    [
+      1798485870.99,
+      59.17
+    ],
+    [
+      1798485876.03,
+      59.17
+    ],
+    [
+      1798485880.95,
+      59.17
+    ],
+    [
+      1798485885.99,
+      59.17
+    ],
+    [
+      1798485890.96,
+      59.17
+    ],
+    [
+      1798485895.72,
+      59.17
+    ],
+    [
+      1798485900.69,
+      59.17
+    ],
+    [
+      1798485905.95,
+      59.17
+    ],
+    [
+      1798485910.85,
+      59.17
     ]
   ],
-  "sol_change_15m_pct": 0.05,
-  "sol_change_60m_pct": -0.01,
+  "sol_change_15m_pct": 0.42,
+  "sol_change_60m_pct": 0.05,
   "pending_candidates": {},
-  "sol_price_usd": 59.01,
+  "sol_price_usd": 59.17,
   "usd_eur": 0.934731,
   "fx_source": "open.er-api.com",
-  "sol_price_eur": 55.158476,
+  "sol_price_eur": 55.308033,
   "starting_balance_eur": 100.0,
   "balance_eur": 107.5776,
   "equity_eur": 107.5776,
@@ -4443,18 +4407,18 @@
     "avg_hold_minutes": 13.73,
     "total_fees_eur": 0.8824,
     "market_regime": "NORMAL",
-    "sol_change_15m_pct": 0.05,
-    "sol_change_60m_pct": -0.01
+    "sol_change_15m_pct": 0.42,
+    "sol_change_60m_pct": 0.05
   },
   "capital_initialized": true,
   "position_size_eur": 11.0,
   "max_open_positions": 4,
   "starting_balance_sol": 1.812589,
-  "balance_sol": 1.950337,
-  "equity_sol": 1.950337,
-  "realised_pnl_sol": 0.137379,
+  "balance_sol": 1.945063,
+  "equity_sol": 1.945063,
+  "realised_pnl_sol": 0.137007,
   "unrealised_pnl_sol": 0.0,
-  "total_pnl_sol": 0.137379,
+  "total_pnl_sol": 0.137007,
   "total_pnl_pct": 7.58,
   "wins": 2,
   "losses": 0,
@@ -4550,104 +4514,38 @@
   ],
   "watchlist": [
     {
-      "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
-      "symbol": "WAGMI",
-      "name": "We’re All Gonna Make It",
+      "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
+      "symbol": "PEACE",
+      "name": "Peace Coin",
       "dex_id": "pumpswap",
-      "pair_address": "9koQbSXqviVFtT3LyUvgjx3o4gsqhYqiDMuHvkcnb4S6",
-      "dex_url": "https://dexscreener.com/solana/9koqbsxqvivftt3lyuvgjx3o4gsqhyqidmuhvkcnb4s6",
-      "price_usd": 0.0001151,
-      "liquidity_usd": 20970.82,
-      "volume_5m": 7481.02,
-      "volume_1h": 66727.22,
-      "volume_24h": 66727.22,
-      "vol_accel": 1.35,
-      "change_5m": 38.06,
-      "change_1h": 158.0,
-      "change_24h": 158.0,
-      "fdv": 115142.0,
-      "fdv_liq_ratio": 5.49,
-      "pair_age_hours": 0.7,
-      "buys_5m": 434,
-      "sells_5m": 150,
-      "buys_1h": 4217,
-      "sells_1h": 841,
-      "txns_24h": 5058,
-      "buy_ratio_5m": 0.743,
-      "buy_ratio_1h": 0.834,
+      "pair_address": "BGdc1Yak6opckeWT8CBb6q8omYjHFbTMu4r3Kvon6EBD",
+      "dex_url": "https://dexscreener.com/solana/bgdc1yak6opckewt8cbb6q8omyjhfbtmu4r3kvon6ebd",
+      "price_usd": 0.0002165,
+      "liquidity_usd": 29704.95,
+      "volume_5m": 3717.84,
+      "volume_1h": 281862.3,
+      "volume_24h": 281862.3,
+      "vol_accel": 0.16,
+      "change_5m": 17.24,
+      "change_1h": 221.0,
+      "change_24h": 221.0,
+      "fdv": 216551.0,
+      "fdv_liq_ratio": 7.29,
+      "pair_age_hours": 0.58,
+      "buys_5m": 523,
+      "sells_5m": 425,
+      "buys_1h": 5998,
+      "sells_1h": 2721,
+      "txns_24h": 8719,
+      "buy_ratio_5m": 0.552,
+      "buy_ratio_1h": 0.688,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $20,971 · accel 1.4x · 434B/150S (5m)",
+      "risk_reason": "liq $29,705 · accel 0.2x · 523B/425S (5m)",
       "signal_score": 100,
       "priority_lead": false,
-      "seat_notes": []
-    },
-    {
-      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-      "symbol": "Max",
-      "name": "Pope Leo XIV Dog",
-      "dex_id": "pumpswap",
-      "pair_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-      "dex_url": "https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj",
-      "price_usd": 0.0003122,
-      "liquidity_usd": 40503.5,
-      "volume_5m": 4914.94,
-      "volume_1h": 61045.22,
-      "volume_24h": 1832743.36,
-      "vol_accel": 0.97,
-      "change_5m": 16.02,
-      "change_1h": 69.6,
-      "change_24h": 1144.0,
-      "fdv": 311628.0,
-      "fdv_liq_ratio": 7.69,
-      "pair_age_hours": 22.97,
-      "buys_5m": 42,
-      "sells_5m": 40,
-      "buys_1h": 487,
-      "sells_1h": 518,
-      "txns_24h": 44977,
-      "buy_ratio_5m": 0.512,
-      "buy_ratio_1h": 0.485,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $40,504 · accel 1.0x · 42B/40S (5m)",
-      "signal_score": 88,
-      "priority_lead": false,
       "seat_notes": [],
       "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (+16.0%, requis +0.8 a +15.0)"
-    },
-    {
-      "mint": "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE",
-      "symbol": "FOX",
-      "name": "The Fox",
-      "dex_id": "raydium",
-      "pair_address": "52kUtD4r1xkAKkArBMSjwvqbDSoMYfLrfSRgVsL5zQMY",
-      "dex_url": "https://dexscreener.com/solana/52kutd4r1xkakkarbmsjwvqbdsomyflrfsrgvsl5zqmy",
-      "price_usd": 6.08e-05,
-      "liquidity_usd": 17770.77,
-      "volume_5m": 762.22,
-      "volume_1h": 4387.57,
-      "volume_24h": 65585.75,
-      "vol_accel": 2.08,
-      "change_5m": 3.47,
-      "change_1h": 37.47,
-      "change_24h": 125.0,
-      "fdv": 60808.0,
-      "fdv_liq_ratio": 3.42,
-      "pair_age_hours": 4.21,
-      "buys_5m": 10,
-      "sells_5m": 7,
-      "buys_1h": 48,
-      "sells_1h": 31,
-      "txns_24h": 1212,
-      "buy_ratio_5m": 0.588,
-      "buy_ratio_1h": 0.608,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $17,771 · accel 2.1x · 10B/7S (5m)",
-      "signal_score": 76,
-      "priority_lead": false,
-      "seat_notes": [],
-      "entry_ok": false,
-      "entry_reason": "volume 5m insuffisant ($762 < $3,000)"
+      "entry_reason": "momentum 5m hors zone (+17.2%, requis +0.8 a +15.0)"
     },
     {
       "mint": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
@@ -4656,66 +4554,66 @@
       "dex_id": "pumpswap",
       "pair_address": "Eq8DNTUbURPrhy3biM6NRBjWbKHgihcL95PDMScRQnwJ",
       "dex_url": "https://dexscreener.com/solana/eq8dntuburprhy3bim6nrbjwbkhgihcl95pdmscrqnwj",
-      "price_usd": 0.0004754,
-      "liquidity_usd": 45073.55,
-      "volume_5m": 39497.98,
-      "volume_1h": 513119.39,
-      "volume_24h": 520311.8,
-      "vol_accel": 0.92,
-      "change_5m": -11.02,
-      "change_1h": 231.0,
-      "change_24h": 708.0,
-      "fdv": 475405.0,
-      "fdv_liq_ratio": 10.55,
-      "pair_age_hours": 1.0,
-      "buys_5m": 1283,
-      "sells_5m": 550,
-      "buys_1h": 14449,
-      "sells_1h": 5455,
-      "txns_24h": 19913,
-      "buy_ratio_5m": 0.7,
-      "buy_ratio_1h": 0.726,
+      "price_usd": 0.0003171,
+      "liquidity_usd": 36747.93,
+      "volume_5m": 5181.84,
+      "volume_1h": 304133.25,
+      "volume_24h": 539039.63,
+      "vol_accel": 0.2,
+      "change_5m": -0.3,
+      "change_1h": 106.0,
+      "change_24h": 439.0,
+      "fdv": 317101.0,
+      "fdv_liq_ratio": 8.63,
+      "pair_age_hours": 1.16,
+      "buys_5m": 1493,
+      "sells_5m": 308,
+      "buys_1h": 15948,
+      "sells_1h": 5547,
+      "txns_24h": 23534,
+      "buy_ratio_5m": 0.829,
+      "buy_ratio_1h": 0.742,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $45,074 · accel 0.9x · 1283B/550S (5m)",
-      "signal_score": 75,
+      "risk_reason": "liq $36,748 · accel 0.2x · 1493B/308S (5m)",
+      "signal_score": 91,
       "priority_lead": false,
       "seat_notes": [],
       "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (-11.0%, requis +0.8 a +15.0)"
+      "entry_reason": "momentum 5m hors zone (-0.3%, requis +0.8 a +15.0)"
     },
     {
-      "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
-      "symbol": "PEACE",
-      "name": "Peace Coin",
+      "mint": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
+      "symbol": "67",
+      "name": "The Official 67 Coin",
       "dex_id": "pumpswap",
-      "pair_address": "BGdc1Yak6opckeWT8CBb6q8omYjHFbTMu4r3Kvon6EBD",
-      "dex_url": "https://dexscreener.com/solana/bgdc1yak6opckewt8cbb6q8omyjhfbtmu4r3kvon6ebd",
-      "price_usd": 0.0001787,
-      "liquidity_usd": 26804.2,
-      "volume_5m": 4380.85,
-      "volume_1h": 273787.14,
-      "volume_24h": 273787.14,
-      "vol_accel": 0.19,
-      "change_5m": -8.55,
-      "change_1h": 165.0,
-      "change_24h": 165.0,
-      "fdv": 178726.0,
-      "fdv_liq_ratio": 6.67,
-      "pair_age_hours": 0.42,
-      "buys_5m": 582,
-      "sells_5m": 381,
-      "buys_1h": 4831,
-      "sells_1h": 1963,
-      "txns_24h": 6794,
-      "buy_ratio_5m": 0.604,
-      "buy_ratio_1h": 0.711,
+      "pair_address": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
+      "dex_url": "https://dexscreener.com/solana/dmafl613xtipua3jfnyczavwt7xsiyf9cr3qmrmzqhb6",
+      "price_usd": 0.001205,
+      "liquidity_usd": 211008.12,
+      "volume_5m": 588.59,
+      "volume_1h": 738.6,
+      "volume_24h": 61838.12,
+      "vol_accel": 9.56,
+      "change_5m": 0.95,
+      "change_1h": 0.49,
+      "change_24h": 0.31,
+      "fdv": 1204862.0,
+      "fdv_liq_ratio": 5.71,
+      "pair_age_hours": 11169.89,
+      "buys_5m": 3,
+      "sells_5m": 0,
+      "buys_1h": 17,
+      "sells_1h": 2,
+      "txns_24h": 816,
+      "buy_ratio_5m": 1.0,
+      "buy_ratio_1h": 0.895,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $26,804 · accel 0.2x · 582B/381S (5m)",
-      "signal_score": 74,
+      "risk_reason": "liq $211,008 · accel 9.6x · 3B/0S (5m)",
+      "signal_score": 81,
       "priority_lead": false,
       "seat_notes": [],
       "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (-8.6%, requis +0.8 a +15.0)"
+      "entry_reason": "activite 5m trop faible (3 achats < 8)"
     },
     {
       "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
@@ -4724,202 +4622,66 @@
       "dex_id": "pumpswap",
       "pair_address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
       "dex_url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
-      "price_usd": 0.000457,
-      "liquidity_usd": 50052.97,
-      "volume_5m": 3035.24,
-      "volume_1h": 35598.56,
-      "volume_24h": 2862709.48,
-      "vol_accel": 1.02,
-      "change_5m": -2.07,
-      "change_1h": 11.61,
-      "change_24h": 1680.0,
-      "fdv": 457088.0,
-      "fdv_liq_ratio": 9.13,
-      "pair_age_hours": 15.53,
-      "buys_5m": 54,
-      "sells_5m": 36,
-      "buys_1h": 689,
-      "sells_1h": 517,
-      "txns_24h": 81593,
-      "buy_ratio_5m": 0.6,
-      "buy_ratio_1h": 0.571,
+      "price_usd": 0.0004832,
+      "liquidity_usd": 51595.39,
+      "volume_5m": 2380.67,
+      "volume_1h": 34739.86,
+      "volume_24h": 2866478.42,
+      "vol_accel": 0.82,
+      "change_5m": 5.2,
+      "change_1h": 13.86,
+      "change_24h": 1782.0,
+      "fdv": 483258.0,
+      "fdv_liq_ratio": 9.37,
+      "pair_age_hours": 15.69,
+      "buys_5m": 39,
+      "sells_5m": 23,
+      "buys_1h": 806,
+      "sells_1h": 510,
+      "txns_24h": 81844,
+      "buy_ratio_5m": 0.629,
+      "buy_ratio_1h": 0.612,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $50,053 · accel 1.0x · 54B/36S (5m)",
-      "signal_score": 67,
+      "risk_reason": "liq $51,595 · accel 0.8x · 39B/23S (5m)",
+      "signal_score": 75,
       "priority_lead": false,
       "seat_notes": [],
       "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (-2.1%, requis +0.8 a +15.0)"
+      "entry_reason": "acceleration volume faible (0.82x < 1.5x)"
     },
     {
-      "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-      "symbol": "Qavvi",
-      "name": "Qavvi",
+      "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
+      "symbol": "WAGMI",
+      "name": "We’re All Gonna Make It",
       "dex_id": "pumpswap",
-      "pair_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-      "dex_url": "https://dexscreener.com/solana/9wvufh1zewi4ejtkutuofkbuwcnjd75qv1xzenv8shmj",
-      "price_usd": 0.0001959,
-      "liquidity_usd": 34366.68,
-      "volume_5m": 1826.47,
-      "volume_1h": 7086.35,
-      "volume_24h": 77311.75,
-      "vol_accel": 3.09,
-      "change_5m": 11.69,
-      "change_1h": 12.33,
-      "change_24h": -19.41,
-      "fdv": 195765.0,
-      "fdv_liq_ratio": 5.7,
-      "pair_age_hours": 145.43,
-      "buys_5m": 15,
-      "sells_5m": 41,
-      "buys_1h": 91,
-      "sells_1h": 80,
-      "txns_24h": 2235,
-      "buy_ratio_5m": 0.268,
-      "buy_ratio_1h": 0.532,
+      "pair_address": "9koQbSXqviVFtT3LyUvgjx3o4gsqhYqiDMuHvkcnb4S6",
+      "dex_url": "https://dexscreener.com/solana/9koqbsxqvivftt3lyuvgjx3o4gsqhyqidmuhvkcnb4s6",
+      "price_usd": 9.022e-05,
+      "liquidity_usd": 18500.32,
+      "volume_5m": 6199.76,
+      "volume_1h": 79162.79,
+      "volume_24h": 79162.79,
+      "vol_accel": 0.94,
+      "change_5m": -14.73,
+      "change_1h": 102.0,
+      "change_24h": 102.0,
+      "fdv": 90181.0,
+      "fdv_liq_ratio": 4.87,
+      "pair_age_hours": 0.86,
+      "buys_5m": 460,
+      "sells_5m": 132,
+      "buys_1h": 5011,
+      "sells_1h": 1094,
+      "txns_24h": 6105,
+      "buy_ratio_5m": 0.777,
+      "buy_ratio_1h": 0.821,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $34,367 · accel 3.1x · 15B/41S (5m)",
-      "signal_score": 66,
+      "risk_reason": "liq $18,500 · accel 0.9x · 460B/132S (5m)",
+      "signal_score": 73,
       "priority_lead": false,
       "seat_notes": [],
       "entry_ok": false,
-      "entry_reason": "acheteurs 5m non dominants (15B/41S)"
-    },
-    {
-      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "name": "TwoStrangers",
-      "dex_id": "pumpswap",
-      "pair_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "dex_url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-      "price_usd": 0.0004643,
-      "liquidity_usd": 67457.71,
-      "volume_5m": 43.6,
-      "volume_1h": 17480.77,
-      "volume_24h": 205335.21,
-      "vol_accel": 0.03,
-      "change_5m": 0.01,
-      "change_1h": -10.3,
-      "change_24h": -45.76,
-      "fdv": 464352.0,
-      "fdv_liq_ratio": 6.88,
-      "pair_age_hours": 463.09,
-      "buys_5m": 29,
-      "sells_5m": 1,
-      "buys_1h": 169,
-      "sells_1h": 101,
-      "txns_24h": 3492,
-      "buy_ratio_5m": 0.967,
-      "buy_ratio_1h": 0.626,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $67,458 · accel 0.0x · 29B/1S (5m)",
-      "signal_score": 65,
-      "priority_lead": false,
-      "seat_notes": [],
-      "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (+0.0%, requis +0.8 a +15.0)"
-    },
-    {
-      "mint": "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump",
-      "symbol": "Wow",
-      "name": "Wow cat",
-      "dex_id": "pumpswap",
-      "pair_address": "EvffEqBhYngYe4g6Vqga7VZKLjSnYVWbLmSAW8XML5ND",
-      "dex_url": "https://dexscreener.com/solana/evffeqbhyngye4g6vqga7vzkljsnyvwblmsaw8xml5nd",
-      "price_usd": 0.0001543,
-      "liquidity_usd": 29038.5,
-      "volume_5m": 279.73,
-      "volume_1h": 6601.55,
-      "volume_24h": 42699.58,
-      "vol_accel": 0.51,
-      "change_5m": -2.29,
-      "change_1h": 54.32,
-      "change_24h": 23.27,
-      "fdv": 146853.0,
-      "fdv_liq_ratio": 5.06,
-      "pair_age_hours": 883.21,
-      "buys_5m": 11,
-      "sells_5m": 2,
-      "buys_1h": 71,
-      "sells_1h": 73,
-      "txns_24h": 1313,
-      "buy_ratio_5m": 0.846,
-      "buy_ratio_1h": 0.493,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $29,038 · accel 0.5x · 11B/2S (5m)",
-      "signal_score": 63,
-      "priority_lead": false,
-      "seat_notes": [],
-      "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (-2.3%, requis +0.8 a +15.0)"
-    },
-    {
-      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
-      "symbol": "TROLL",
-      "name": "TROLL",
-      "dex_id": "pumpswap",
-      "pair_address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
-      "dex_url": "https://dexscreener.com/solana/4w2cysotx6czaugmmwg13hdpy4qemg2czekyeqyk9ama",
-      "price_usd": 0.02773,
-      "liquidity_usd": 1910246.16,
-      "volume_5m": 929.78,
-      "volume_1h": 31176.73,
-      "volume_24h": 1182328.74,
-      "vol_accel": 0.36,
-      "change_5m": -0.41,
-      "change_1h": 2.94,
-      "change_24h": 16.0,
-      "fdv": 27703046.0,
-      "fdv_liq_ratio": 14.5,
-      "pair_age_hours": 14808.75,
-      "buys_5m": 11,
-      "sells_5m": 3,
-      "buys_1h": 94,
-      "sells_1h": 69,
-      "txns_24h": 6352,
-      "buy_ratio_5m": 0.786,
-      "buy_ratio_1h": 0.577,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $1,910,246 · accel 0.4x · 11B/3S (5m)",
-      "signal_score": 63,
-      "priority_lead": false,
-      "seat_notes": [],
-      "entry_ok": false,
-      "entry_reason": "momentum 5m hors zone (-0.4%, requis +0.8 a +15.0)"
-    },
-    {
-      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-      "symbol": "PCT",
-      "name": "PCT",
-      "dex_id": "pumpswap",
-      "pair_address": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
-      "dex_url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
-      "price_usd": 0.0004031,
-      "liquidity_usd": 49057.46,
-      "volume_5m": 3400.24,
-      "volume_1h": 70040.77,
-      "volume_24h": 2968341.97,
-      "vol_accel": 0.58,
-      "change_5m": 9.11,
-      "change_1h": -3.78,
-      "change_24h": 1522.0,
-      "fdv": 403188.0,
-      "fdv_liq_ratio": 8.22,
-      "pair_age_hours": 18.12,
-      "buys_5m": 36,
-      "sells_5m": 39,
-      "buys_1h": 754,
-      "sells_1h": 753,
-      "txns_24h": 74027,
-      "buy_ratio_5m": 0.48,
-      "buy_ratio_1h": 0.5,
-      "risk_verdict": "CLEAR",
-      "risk_reason": "liq $49,057 · accel 0.6x · 36B/39S (5m)",
-      "signal_score": 62,
-      "priority_lead": false,
-      "seat_notes": [],
-      "entry_ok": false,
-      "entry_reason": "variation 1h hors zone (-3.8%, requis +0.0 a +120.0)"
+      "entry_reason": "momentum 5m hors zone (-14.7%, requis +0.8 a +15.0)"
     },
     {
       "mint": "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump",
@@ -4928,30 +4690,66 @@
       "dex_id": "pumpswap",
       "pair_address": "ERHao8FyThQqP94XzYffin59DZAvXzXWQ8aJptmUJFxP",
       "dex_url": "https://dexscreener.com/solana/erhao8fythqqp94xzyffin59dzavxzxwq8ajptmujfxp",
-      "price_usd": 0.0001286,
-      "liquidity_usd": 28990.6,
-      "volume_5m": 2237.86,
-      "volume_1h": 29795.52,
-      "volume_24h": 468301.05,
+      "price_usd": 0.0001272,
+      "liquidity_usd": 28889.29,
+      "volume_5m": 2228.63,
+      "volume_1h": 29606.28,
+      "volume_24h": 472640.46,
       "vol_accel": 0.9,
-      "change_5m": -2.49,
-      "change_1h": 7.72,
-      "change_24h": 427.0,
-      "fdv": 128673.0,
-      "fdv_liq_ratio": 4.44,
-      "pair_age_hours": 12.33,
-      "buys_5m": 437,
-      "sells_5m": 365,
-      "buys_1h": 6890,
-      "sells_1h": 3713,
-      "txns_24h": 54358,
-      "buy_ratio_5m": 0.545,
-      "buy_ratio_1h": 0.65,
+      "change_5m": 0.5,
+      "change_1h": 14.06,
+      "change_24h": 421.0,
+      "fdv": 127288.0,
+      "fdv_liq_ratio": 4.41,
+      "pair_age_hours": 12.49,
+      "buys_5m": 456,
+      "sells_5m": 363,
+      "buys_1h": 6699,
+      "sells_1h": 3817,
+      "txns_24h": 56028,
+      "buy_ratio_5m": 0.557,
+      "buy_ratio_1h": 0.637,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $28,991 · accel 0.9x · 437B/365S (5m)",
-      "signal_score": 61,
+      "risk_reason": "liq $28,889 · accel 0.9x · 456B/363S (5m)",
+      "signal_score": 66,
       "priority_lead": false,
-      "seat_notes": []
+      "seat_notes": [],
+      "entry_ok": false,
+      "entry_reason": "momentum 5m hors zone (+0.5%, requis +0.8 a +15.0)"
+    },
+    {
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "name": "TROLL",
+      "dex_id": "pumpswap",
+      "pair_address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "dex_url": "https://dexscreener.com/solana/4w2cysotx6czaugmmwg13hdpy4qemg2czekyeqyk9ama",
+      "price_usd": 0.02793,
+      "liquidity_usd": 1920799.13,
+      "volume_5m": 305.16,
+      "volume_1h": 33255.03,
+      "volume_24h": 1182221.18,
+      "vol_accel": 0.11,
+      "change_5m": 0.32,
+      "change_1h": 3.22,
+      "change_24h": 16.9,
+      "fdv": 27900850.0,
+      "fdv_liq_ratio": 14.53,
+      "pair_age_hours": 14808.91,
+      "buys_5m": 11,
+      "sells_5m": 2,
+      "buys_1h": 102,
+      "sells_1h": 70,
+      "txns_24h": 6359,
+      "buy_ratio_5m": 0.846,
+      "buy_ratio_1h": 0.593,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $1,920,799 · accel 0.1x · 11B/2S (5m)",
+      "signal_score": 66,
+      "priority_lead": false,
+      "seat_notes": [],
+      "entry_ok": false,
+      "entry_reason": "momentum 5m hors zone (+0.3%, requis +0.8 a +15.0)"
     },
     {
       "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
@@ -4960,59 +4758,219 @@
       "dex_id": "pumpswap",
       "pair_address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
       "dex_url": "https://dexscreener.com/solana/b6kc6jobredbvvn8w58j7vr1bifmdwp6whvpe2n5fz2q",
-      "price_usd": 0.0001237,
-      "liquidity_usd": 26272.6,
-      "volume_5m": 2841.47,
-      "volume_1h": 18798.25,
-      "volume_24h": 733103.67,
-      "vol_accel": 1.81,
-      "change_5m": -4.84,
-      "change_1h": 0.73,
-      "change_24h": -72.35,
-      "fdv": 123780.0,
-      "fdv_liq_ratio": 4.71,
-      "pair_age_hours": 39.23,
-      "buys_5m": 40,
-      "sells_5m": 31,
-      "buys_1h": 322,
-      "sells_1h": 231,
-      "txns_24h": 19471,
-      "buy_ratio_5m": 0.563,
-      "buy_ratio_1h": 0.582,
+      "price_usd": 0.000121,
+      "liquidity_usd": 26042.52,
+      "volume_5m": 1455.55,
+      "volume_1h": 18982.75,
+      "volume_24h": 727108.33,
+      "vol_accel": 0.92,
+      "change_5m": 0.44,
+      "change_1h": -4.35,
+      "change_24h": -73.46,
+      "fdv": 121060.0,
+      "fdv_liq_ratio": 4.65,
+      "pair_age_hours": 39.39,
+      "buys_5m": 23,
+      "sells_5m": 7,
+      "buys_1h": 333,
+      "sells_1h": 206,
+      "txns_24h": 19330,
+      "buy_ratio_5m": 0.767,
+      "buy_ratio_1h": 0.618,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $26,273 · accel 1.8x · 40B/31S (5m)",
+      "risk_reason": "liq $26,043 · accel 0.9x · 23B/7S (5m)",
+      "signal_score": 61,
+      "priority_lead": false,
+      "seat_notes": []
+    },
+    {
+      "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
+      "symbol": "reCash",
+      "name": "Rebase Cash",
+      "dex_id": "raydium",
+      "pair_address": "EuVrTxjeDgGmMopyf28fTQSvkHYMdMYqJpE12W9a2Yw1",
+      "dex_url": "https://dexscreener.com/solana/euvrtxjedggmmopyf28ftqsvkhymdmyqjpe12w9a2yw1",
+      "price_usd": 3.62,
+      "liquidity_usd": 28678.66,
+      "volume_5m": 1.47,
+      "volume_1h": 463.49,
+      "volume_24h": 65109.77,
+      "vol_accel": 0.04,
+      "change_5m": 0.02,
+      "change_1h": 0.46,
+      "change_24h": 258.0,
+      "fdv": 36227.0,
+      "fdv_liq_ratio": 1.26,
+      "pair_age_hours": 19.48,
+      "buys_5m": 1,
+      "sells_5m": 0,
+      "buys_1h": 9,
+      "sells_1h": 3,
+      "txns_24h": 1289,
+      "buy_ratio_5m": 1.0,
+      "buy_ratio_1h": 0.75,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $28,679 · accel 0.0x · 1B/0S (5m)",
+      "signal_score": 61,
+      "priority_lead": false,
+      "seat_notes": []
+    },
+    {
+      "mint": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
+      "symbol": "MEOWZILLA",
+      "name": "Meowzilla",
+      "dex_id": "pumpswap",
+      "pair_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
+      "dex_url": "https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf",
+      "price_usd": 0.002853,
+      "liquidity_usd": 117044.09,
+      "volume_5m": 2704.91,
+      "volume_1h": 28311.23,
+      "volume_24h": 2469253.95,
+      "vol_accel": 1.15,
+      "change_5m": 2.29,
+      "change_1h": 7.02,
+      "change_24h": 2764.0,
+      "fdv": 2853478.0,
+      "fdv_liq_ratio": 24.38,
+      "pair_age_hours": 23.83,
+      "buys_5m": 377,
+      "sells_5m": 459,
+      "buys_1h": 4870,
+      "sells_1h": 5595,
+      "txns_24h": 174354,
+      "buy_ratio_5m": 0.451,
+      "buy_ratio_1h": 0.465,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $117,044 · accel 1.1x · 377B/459S (5m)",
+      "signal_score": 60,
+      "priority_lead": false,
+      "seat_notes": []
+    },
+    {
+      "mint": "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump",
+      "symbol": "Wow",
+      "name": "Wow cat",
+      "dex_id": "pumpswap",
+      "pair_address": "EvffEqBhYngYe4g6Vqga7VZKLjSnYVWbLmSAW8XML5ND",
+      "dex_url": "https://dexscreener.com/solana/evffeqbhyngye4g6vqga7vzkljsnyvwblmsaw8xml5nd",
+      "price_usd": 0.0001638,
+      "liquidity_usd": 30018.97,
+      "volume_5m": 831.18,
+      "volume_1h": 5771.26,
+      "volume_24h": 43766.56,
+      "vol_accel": 1.73,
+      "change_5m": 7.53,
+      "change_1h": 25.79,
+      "change_24h": 28.96,
+      "fdv": 155925.0,
+      "fdv_liq_ratio": 5.19,
+      "pair_age_hours": 883.36,
+      "buys_5m": 6,
+      "sells_5m": 10,
+      "buys_1h": 76,
+      "sells_1h": 70,
+      "txns_24h": 1331,
+      "buy_ratio_5m": 0.375,
+      "buy_ratio_1h": 0.521,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $30,019 · accel 1.7x · 6B/10S (5m)",
+      "signal_score": 59,
+      "priority_lead": false,
+      "seat_notes": []
+    },
+    {
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "name": "パンチ",
+      "dex_id": "pumpswap",
+      "pair_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "dex_url": "https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq",
+      "price_usd": 0.0008052,
+      "liquidity_usd": 209589.23,
+      "volume_5m": 269.06,
+      "volume_1h": 4550.96,
+      "volume_24h": 232550.45,
+      "vol_accel": 0.71,
+      "change_5m": 0.55,
+      "change_1h": 2.33,
+      "change_24h": 57.42,
+      "fdv": 805030.0,
+      "fdv_liq_ratio": 3.84,
+      "pair_age_hours": 7834.4,
+      "buys_5m": 1,
+      "sells_5m": 0,
+      "buys_1h": 23,
+      "sells_1h": 15,
+      "txns_24h": 2195,
+      "buy_ratio_5m": 1.0,
+      "buy_ratio_1h": 0.605,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $209,589 · accel 0.7x · 1B/0S (5m)",
+      "signal_score": 59,
+      "priority_lead": false,
+      "seat_notes": []
+    },
+    {
+      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "symbol": "TAPP",
+      "name": "tapp",
+      "dex_id": "pumpswap",
+      "pair_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+      "dex_url": "https://dexscreener.com/solana/hqoce93wzqivud65qcuzkjwtaow1d1herwsswqu4gbfn",
+      "price_usd": 0.0002054,
+      "liquidity_usd": 37172.73,
+      "volume_5m": 487.68,
+      "volume_1h": 27990.23,
+      "volume_24h": 446625.98,
+      "vol_accel": 0.21,
+      "change_5m": -0.15,
+      "change_1h": 24.06,
+      "change_24h": -27.21,
+      "fdv": 205055.0,
+      "fdv_liq_ratio": 5.52,
+      "pair_age_hours": 74.76,
+      "buys_5m": 12,
+      "sells_5m": 6,
+      "buys_1h": 225,
+      "sells_1h": 306,
+      "txns_24h": 11261,
+      "buy_ratio_5m": 0.667,
+      "buy_ratio_1h": 0.424,
+      "risk_verdict": "CLEAR",
+      "risk_reason": "liq $37,173 · accel 0.2x · 12B/6S (5m)",
       "signal_score": 58,
       "priority_lead": false,
       "seat_notes": []
     },
     {
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "name": "Solana Classic",
+      "mint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "symbol": "NIO",
+      "name": "Nigga Its Over",
       "dex_id": "pumpswap",
-      "pair_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "dex_url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc",
-      "price_usd": 0.0005948,
-      "liquidity_usd": 71032.05,
-      "volume_5m": 240.98,
-      "volume_1h": 12910.84,
-      "volume_24h": 323210.15,
-      "vol_accel": 0.22,
-      "change_5m": 0.94,
-      "change_1h": -10.24,
-      "change_24h": -55.86,
-      "fdv": 594830.0,
-      "fdv_liq_ratio": 8.37,
-      "pair_age_hours": 186.79,
-      "buys_5m": 5,
-      "sells_5m": 1,
-      "buys_1h": 134,
-      "sells_1h": 116,
-      "txns_24h": 5943,
-      "buy_ratio_5m": 0.833,
-      "buy_ratio_1h": 0.536,
+      "pair_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "dex_url": "https://dexscreener.com/solana/b4wmjc6pvjctu3qsvs3ett9mr4m5v5jbkrqctwantc71",
+      "price_usd": 0.0006466,
+      "liquidity_usd": 98775.04,
+      "volume_5m": 15.03,
+      "volume_1h": 3300.44,
+      "volume_24h": 114273.81,
+      "vol_accel": 0.05,
+      "change_5m": 1.06,
+      "change_1h": 1.76,
+      "change_24h": 7.81,
+      "fdv": 616127.0,
+      "fdv_liq_ratio": 6.24,
+      "pair_age_hours": 1635.45,
+      "buys_5m": 1,
+      "sells_5m": 0,
+      "buys_1h": 32,
+      "sells_1h": 30,
+      "txns_24h": 1747,
+      "buy_ratio_5m": 1.0,
+      "buy_ratio_1h": 0.516,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $71,032 · accel 0.2x · 5B/1S (5m)",
+      "risk_reason": "liq $98,775 · accel 0.1x · 1B/0S (5m)",
       "signal_score": 58,
       "priority_lead": false,
       "seat_notes": []
@@ -5024,33 +4982,152 @@
       "dex_id": "raydium",
       "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
       "dex_url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "price_usd": 0.001646,
-      "liquidity_usd": 88664.65,
-      "volume_5m": 98.59,
-      "volume_1h": 2951.95,
-      "volume_24h": 83384.43,
-      "vol_accel": 0.4,
-      "change_5m": -0.18,
-      "change_1h": 0.51,
-      "change_24h": -24.08,
-      "fdv": 1646833.0,
-      "fdv_liq_ratio": 18.57,
-      "pair_age_hours": 500.74,
-      "buys_5m": 69,
-      "sells_5m": 26,
-      "buys_1h": 1002,
-      "sells_1h": 347,
-      "txns_24h": 34335,
-      "buy_ratio_5m": 0.726,
-      "buy_ratio_1h": 0.743,
+      "price_usd": 0.001664,
+      "liquidity_usd": 89322.5,
+      "volume_5m": 4.5,
+      "volume_1h": 2758.22,
+      "volume_24h": 82370.27,
+      "vol_accel": 0.02,
+      "change_5m": -0.02,
+      "change_1h": 1.5,
+      "change_24h": -22.89,
+      "fdv": 1664311.0,
+      "fdv_liq_ratio": 18.63,
+      "pair_age_hours": 500.9,
+      "buys_5m": 74,
+      "sells_5m": 24,
+      "buys_1h": 1007,
+      "sells_1h": 344,
+      "txns_24h": 34332,
+      "buy_ratio_5m": 0.755,
+      "buy_ratio_1h": 0.745,
       "risk_verdict": "CLEAR",
-      "risk_reason": "liq $88,665 · accel 0.4x · 69B/26S (5m)",
-      "signal_score": 57,
+      "risk_reason": "liq $89,322 · accel 0.0x · 74B/24S (5m)",
+      "signal_score": 58,
       "priority_lead": false,
       "seat_notes": []
     }
   ],
   "activity_log": [
+    {
+      "ts": "2026-12-28T19:24:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (41 CLEAR, 71 KILL) · top PEACE (97/100, accel 0.1x)"
+    },
+    {
+      "ts": "2026-12-28T19:24:26Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (40 CLEAR, 72 KILL) · top PEACE (96/100, accel 0.1x)"
+    },
+    {
+      "ts": "2026-12-28T19:23:57Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (40 CLEAR, 72 KILL) · top PEACE (96/100, accel 0.1x)"
+    },
+    {
+      "ts": "2026-12-28T19:23:26Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (36 CLEAR, 76 KILL) · top PEACE (98/100, accel 0.1x)"
+    },
+    {
+      "ts": "2026-12-28T19:22:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (23 CLEAR, 89 KILL) · top PEACE (93/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:22:26Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top PEACE (94/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:21:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "WAGMI",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAGMI (100/100, accel 1.1x)"
+    },
+    {
+      "ts": "2026-12-28T19:21:26Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "WAGMI",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (41 CLEAR, 71 KILL) · top WAGMI (98/100, accel 1.0x)"
+    },
+    {
+      "ts": "2026-12-28T19:20:57Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "WAGMI",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (42 CLEAR, 70 KILL) · top WAGMI (100/100, accel 0.9x)"
+    },
+    {
+      "ts": "2026-12-28T19:20:27Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "WAGMI",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (42 CLEAR, 70 KILL) · top WAGMI (100/100, accel 0.8x)"
+    },
+    {
+      "ts": "2026-12-28T19:19:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (34 CLEAR, 78 KILL) · top PEACE (90/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:19:27Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (19 CLEAR, 93 KILL) · top PEACE (88/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:18:57Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (41 CLEAR, 71 KILL) · top PEACE (89/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:18:27Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (41 CLEAR, 71 KILL) · top PEACE (92/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:17:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (41 CLEAR, 71 KILL) · top PEACE (88/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:17:26Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "PEACE",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top PEACE (86/100, accel 0.2x)"
+    },
+    {
+      "ts": "2026-12-28T19:16:56Z",
+      "seat": "SCOUT",
+      "action": "SCAN",
+      "symbol": "Max",
+      "message": "V4 EXPERT: 112 memecoins Solana scannes (42 CLEAR, 70 KILL) · top Max (86/100, accel 1.2x)"
+    },
     {
       "ts": "2026-12-28T19:15:38Z",
       "seat": "SCOUT",
@@ -5631,863 +5708,9 @@
       "action": "SCAN",
       "symbol": "WAR",
       "message": "V4 EXPERT: 112 memecoins Solana scannes (25 CLEAR, 87 KILL) · top WAR (100/100, accel 1.1x)"
-    },
-    {
-      "ts": "2026-12-28T18:32:35Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (100/100, accel 1.0x)"
-    },
-    {
-      "ts": "2026-12-28T18:32:05Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (100/100, accel 1.1x)"
-    },
-    {
-      "ts": "2026-12-28T18:31:34Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (75/100, accel 0.9x)"
-    },
-    {
-      "ts": "2026-12-28T18:31:05Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (96/100, accel 1.2x)"
-    },
-    {
-      "ts": "2026-12-28T18:30:35Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (76/100, accel 1.1x)"
-    },
-    {
-      "ts": "2026-12-28T18:30:05Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (36 CLEAR, 76 KILL) · top WAR (85/100, accel 1.4x)"
-    },
-    {
-      "ts": "2026-12-28T18:29:34Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (24 CLEAR, 88 KILL) · top WAR (91/100, accel 1.2x)"
-    },
-    {
-      "ts": "2026-12-28T18:29:04Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (96/100, accel 1.5x)"
-    },
-    {
-      "ts": "2026-12-28T18:28:34Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (89/100, accel 1.3x)"
-    },
-    {
-      "ts": "2026-12-28T18:28:03Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (92/100, accel 1.8x)"
-    },
-    {
-      "ts": "2026-12-28T18:27:33Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (100/100, accel 1.6x)"
-    },
-    {
-      "ts": "2026-12-28T18:27:03Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (100/100, accel 1.9x)"
-    },
-    {
-      "ts": "2026-12-28T18:26:33Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (36 CLEAR, 76 KILL) · top WAR (100/100, accel 1.7x)"
-    },
-    {
-      "ts": "2026-12-28T18:26:03Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (26 CLEAR, 86 KILL) · top WAR (100/100, accel 1.6x)"
-    },
-    {
-      "ts": "2026-12-28T18:25:34Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (100/100, accel 1.4x)"
-    },
-    {
-      "ts": "2026-12-28T18:25:04Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (43 CLEAR, 69 KILL) · top WAR (100/100, accel 4.0x)"
-    },
-    {
-      "ts": "2026-12-28T18:24:34Z",
-      "seat": "SCOUT",
-      "action": "SCAN",
-      "symbol": "WAR",
-      "message": "V4 EXPERT: 112 memecoins Solana scannes (44 CLEAR, 68 KILL) · top WAR (100/100, accel 3.8x)"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-28T19:00:41Z",
-      "equity_sol": 2.089592,
-      "equity_eur": 115.2001,
-      "pnl_sol": 0.275712,
-      "pnl_eur": 15.2001
-    },
-    {
-      "ts": "2026-12-28T19:00:46Z",
-      "equity_sol": 2.089592,
-      "equity_eur": 115.2001,
-      "pnl_sol": 0.275712,
-      "pnl_eur": 15.2001
-    },
-    {
-      "ts": "2026-12-28T19:00:50Z",
-      "equity_sol": 2.089592,
-      "equity_eur": 115.2001,
-      "pnl_sol": 0.275712,
-      "pnl_eur": 15.2001
-    },
-    {
-      "ts": "2026-12-28T19:00:56Z",
-      "equity_sol": 2.033741,
-      "equity_eur": 112.064,
-      "pnl_sol": 0.218938,
-      "pnl_eur": 12.064
-    },
-    {
-      "ts": "2026-12-28T19:01:01Z",
-      "equity_sol": 2.033741,
-      "equity_eur": 112.064,
-      "pnl_sol": 0.218938,
-      "pnl_eur": 12.064
-    },
-    {
-      "ts": "2026-12-28T19:01:06Z",
-      "equity_sol": 2.033741,
-      "equity_eur": 112.064,
-      "pnl_sol": 0.218938,
-      "pnl_eur": 12.064
-    },
-    {
-      "ts": "2026-12-28T19:01:11Z",
-      "equity_sol": 2.125816,
-      "equity_eur": 117.1574,
-      "pnl_sol": 0.31132,
-      "pnl_eur": 17.1574
-    },
-    {
-      "ts": "2026-12-28T19:01:16Z",
-      "equity_sol": 2.033741,
-      "equity_eur": 112.064,
-      "pnl_sol": 0.218938,
-      "pnl_eur": 12.064
-    },
-    {
-      "ts": "2026-12-28T19:01:21Z",
-      "equity_sol": 2.033741,
-      "equity_eur": 112.064,
-      "pnl_sol": 0.218938,
-      "pnl_eur": 12.064
-    },
-    {
-      "ts": "2026-12-28T19:01:26Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:31Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:33Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:38Z",
-      "equity_sol": 2.125816,
-      "equity_eur": 117.1574,
-      "pnl_sol": 0.31132,
-      "pnl_eur": 17.1574
-    },
-    {
-      "ts": "2026-12-28T19:01:43Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:48Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:52Z",
-      "equity_sol": 2.219962,
-      "equity_eur": 122.4954,
-      "pnl_sol": 0.40768,
-      "pnl_eur": 22.4954
-    },
-    {
-      "ts": "2026-12-28T19:01:57Z",
-      "equity_sol": 2.268938,
-      "equity_eur": 125.1533,
-      "pnl_sol": 0.456011,
-      "pnl_eur": 25.1533
-    },
-    {
-      "ts": "2026-12-28T19:02:03Z",
-      "equity_sol": 2.268938,
-      "equity_eur": 125.1533,
-      "pnl_sol": 0.456011,
-      "pnl_eur": 25.1533
-    },
-    {
-      "ts": "2026-12-28T19:02:07Z",
-      "equity_sol": 2.268938,
-      "equity_eur": 125.1533,
-      "pnl_sol": 0.456011,
-      "pnl_eur": 25.1533
-    },
-    {
-      "ts": "2026-12-28T19:02:12Z",
-      "equity_sol": 2.268938,
-      "equity_eur": 125.1533,
-      "pnl_sol": 0.456011,
-      "pnl_eur": 25.1533
-    },
-    {
-      "ts": "2026-12-28T19:02:17Z",
-      "equity_sol": 2.253231,
-      "equity_eur": 124.3859,
-      "pnl_sol": 0.441747,
-      "pnl_eur": 24.3859
-    },
-    {
-      "ts": "2026-12-28T19:02:22Z",
-      "equity_sol": 2.268938,
-      "equity_eur": 125.1533,
-      "pnl_sol": 0.456011,
-      "pnl_eur": 25.1533
-    },
-    {
-      "ts": "2026-12-28T19:02:27Z",
-      "equity_sol": 2.257059,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445574,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:33Z",
-      "equity_sol": 2.257059,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445574,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:38Z",
-      "equity_sol": 2.257059,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445574,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:43Z",
-      "equity_sol": 2.257059,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445574,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:48Z",
-      "equity_sol": 2.258857,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445929,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:53Z",
-      "equity_sol": 2.257059,
-      "equity_eur": 124.5972,
-      "pnl_sol": 0.445574,
-      "pnl_eur": 24.5972
-    },
-    {
-      "ts": "2026-12-28T19:02:58Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:03Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:07Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:13Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:18Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:22Z",
-      "equity_sol": 2.239533,
-      "equity_eur": 123.6297,
-      "pnl_sol": 0.428048,
-      "pnl_eur": 23.6297
-    },
-    {
-      "ts": "2026-12-28T19:03:27Z",
-      "equity_sol": 2.107657,
-      "equity_eur": 116.2455,
-      "pnl_sol": 0.294549,
-      "pnl_eur": 16.2455
-    },
-    {
-      "ts": "2026-12-28T19:03:33Z",
-      "equity_sol": 2.049587,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236478,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:03:38Z",
-      "equity_sol": 2.049587,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236478,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:03:43Z",
-      "equity_sol": 2.049587,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236478,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:03:48Z",
-      "equity_sol": 2.049587,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236478,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:03:53Z",
-      "equity_sol": 2.049587,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236478,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:03:58Z",
-      "equity_sol": 2.2284,
-      "equity_eur": 122.8735,
-      "pnl_sol": 0.414828,
-      "pnl_eur": 22.8735
-    },
-    {
-      "ts": "2026-12-28T19:04:03Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:08Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:13Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:17Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:23Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:27Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:32Z",
-      "equity_sol": 2.246126,
-      "equity_eur": 123.8299,
-      "pnl_sol": 0.432246,
-      "pnl_eur": 23.8299
-    },
-    {
-      "ts": "2026-12-28T19:04:38Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:04:43Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:04:48Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:04:53Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:04:58Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:05:02Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:05:07Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:05:12Z",
-      "equity_sol": 2.179305,
-      "equity_eur": 120.2045,
-      "pnl_sol": 0.366307,
-      "pnl_eur": 20.2045
-    },
-    {
-      "ts": "2026-12-28T19:05:17Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:22Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:27Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:32Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:37Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:42Z",
-      "equity_sol": 2.050111,
-      "equity_eur": 113.0427,
-      "pnl_sol": 0.236539,
-      "pnl_eur": 13.0427
-    },
-    {
-      "ts": "2026-12-28T19:05:47Z",
-      "equity_sol": 2.191291,
-      "equity_eur": 120.8273,
-      "pnl_sol": 0.377718,
-      "pnl_eur": 20.8273
-    },
-    {
-      "ts": "2026-12-28T19:05:53Z",
-      "equity_sol": 2.136633,
-      "equity_eur": 117.8135,
-      "pnl_sol": 0.323061,
-      "pnl_eur": 17.8135
-    },
-    {
-      "ts": "2026-12-28T19:05:58Z",
-      "equity_sol": 2.136633,
-      "equity_eur": 117.8135,
-      "pnl_sol": 0.323061,
-      "pnl_eur": 17.8135
-    },
-    {
-      "ts": "2026-12-28T19:06:03Z",
-      "equity_sol": 2.136633,
-      "equity_eur": 117.8135,
-      "pnl_sol": 0.323061,
-      "pnl_eur": 17.8135
-    },
-    {
-      "ts": "2026-12-28T19:06:08Z",
-      "equity_sol": 2.136633,
-      "equity_eur": 117.8135,
-      "pnl_sol": 0.323061,
-      "pnl_eur": 17.8135
-    },
-    {
-      "ts": "2026-12-28T19:06:13Z",
-      "equity_sol": 2.136633,
-      "equity_eur": 117.8135,
-      "pnl_sol": 0.323061,
-      "pnl_eur": 17.8135
-    },
-    {
-      "ts": "2026-12-28T19:06:18Z",
-      "equity_sol": 2.088184,
-      "equity_eur": 115.0444,
-      "pnl_sol": 0.273073,
-      "pnl_eur": 15.0444
-    },
-    {
-      "ts": "2026-12-28T19:06:24Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:29Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:34Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:39Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:44Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:49Z",
-      "equity_sol": 2.091616,
-      "equity_eur": 115.2335,
-      "pnl_sol": 0.276505,
-      "pnl_eur": 15.2335
-    },
-    {
-      "ts": "2026-12-28T19:06:54Z",
-      "equity_sol": 1.950998,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137425,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:06:59Z",
-      "equity_sol": 1.950998,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137425,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:04Z",
-      "equity_sol": 1.949973,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137353,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:09Z",
-      "equity_sol": 1.949973,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137353,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:14Z",
-      "equity_sol": 1.949973,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137353,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:19Z",
-      "equity_sol": 1.949973,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137353,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:25Z",
-      "equity_sol": 1.949973,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137353,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:29Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:35Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:40Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:45Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:49Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:54Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:07:59Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:04Z",
-      "equity_sol": 1.951329,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137449,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:09Z",
-      "equity_sol": 1.95166,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137472,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:14Z",
-      "equity_sol": 1.951991,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137495,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:19Z",
-      "equity_sol": 1.951991,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137495,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:24Z",
-      "equity_sol": 1.951991,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137495,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:29Z",
-      "equity_sol": 1.951991,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137495,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:34Z",
-      "equity_sol": 1.951991,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137495,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:39Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:45Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:50Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:08:55Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:09:00Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:09:05Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:09:10Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:09:14Z",
-      "equity_sol": 1.952322,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137519,
-      "pnl_eur": 7.5776
-    },
-    {
-      "ts": "2026-12-28T19:09:19Z",
-      "equity_sol": 1.953316,
-      "equity_eur": 107.5776,
-      "pnl_sol": 0.137589,
-      "pnl_eur": 7.5776
-    },
     {
       "ts": "2026-12-28T19:09:24Z",
       "equity_sol": 1.953316,
@@ -7012,28 +6235,761 @@
       "equity_eur": 107.5776,
       "pnl_sol": 0.137379,
       "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:15:42Z",
+      "equity_sol": 1.952322,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137519,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:15:47Z",
+      "equity_sol": 1.950337,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137379,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:15:52Z",
+      "equity_sol": 1.950337,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137379,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:15:57Z",
+      "equity_sol": 1.949907,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137348,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:16:50Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:16:56Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:00Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:05Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:10Z",
+      "equity_sol": 1.94796,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137211,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:15Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:20Z",
+      "equity_sol": 1.948983,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137283,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:25Z",
+      "equity_sol": 1.949511,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137321,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:30Z",
+      "equity_sol": 1.949511,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137321,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:36Z",
+      "equity_sol": 1.949511,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137321,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:40Z",
+      "equity_sol": 1.947367,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137169,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:46Z",
+      "equity_sol": 1.949511,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137321,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:51Z",
+      "equity_sol": 1.949511,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137321,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:17:55Z",
+      "equity_sol": 1.948488,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137248,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:00Z",
+      "equity_sol": 1.948488,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137248,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:06Z",
+      "equity_sol": 1.948488,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137248,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:11Z",
+      "equity_sol": 1.948488,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137248,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:16Z",
+      "equity_sol": 1.948488,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137248,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:21Z",
+      "equity_sol": 1.946379,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.1371,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:26Z",
+      "equity_sol": 1.947861,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137204,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:31Z",
+      "equity_sol": 1.947861,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137204,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:36Z",
+      "equity_sol": 1.947861,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137204,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:41Z",
+      "equity_sol": 1.947861,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137204,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:46Z",
+      "equity_sol": 1.947861,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137204,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:50Z",
+      "equity_sol": 1.948257,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137232,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:18:56Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:01Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:06Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:11Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:16Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:21Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:26Z",
+      "equity_sol": 1.94829,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137235,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:31Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:36Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:41Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:46Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:51Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:19:56Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:01Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:06Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:10Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:15Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:20Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:26Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:31Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:35Z",
+      "equity_sol": 1.944406,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.136961,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:40Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:45Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:51Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:20:56Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:01Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:05Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:10Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:15Z",
+      "equity_sol": 1.94605,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137077,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:20Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:25Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:30Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:35Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:40Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:45Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:50Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:21:55Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:00Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:06Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:11Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:15Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:20Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:25Z",
+      "equity_sol": 1.946708,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137123,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:30Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:36Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:40Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:46Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:50Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:22:55Z",
+      "equity_sol": 1.947037,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137146,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:00Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:05Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:10Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:16Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:20Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:25Z",
+      "equity_sol": 1.945392,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.13703,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:30Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:36Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:40Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:45Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:50Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:23:56Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:01Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:06Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:11Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:16Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:21Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:26Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:30Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:36Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:40Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:45Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:50Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:24:55Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:25:00Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:25:05Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
+    },
+    {
+      "ts": "2026-12-28T19:25:10Z",
+      "equity_sol": 1.945063,
+      "equity_eur": 107.5776,
+      "pnl_sol": 0.137007,
+      "pnl_eur": 7.5776
     }
   ],
   "seat_last_action": {
-    "SCOUT": "19:15:38Z · V4 EXPERT: 112 memecoins Solana scannes (31 CLEAR, 81 KILL) · top WAGMI (100/100, accel 1.4x)",
-    "RISK": "19:15:37Z · 31 CLEAR / 81 KILL (0 veto RISK)",
-    "SIGNAL": "19:15:37Z · Top WAGMI 100/100 (5m +38.1%, accel 1.4x)",
-    "CHIEF": "19:15:37Z · V4 EXPERT PAPER (SIMULÉ) · 0/4 pos. · equity 107.58 EUR",
+    "SCOUT": "19:25:10Z · 140 memecoins Solana (top: PEACE, accel 0.2x)",
+    "RISK": "19:25:10Z · 46 CLEAR / 94 KILL (0 veto RISK)",
+    "SIGNAL": "19:25:10Z · Top PEACE 100/100 (5m +17.2%, accel 0.2x)",
+    "CHIEF": "19:25:10Z · V4 EXPERT PAPER (SIMULÉ) · 0/4 pos. · equity 107.58 EUR",
     "SNIPER": "18:51:43Z · BUY PAPER [A+ RUNNER] WAGMI · 16.02 EUR @ $8.64321e-05 (score 100/100, accel 3.0x, liq $17,881, 2-tick OK)",
     "RUG": "19:06:49Z · Surveillance 1 pos. (WAGMI liq $18,570)",
     "EXIT": "19:06:55Z · SELL PAPER WAGMI (TP1_BE_STOP) +7.46 EUR (-1.6%)",
     "JOURNAL": "19:06:55Z · Cloture paper WAGMI enregistree dans ledger.sqlite"
   },
   "risk_summary": {
-    "clear": 31,
-    "kill": 81,
-    "latest_symbol": "WAGMI",
+    "clear": 46,
+    "kill": 94,
+    "latest_symbol": "PEACE",
     "latest_verdict": "CLEAR",
-    "latest_reason": "liq $20,971 · accel 1.4x · 434B/150S (5m)"
+    "latest_reason": "liq $29,705 · accel 0.2x · 523B/425S (5m)"
   },
-  "cooldowns": {
-    "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798485534.4868696
-  },
+  "cooldowns": {},
   "trade_timestamps": [
     1798483902.8348358,
     1798484149.2551703,
@@ -7054,7 +7010,7 @@
   "last_commands_processed": [],
   "leverage": 20.0,
   "max_leverage": 20.0,
-  "discovery_refreshed": false,
+  "discovery_refreshed": true,
   "starting_sol_price_eur": 55.169693,
   "scan_interval_sec": 4,
   "cooldown_reasons": {

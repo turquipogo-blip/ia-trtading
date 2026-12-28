@@ -35,3 +35,4 @@
 2026-12-28T18:51:43Z BUY PAPER WAGMI tier=A+ RUNNER seat=SNIPER leverage=x10 notional=160.20 EUR size=16.02 EUR (0.2902 SOL) px=$8.6432059e-05 slip=120.85bps fee=0.2760 EUR
 2026-12-28T18:55:50Z PARTIAL_TP1_40 WAGMI realised=+9.5585 EUR (+15.35%) slip=60.2bps fee=0.2755 EUR remaining=9.61 EUR
 2026-12-28T19:06:55Z SELL PAPER WAGMI seat=EXIT reason=TP1_BE_STOP leg=-1.8197 EUR total=+7.4628 EUR (-1.61%) slip=82.37bps fee=0.2757 EUR
+2026-12-28T19:16:50Z paper_trader V4 Expert demarre pid=6568 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)

@@ -24,3 +24,4 @@
 2026-12-28T18:00:22Z bridge demarre pid=30428 interval=2s (RESEARCH verifie)
 2026-12-28T18:48:08Z erreur collecte: PermissionError: [WinError 5] Accès refusé: 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\ia trtading\\runtime\\bridge_state.json.30428.tmp' -> 'C:\\Users\\annac\\Downloads\\PumpDesk-OctoDesk-Windows\\PumpDesk-OctoDesk-Windows\\ia trtading\\runtime\\bridge_state.json'
 2026-12-28T18:51:37Z bridge demarre pid=28520 interval=2s (RESEARCH verifie)
+2026-12-28T19:16:50Z bridge demarre pid=4904 interval=2s (RESEARCH verifie)
