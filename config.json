@@ -80,7 +80,11 @@
     "confirm_price_hold_ratio": 0.97,
     "base_slippage_bps": 25,
     "max_impact_bps": 400,
-    "sim_priority_fee_sol": 0.0005
+    "sim_priority_fee_sol": 0.0005,
+    "pre_tp_trail_arm_pct": 4,
+    "pre_tp_trail_distance_pct": 2,
+    "post_tp1_trail_arm_pct": 5,
+    "post_tp1_trail_distance_pct": 2.5
   },
-  "_comment": "PAPER uniquement. Hybride scalping-momentum cadence cible 3-4 trades/h (plafond 8), multi-paires DexScreener, levier 1x et filtres de risque."
+  "_comment": "PAPER uniquement. Hybride scalping-momentum avec trailing stop de protection des gains avant/apres TP1."
 }
