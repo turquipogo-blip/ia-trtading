@@ -53,3 +53,5 @@
 2026-12-28T20:07:42Z RISK · PAUSE 15m (3 pertes consecutives)
 2026-12-28T20:07:42Z SELL PAPER WAGMI seat=RISK reason=LIQUIDATED leg=-13.9537 EUR total=-14.5100 EUR (-6.52%) slip=175.84bps fee=0.0000 EUR
 2026-12-28T20:07:42Z CIRCUIT BREAKER triggered: equity=76.18 EUR <= floor=80.00 EUR
+2026-12-28T20:20:12Z paper_trader V4 Expert demarre pid=27696 mode=paper capital=100.0 EUR tierA=16.0% tierB=11.0% maxPos=4 interval=4s (100% SIMULE)
+2026-12-28T20:22:47Z RISK · Fin de pause 15m, reprise des entrees V3
