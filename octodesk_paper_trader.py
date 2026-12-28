@@ -439,8 +439,11 @@ def entry_filter(tok: dict, pcfg: dict) -> tuple[bool, str]:
     b5, s5 = tok["buys_5m"], tok["sells_5m"]
     if b5 < pcfg["min_buys_5m"]:
         return False, f"activite 5m trop faible ({b5} achats < {pcfg['min_buys_5m']})"
-    if not (b5 > s5):
-        return False, f"acheteurs 5m non dominants ({b5}B/{s5}S)"
+    # Eviter de rejeter les signaux a l'equilibre exact : le ratio et le score
+    # mesurent deja la pression acheteuse. Une domination stricte est exigee
+    # seulement lorsque le ratio depasse 50 %.
+    if b5 < s5:
+        return False, f"pression vendeuse 5m ({b5}B/{s5}S)"
     r5 = tok["buy_ratio_5m"]
     if r5 < pcfg["min_buy_ratio_5m"]:
         return False, f"ratio achats 5m {r5:.2f} < {pcfg['min_buy_ratio_5m']:.2f}"
