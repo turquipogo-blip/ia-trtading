@@ -9,7 +9,7 @@
 - **Levier simule:** x20 · notionnel restant 120.00 EUR · liquidation $0.00085807251
 - **Scale-out:** PARTIAL TP 50% PRIS (restant 60%, realise partiel +7.36 EUR)
 - **Prix entree simule:** $0.00089850525
-- **Prix actuel (DexScreener):** $0.0009654
-- **PnL latent:** +8.93 EUR (+7.45%) · pic +15.41%
-- **Liquidite entree / actuelle:** $221,106 / $230,112
+- **Prix actuel (DexScreener):** $0.0009412
+- **PnL latent:** +5.70 EUR (+4.75%) · pic +15.41%
+- **Liquidite entree / actuelle:** $221,106 / $227,220
 - **Raison entree:** score 74/100, accel 3.0x, liq $221,106, 2-tick OK
