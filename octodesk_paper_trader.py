@@ -2067,7 +2067,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
         and not halted
         and not st.get("circuit_breaker_triggered")
         and not st.get("tape_pause_active")
-        and st.get("market_regime", "NORMAL") != "DEFENSIVE"
         and st.get("capital_initialized")
     ):
         open_set = {p["mint"] for p in st["open_positions"]}
@@ -2088,7 +2087,11 @@ def run_cycle(cfg: dict, st: dict) -> None:
         buy_fee_est, _ = compute_sim_fee(st, pcfg, pcfg["leverage"])
         eligible_mints_this_cycle: set[str] = set()
         for tok in evaluated:
-            if tok["risk_verdict"] != "CLEAR" or tok["signal_score"] < pcfg["min_signal_score"]:
+            # En regime SOL defensif, on ne bloque plus toute activite :
+            # on releve le seuil de score pour garder seulement les signaux plus forts.
+            defensive = st.get("market_regime", "NORMAL") == "DEFENSIVE"
+            required_score = pcfg["min_signal_score"] + (8 if defensive else 0)
+            if tok["risk_verdict"] != "CLEAR" or tok["signal_score"] < required_score:
                 continue
             if tok["mint"] in open_set or tok["mint"] in st["cooldowns"] or tok["mint"] in blocked_mints:
                 continue
