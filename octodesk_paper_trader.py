@@ -291,6 +291,10 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "tp1_pct": tp1_pct,
         "tp1_fraction": tp1_frac,
         "tp1_be_floor_pct": max(0.0, float(merged.get("tp1_be_floor_pct", 1.8))),
+        "pre_tp_trail_arm_pct": max(1.0, float(merged.get("pre_tp_trail_arm_pct", 4.0))),
+        "pre_tp_trail_distance_pct": max(0.5, float(merged.get("pre_tp_trail_distance_pct", 2.0))),
+        "post_tp1_trail_arm_pct": max(1.0, float(merged.get("post_tp1_trail_arm_pct", 5.0))),
+        "post_tp1_trail_distance_pct": max(0.5, float(merged.get("post_tp1_trail_distance_pct", 2.5))),
         "tp2_pct": max(tp1_pct + 2.0, float(merged.get("tp2_pct", 28.0))),
         "tp2_fraction": tp2_frac,
         "partial_tp_pct": tp1_pct,
@@ -439,8 +443,11 @@ def entry_filter(tok: dict, pcfg: dict) -> tuple[bool, str]:
     b5, s5 = tok["buys_5m"], tok["sells_5m"]
     if b5 < pcfg["min_buys_5m"]:
         return False, f"activite 5m trop faible ({b5} achats < {pcfg['min_buys_5m']})"
-    if not (b5 > s5):
-        return False, f"acheteurs 5m non dominants ({b5}B/{s5}S)"
+    # Eviter de rejeter les signaux a l'equilibre exact : le ratio et le score
+    # mesurent deja la pression acheteuse. Une domination stricte est exigee
+    # seulement lorsque le ratio depasse 50 %.
+    if b5 < s5:
+        return False, f"pression vendeuse 5m ({b5}B/{s5}S)"
     r5 = tok["buy_ratio_5m"]
     if r5 < pcfg["min_buy_ratio_5m"]:
         return False, f"ratio achats 5m {r5:.2f} < {pcfg['min_buy_ratio_5m']:.2f}"
@@ -473,8 +480,10 @@ def compute_exec_slippage_bps(trade_eur: float, liquidity_usd: float, usd_eur: f
 
 
 def compute_sim_fee(st: dict, pcfg: dict, leverage: float = 1.0) -> tuple[float, float]:
-    """Frais de priorite Solana simules (en EUR et SOL), proportionnels au levier notionnel."""
-    fee_sol = max(0.0, float(pcfg.get("sim_priority_fee_sol", 0.0005))) * float(leverage)
+    """Frais fixes de priorite Solana simules (en EUR et SOL), independants du levier."""
+    # Un priority fee est un cout de transaction reseau : il ne doit pas etre
+    # multiplie par le levier notionnel de la position.
+    fee_sol = max(0.0, float(pcfg.get("sim_priority_fee_sol", 0.0005)))
     px_eur = sol_eur(st) or 0.0
     fee_eur = round(fee_sol * px_eur, 6) if px_eur > 0 else 0.0
     return fee_eur, round(fee_sol, 6)
@@ -755,10 +764,15 @@ def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, 
             return "MOONBAG_TRAIL"
         return None
 
-    # Stage 2 : Post-TP1 (60% restant) — vise TP2 @ +28% avec plancher BE @ +1.8%
+    # Stage 2 : Post-TP1 (60% restant). Le trailing protege le gain
+    # au lieu d'attendre passivement TP2 pendant un retournement.
     if pos.get("tp1_taken"):
         if raw_pnl_pct >= pcfg["tp2_pct"]:
             return "PARTIAL_TP2_35"
+        post_arm = float(pcfg.get("post_tp1_trail_arm_pct", 5.0))
+        post_dist = float(pcfg.get("post_tp1_trail_distance_pct", 2.5))
+        if peak_pnl_pct >= post_arm and (peak_pnl_pct - raw_pnl_pct) >= post_dist:
+            return "TP1_TRAIL_STOP"
         if raw_pnl_pct <= pcfg["tp1_be_floor_pct"]:
             return "TP1_BE_STOP"
         return None
@@ -766,6 +780,10 @@ def decide_exit(pos: dict, pcfg: dict, raw_pnl_pct: float, peak_pnl_pct: float, 
     # Stage 1 : Pre-TP1 (100% de la position)
     if raw_pnl_pct >= pcfg["tp1_pct"]:
         return "PARTIAL_TP1_40"
+    pre_arm = float(pcfg.get("pre_tp_trail_arm_pct", 4.0))
+    pre_dist = float(pcfg.get("pre_tp_trail_distance_pct", 2.0))
+    if peak_pnl_pct >= pre_arm and (peak_pnl_pct - raw_pnl_pct) >= pre_dist:
+        return "PEAK_TRAIL_STOP"
     if peak_pnl_pct >= pcfg["breakeven_arm_pct"] and raw_pnl_pct <= pcfg["breakeven_floor_pct"]:
         return "BREAKEVEN_STOP"
     if raw_pnl_pct <= pcfg["stop_loss_pct"]:
@@ -2065,7 +2083,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
         and not halted
         and not st.get("circuit_breaker_triggered")
         and not st.get("tape_pause_active")
-        and st.get("market_regime", "NORMAL") != "DEFENSIVE"
         and st.get("capital_initialized")
     ):
         open_set = {p["mint"] for p in st["open_positions"]}
@@ -2086,7 +2103,11 @@ def run_cycle(cfg: dict, st: dict) -> None:
         buy_fee_est, _ = compute_sim_fee(st, pcfg, pcfg["leverage"])
         eligible_mints_this_cycle: set[str] = set()
         for tok in evaluated:
-            if tok["risk_verdict"] != "CLEAR" or tok["signal_score"] < pcfg["min_signal_score"]:
+            # En regime SOL defensif, on ne bloque plus toute activite :
+            # on releve le seuil de score pour garder seulement les signaux plus forts.
+            defensive = st.get("market_regime", "NORMAL") == "DEFENSIVE"
+            required_score = pcfg["min_signal_score"] + (8 if defensive else 0)
+            if tok["risk_verdict"] != "CLEAR" or tok["signal_score"] < required_score:
                 continue
             if tok["mint"] in open_set or tok["mint"] in st["cooldowns"] or tok["mint"] in blocked_mints:
                 continue
