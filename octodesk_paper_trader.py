@@ -473,8 +473,10 @@ def compute_exec_slippage_bps(trade_eur: float, liquidity_usd: float, usd_eur: f
 
 
 def compute_sim_fee(st: dict, pcfg: dict, leverage: float = 1.0) -> tuple[float, float]:
-    """Frais de priorite Solana simules (en EUR et SOL), proportionnels au levier notionnel."""
-    fee_sol = max(0.0, float(pcfg.get("sim_priority_fee_sol", 0.0005))) * float(leverage)
+    """Frais fixes de priorite Solana simules (en EUR et SOL), independants du levier."""
+    # Un priority fee est un cout de transaction reseau : il ne doit pas etre
+    # multiplie par le levier notionnel de la position.
+    fee_sol = max(0.0, float(pcfg.get("sim_priority_fee_sol", 0.0005)))
     px_eur = sol_eur(st) or 0.0
     fee_eur = round(fee_sol * px_eur, 6) if px_eur > 0 else 0.0
     return fee_eur, round(fee_sol, 6)
