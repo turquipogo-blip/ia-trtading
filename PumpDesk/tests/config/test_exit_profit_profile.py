@@ -15,9 +15,11 @@ from pumpgrok.engine.models import ExitPosition, PRICE_SCALE
 def test_profile_exits_at_fifteen_percent(
     profile: str, monkeypatch: pytest.MonkeyPatch
 ) -> None:
+    # Keep host/CI environment from silently overriding the profile under test.
+    for name in list(__import__("os").environ):
+        if name.upper().startswith("PUMPGROK_"):
+            monkeypatch.delenv(name, raising=False)
     monkeypatch.setenv("PUMPGROK_PROFILE", profile)
-    monkeypatch.delenv("PUMPGROK_CONFIG", raising=False)
-    monkeypatch.delenv("PUMPGROK_EXITS__TAKE_PROFIT_PCT", raising=False)
 
     settings = load_settings()
     assert settings.exits.take_profit_pct == 15.0
