@@ -248,7 +248,7 @@
   .logs{margin-top:6px;font-size:10px;color:var(--dim);white-space:pre-wrap;max-height:120px;overflow:auto;font-family:Consolas,monospace}
 
   #stage,.tok-bubble{will-change:transform}
-  .tok-bubble{position:absolute;padding:2px 7px;border-radius:999px;font-size:9px;font-weight:800;border:1px solid rgba(125,211,252,.65);background:rgba(15,23,42,.82);color:#e0f2fe;pointer-events:none;white-space:nowrap;animation:rise linear infinite}
+  .tok-bubble{position:absolute;padding:3px 7px;border-radius:999px;font-size:9px;font-weight:800;border:1px solid rgba(125,211,252,.65);background:rgba(15,23,42,.9);color:#e0f2fe;pointer-events:none;white-space:nowrap;animation:none;max-width:48%;overflow:hidden;text-overflow:ellipsis}.tok-bubble.pos{background:rgba(5,46,22,.95)}.bubble-empty{position:absolute;inset:0;display:grid;place-items:center;padding:8px;text-align:center;color:#bae6fd;font-size:10px;opacity:.8}
   .tok-bubble.pos{border-color:var(--gain);color:var(--gain)}
   .mini-tbl{width:100%;border-collapse:collapse;font-size:10.5px;margin-top:4px}
   .mini-tbl th{color:var(--dim);font-weight:600;text-align:left;padding:2px 3px;border-bottom:1px solid var(--line);font-size:9.5px;text-transform:uppercase}
@@ -570,24 +570,42 @@ function setResearch(ok, guard, mode) {
 
 function paintTokenBubbles(paper) {
   const tank = $('bubbleTank');
-  tank.querySelectorAll('.tok-bubble').forEach(n => n.remove());
-  if (!paper) return;
+  tank.querySelectorAll('.tok-bubble,.bubble-empty').forEach(n => n.remove());
+  if (!paper) {
+    const empty = document.createElement('div');
+    empty.className = 'bubble-empty';
+    empty.textContent = 'Données scanner indisponibles · vérifiez le moteur Paper';
+    tank.appendChild(empty);
+    return;
+  }
   const items = [];
-  (paper.open_positions || []).forEach(p => items.push({ sym: p.symbol, pos: true }));
-  (paper.watchlist || []).slice(0, 6).forEach(w => {
-    if (!items.some(i => i.sym === w.symbol)) items.push({ sym: w.symbol, pos: false });
-  });
-  items.slice(0, 7).forEach((it, idx) => {
+  const add = (sym, pos = false, mint = '') => {
+    const label = String(sym || '').trim();
+    if (!label || items.some(item => item.sym === label)) return;
+    items.push({ sym: label, pos, mint });
+  };
+  (paper.open_positions || []).forEach(p => add(p.symbol, true, p.mint));
+  (paper.watchlist || []).forEach(w => add(w.symbol, false, w.mint));
+  (paper.discovery_mints || []).forEach(mint => add(String(mint).slice(0, 7) + '…' + String(mint).slice(-5), false, mint));
+  Object.keys(paper.discovery_pool || {}).forEach(mint => add(String(mint).slice(0, 7) + '…' + String(mint).slice(-5), false, mint));
+  items.slice(0, 8).forEach((it, idx) => {
     const elB = document.createElement('div');
     elB.className = 'tok-bubble' + (it.pos ? ' pos' : '');
     elB.textContent = (it.pos ? '● ' : '') + it.sym;
-    elB.style.left = (6 + (idx * 13) % 72) + '%';
-    elB.style.animationDuration = (4.5 + (idx % 3) * 1.4) + 's';
-    elB.style.animationDelay = (idx * 0.65) + 's';
+    elB.title = it.mint || it.sym;
+    elB.style.left = (2 + (idx % 2) * 49) + '%';
+    elB.style.top = (8 + Math.floor(idx / 2) * 21) + 'px';
     tank.appendChild(elB);
   });
+  if (!items.length) {
+    const empty = document.createElement('div');
+    empty.className = 'bubble-empty';
+    empty.textContent = Number(paper.coins_scanned_total || 0)
+      ? 'Scan effectué · en attente des coins qualifiés'
+      : 'Aucun coin reçu · moteur Paper ou flux scanner à vérifier';
+    tank.appendChild(empty);
+  }
 }
-
 function paintEquityCurve(curve) {
   const svg = $('sparkSvg');
   if (!curve || curve.length < 2) {
@@ -611,6 +629,7 @@ function paintMarketPanel(paper) {
   }
   const open = paper.open_positions || [];
   const watch = paper.watchlist || [];
+  const discovered = (paper.discovery_mints || []).map(mint => ({symbol: String(mint).slice(0, 7) + '…' + String(mint).slice(-5), mint}));
   let html = '';
   if (open.length) {
     html += '<div style="font-size:10px;color:var(--gain);font-weight:700;margin-bottom:2px">POSITIONS PAPER OUVERTES (SIMULÉ)</div>';
@@ -635,8 +654,13 @@ function paintMarketPanel(paper) {
       return `<tr><td><strong>${escHtml(w.symbol)}</strong></td><td class="r" style="color:${c5}">${fmtPct(w.change_5m)}</td><td class="r">${fmtUsd(w.liquidity_usd)}</td><td class="r">${escHtml(w.signal_score)}</td><td class="r"><span class="pill ${pCls}">${escHtml(w.risk_verdict)}</span></td></tr>`;
     }).join('');
     html += '</tbody></table>';
+  } else if (discovered.length) {
+    html += '<div class="subnote">MINTS DÉCOUVERTS · métadonnées en attente</div>';
+    html += '<table class="mini-tbl"><thead><tr><th>Mint Solana</th><th class="r">État</th></tr></thead><tbody>';
+    html += discovered.slice(0, 12).map(m => `<tr><td title="${escHtml(m.mint)}">${escHtml(m.symbol)}</td><td class="r"><span class="pill info">PENDING</span></td></tr>`).join('');
+    html += '</tbody></table>';
   } else {
-    html += '<div class="subnote">En attente du premier scan Solana…</div>';
+    html += `<div class="subnote">${Number(paper.coins_scanned_total || 0) ? 'Scan effectué · aucun coin qualifié dans la watchlist.' : 'Aucun résultat scanner reçu · vérifiez le moteur Paper.'}</div>`;
   }
   if (box._h !== html) { box.innerHTML = box._h = html; }
 }
@@ -786,7 +810,7 @@ function renderLocal(d) {
 
   // Whale sonar / Marché live
   $('copied').textContent = paper ? String((paper.open_positions || []).length) : '0';
-  $('watchCount').textContent = paper ? String((paper.watchlist || []).length) : '0';
+  $('watchCount').textContent = paper ? String((paper.watchlist || []).length || (paper.discovery_mints || []).length || Object.keys(paper.discovery_pool || {}).length) : '0';
   paintMarketPanel(paper);
 
   // Chart : courbe équité live
