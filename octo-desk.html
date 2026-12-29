@@ -693,14 +693,17 @@ function renderLocal(d) {
   const rl = desk['risk-limits.md'] || {};
   const doc = br && br.doctor ? br.doctor : {};
   const paper = d.paper || (br && br.paper) || null;
-  const guard = d.safety_guard_now || d.research_guard_now || {};
+  // Compatibilité avec le schéma API actuel (/api/status et /api/state)
+  // : le serveur expose le garde-fou sous d.safety et la connexion sous
+  // d.connection / d.connection_message.
+  const guard = d.safety || d.safety_guard_now || d.research_guard_now || {};
 
-  const safetyNow = (d.safety_verified ?? guard.safety_verified ?? guard.research_verified) === true;
+  const safetyNow = (d.safety_verified ?? guard.safety_verified ?? guard.research_verified ?? guard.ok) === true;
   const bridgeSafe = !br || (br.safety_verified ?? br.research_verified) === true;
-  const mode = modeInfo(d.engagement ? d : (br || d));
+  const mode = modeInfo(d.engagement ? d : (br || (guard.engagement ? guard : d)));
 
-  let connState = d.connection_state || 'ERROR';
-  let connReason = d.connection_reason || '';
+  let connState = d.connection_state || d.connection || 'ERROR';
+  let connReason = d.connection_reason || d.connection_message || '';
   if (connState === 'CONNECTED' && paper && paper.engine_status === 'error' && paper.last_error) {
     connState = 'ERROR';
     connReason = 'Moteur paper : ' + paper.last_error;
