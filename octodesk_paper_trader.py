@@ -11,6 +11,8 @@ for i in range(1, 50):
     if not p.is_file():
         break
     _parts.append(p)
+if not _parts:
+    raise SystemExit("octodesk_paper_trader.p* manquants — git pull incomplet")
 _b64 = "".join("".join(p.read_text(encoding="ascii").split()) for p in _parts)
 _SRC = zlib.decompress(base64.b64decode(_b64)).decode("utf-8")
 exec(compile(_SRC, str(Path(__file__).resolve()), "exec"), {"__name__": "__main__", "__file__": str(Path(__file__).resolve())})
