@@ -70,7 +70,7 @@ if not exist "%ROOT%trading-desk\\desk.md" (
     > "%ROOT%trading-desk\\desk.md" echo # PumpDesk Desk Record
     >> "%ROOT%trading-desk\\desk.md" echo Engagement: !DESK_ENGAGEMENT!
     >> "%ROOT%trading-desk\\desk.md" echo Throwaway wallet: not yet connected
-    >> "%ROOT%trading-desk\\desk.md" echo Daily loss limit: 5 %%
+    >> "%ROOT%trading-desk\\desk.md" echo Daily loss limit: 5 percent
     echo [OK] trading-desk\\desk.md manquant recree en mode !DESK_ENGAGEMENT! ^(aucun wallet^).
 )
 
