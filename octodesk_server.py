@@ -96,9 +96,9 @@ def server_health(guard_now: dict) -> dict:
         "engagement": guard_now.get("engagement"),
         "mode_label": guard_now.get("mode_label"),
         "simulated_only": True,
-        "research_verified": guard_now["research_verified"],
-        "safety_verified": guard_now["safety_verified"],
-        "wallet_connected": guard_now["wallet_connected"],
+        "research_verified": guard_now.get("research_verified", guard_now.get("ok")),
+        "safety_verified": guard_now.get("safety_verified", guard_now.get("ok")),
+        "wallet_connected": guard_now.get("wallet_connected", False),
         "live_blocked": True,
         "financial_endpoints": 0,
         "read_only": False,
@@ -111,7 +111,7 @@ def server_health(guard_now: dict) -> dict:
 ALLOWED = oc.ALLOWED_HOST
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "OctoDeskLocal/1.1"
+    server_version = "OctoDeskLocal/1.2"
     sys_version = ""
 
     def log_message(self, fmt, *args):
@@ -175,7 +175,7 @@ class Handler(BaseHTTPRequestHandler):
             return
         guard = oc.safety_guard(CFG)
         if not guard["ok"]:
-            self._json(403, {"error": "safety", "violations": guard["violations"]})
+            self._json(403, {"error": "safety", "violations": guard.get("violations") or []})
             return
         length = int(self.headers.get("Content-Length") or 0)
         raw = self.rfile.read(length) if length else b"{}"
@@ -187,25 +187,37 @@ class Handler(BaseHTTPRequestHandler):
         if not isinstance(body, dict):
             self._json(400, {"error": "body must be object"})
             return
-        cmd = str(body.get("command") or body.get("cmd") or "").strip().upper()
-        if cmd not in ("SELL", "CLOSE", "FLAT", "CANCEL"):
-            self._json(400, {"error": "unsupported command", "got": cmd})
+
+        raw_cmd = str(body.get("cmd") or body.get("command") or "").strip().lower()
+        if raw_cmd in ("sell", "close", "paper_sell"):
+            cmd = "paper_sell"
+        elif raw_cmd in ("flat", "flatten", "flatten_paper", "cancel"):
+            cmd = "flatten_paper"
+        else:
+            self._json(400, {"error": "unsupported command", "got": raw_cmd, "allowed": ["paper_sell", "flatten_paper", "SELL"]})
             return
-        symbol = str(body.get("symbol") or body.get("mint") or "").strip()
+
+        mint = str(body.get("mint") or "").strip()
+        symbol = str(body.get("symbol") or "").strip()
+        if cmd == "paper_sell" and not mint:
+            self._json(400, {"error": "mint_required", "detail": "paper_sell exige mint"})
+            return
+
         entry = {
-            "ts_utc": oc.utc_now_iso(),
-            "command": cmd,
+            "cmd": cmd,
+            "seat": str(body.get("seat") or "USER").strip().upper()[:32] or "USER",
+            "reason": str(body.get("reason") or "vente manuelle UI").strip()[:200],
+            "mint": mint,
             "symbol": symbol,
-            "mint": str(body.get("mint") or ""),
-            "fraction": body.get("fraction"),
-            "source": "octodesk_ui",
+            "source": "octo-desk-ui",
+            "ts_utc": oc.utc_now_iso(),
         }
         runtime = CFG["_runtime_dir"]
         runtime.mkdir(parents=True, exist_ok=True)
         cmd_path = runtime / "commands.jsonl"
         with cmd_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
-        log(f"command enqueued {cmd} symbol={symbol}")
+        log(f"command enqueued {cmd} mint={mint[:12] if mint else '-'}")
         self._json(200, {"ok": True, "queued": entry})
 
 class LocalServer(ThreadingHTTPServer):
@@ -227,7 +239,7 @@ def main(argv=None) -> int:
         if not guard["ok"]:
             sys.stderr.write("[server] VERIFICATION SECURITE: ECHEC\n")
             return oc.EXIT_SAFETY
-        print(f"[server] VERIFICATION SECURITE: OK (engagement={guard['engagement']}, mode={guard['mode_label']})")
+        print(f"[server] VERIFICATION SECURITE: OK (engagement={guard['engagement']}, mode={guard.get('mode_label')})")
         return 0
     hv = oc.host_violation(CFG)
     if hv:
