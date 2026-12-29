@@ -56,6 +56,24 @@ if not exist "%ROOT%config.json" (
     )
 )
 
+REM ------------------------------------------------ Initialisation minimale du dossier de securite
+REM Si le dossier a ete copie sans ses fichiers de suivi, recreer uniquement desk.md.
+REM Ne jamais ecraser un fichier existant et ne jamais choisir un mode non autorise.
+if not exist "%ROOT%trading-desk\\desk.md" (
+    if not exist "%ROOT%trading-desk" mkdir "%ROOT%trading-desk"
+    set "DESK_ENGAGEMENT="
+    for /f "usebackq delims=" %%E in (`powershell -NoProfile -Command "$c = Get-Content -LiteralPath (Join-Path (Get-Location).Path 'config.json') -Raw | ConvertFrom-Json; $e = ([string]$c.engagement).Trim().ToLower(); if ($e -in @('research','paper')) { $e }"`) do set "DESK_ENGAGEMENT=%%E"
+    if not defined DESK_ENGAGEMENT (
+        echo [ERREUR] Mode de configuration absent ou non autorise. Initialisation refusee.
+        goto :fail
+    )
+    > "%ROOT%trading-desk\\desk.md" echo # PumpDesk Desk Record
+    >> "%ROOT%trading-desk\\desk.md" echo Engagement: !DESK_ENGAGEMENT!
+    >> "%ROOT%trading-desk\\desk.md" echo Throwaway wallet: not yet connected
+    >> "%ROOT%trading-desk\\desk.md" echo Daily loss limit: 5 %%
+    echo [OK] trading-desk\\desk.md manquant recree en mode !DESK_ENGAGEMENT! ^(aucun wallet^).
+)
+
 REM Port configure et etat du moteur paper (lecture de config.json)
 for /f "usebackq delims=" %%P in (`powershell -NoProfile -Command "try { (Get-Content -LiteralPath (Join-Path (Get-Location).Path 'config.json') -Raw | ConvertFrom-Json).port } catch { 8787 }"`) do set "PORT=%%P"
 if not defined PORT set "PORT=8787"
