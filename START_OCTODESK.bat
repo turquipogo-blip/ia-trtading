@@ -111,7 +111,18 @@ set "ALREADY=0"
 powershell -NoProfile -Command "try { $r = Invoke-WebRequest -UseBasicParsing -TimeoutSec 3 -Uri 'http://127.0.0.1:%PORT%/api/health'; if ($r.StatusCode -eq 200) { exit 0 } else { exit 1 } } catch { exit 1 }" >nul 2>&1
 if not errorlevel 1 set "ALREADY=1"
 if "%ALREADY%"=="1" (
-    echo [OK] Octo Desk repond deja sur http://127.0.0.1:%PORT%/ - ouverture du navigateur.
+    echo [OK] Le serveur Octo Desk repond deja sur http://127.0.0.1:%PORT%.
+    REM IMPORTANT: le serveur peut rester actif alors que le moteur PAPER s'est arrete.
+    REM Verifier le processus reel (pas seulement un PID potentiellement obsolete),
+    REM puis relancer le moteur V4 s'il manque, sans lancer de doublon.
+    if "%PAPER_ENABLED%"=="1" (
+        echo [..] Verification du moteur Paper Trading...
+        powershell -NoProfile -ExecutionPolicy Bypass -Command "$p = Get-CimInstance Win32_Process -Filter \"name = 'python.exe' OR name = 'py.exe'\" -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -match 'octodesk_paper_trader\.py' }; if (-not $p) { $a = @(); if ('%PYARGS%' -ne '') { $a += '%PYARGS%' }; $a += ([char]34 + (Join-Path (Get-Location).Path 'octodesk_paper_trader.py') + [char]34); try { Start-Process -FilePath '%PYEXE%' -ArgumentList $a -WorkingDirectory (Get-Location).Path -WindowStyle Hidden -RedirectStandardOutput (Join-Path (Get-Location).Path 'runtime\paper.stdout.log') -RedirectStandardError (Join-Path (Get-Location).Path 'runtime\paper.stderr.log') -ErrorAction Stop | Out-Null; exit 0 } catch { Write-Host $_.Exception.Message; exit 1 } } else { Write-Host 'Moteur PAPER deja actif.'; exit 0 }"
+        if errorlevel 1 (
+            echo [ERREUR] Impossible de relancer le moteur Paper Trading.
+            goto :fail
+        )
+    )
     goto :open
 )
 netstat -ano | findstr /r /c:"127.0.0.1:%PORT% .*LISTENING" >nul 2>&1
