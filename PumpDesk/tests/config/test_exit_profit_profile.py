@@ -29,7 +29,8 @@ def test_profile_exits_at_fifteen_percent(
         mint="MintTakeProfitRegression",
         entry_price=100 * PRICE_SCALE,
         peak_price=100 * PRICE_SCALE,
-        token_amount=1,
+        token_amount=100,
+        initial_token_amount=100,
         opened_at=1_700_000_000.0,
     )
     price = int(Decimal("115") * PRICE_SCALE)
