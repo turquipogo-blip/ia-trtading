@@ -70,13 +70,31 @@ def exit_signal(
     if cfg.stop_loss_pct and -change >= cfg.stop_loss_pct:
         return ExitSignal(reason="stop_loss", detail=f"{change:+.1f}% from entry")
 
-    if cfg.take_profit_pct and change >= cfg.take_profit_pct:
-        return ExitSignal(reason="take_profit", detail=f"{change:+.1f}% from entry")
+    # Progressive exits sell three 25% slices of the ORIGINAL holding.
+    # Current units come from the ledger fold, so filled tranches survive restarts.
+    initial = position.initial_token_amount or position.token_amount
+    tranche = initial // 4
+    sold = max(0, initial - position.token_amount)
+    if tranche > 0:
+        if sold < tranche:
+            target = cfg.take_profit_pct
+        elif sold < tranche * 2:
+            target = 25.0
+        elif sold < tranche * 3:
+            target = 40.0
+        else:
+            target = 0.0
+        if target and change >= target:
+            return ExitSignal(
+                reason="take_profit",
+                detail=f"{change:+.1f}% from entry (next +{target:.1f}% tranche)",
+            )
 
-    # Trailing only works above entry: below it the stop-loss owns the
-    # drawdown, otherwise both rules would fight over the same slide.
+    # The trailing stop is reserved for the final quarter, after the
+    # three profit-taking tranches have been filled.
+    trailing_ready = tranche > 0 and sold >= tranche * 3
     peak = max(position.peak_price, price)
-    if cfg.trailing_stop_pct and peak > position.entry_price:
+    if trailing_ready and cfg.trailing_stop_pct and peak > position.entry_price:
         drawdown = (peak - price) / peak * 100.0
         if drawdown >= cfg.trailing_stop_pct:
             return ExitSignal(
