@@ -46,7 +46,7 @@ from typing import Any
 
 from pumpgrok.config.settings import ExitsSettings
 from pumpgrok.core.errors import OrderRejectedError, OrderUnknownError
-from pumpgrok.engine.exits import restore_peak
+from pumpgrok.engine.exits import pnl_pct, restore_peak
 from pumpgrok.engine.models import PRICE_SCALE, ExitPosition
 from pumpgrok.engine.watcher import PositionWatcher
 from pumpgrok.execution.curve_math import spot
@@ -142,6 +142,8 @@ class LedgerExitBook:
     _fold_state: LedgerState | None = None
     _fold_seq: int = 0
     _fold_opened_seq: dict[str, int] = field(default_factory=dict)
+    _fold_opened_units: dict[str, int] = field(default_factory=dict)
+    _initial_units: dict[str, int] = field(default_factory=dict)
     _fold_sells: dict[str, str] = field(default_factory=dict)
     _fold_settled: set[str] = field(default_factory=set)
 
@@ -216,6 +218,8 @@ class LedgerExitBook:
             self._fold_state = initial_state(source="replay", initial_equity_lamports=0, day_utc="")
             self._fold_seq = 0
             self._fold_opened_seq = {}
+            self._fold_opened_units = {}
+            self._initial_units = {}
             self._fold_sells = {}
             self._fold_settled = set()
         if count > self._fold_seq:
@@ -223,7 +227,9 @@ class LedgerExitBook:
             state = self._fold_state
             for event in store.read(since_seq=self._fold_seq + 1, limit=None):
                 if event["type"] == "PositionOpened":
-                    self._fold_opened_seq[str(event["payload"]["mint"])] = int(event["seq"])
+                    mint = str(event["payload"]["mint"])
+                    self._fold_opened_seq[mint] = int(event["seq"])
+                    self._fold_opened_units[mint] = int(event["payload"].get("token_units", 0))
                 state = reduce(state, event, deposits)
                 _track_sell(event, self._fold_sells, self._fold_settled)
                 self._fold_seq = int(event["seq"])
@@ -254,9 +260,11 @@ class LedgerExitBook:
                 entry_price=entry,
                 peak_price=peak,
                 token_amount=int(view.token_units),
+                initial_token_amount=int(self._fold_opened_units.get(mint, view.token_units)),
                 opened_at=parse_ts_utc(view.opened_ts_utc),
             )
             identity[mint] = seq
+            self._initial_units[mint] = int(self._fold_opened_units.get(mint, view.token_units))
             self._tickets[mint] = view.ticket_id
         self._positions = fresh
         self._identity = identity
@@ -382,11 +390,33 @@ class ExitRules:
         if self._deferred(node_id):
             return
         ticket = self._book.ticket(position.mint)
+        sell_units = int(position.token_amount)
+        sell_reason = reason
+        if reason == "take_profit":
+            initial = int(self._book._initial_units.get(position.mint, position.initial_token_amount))
+            tranche = initial // 4
+            if tranche <= 0:
+                return
+            sold = max(0, initial - int(position.token_amount))
+            if sold < tranche:
+                threshold, stage = self._book.exits.take_profit_pct, 1
+            elif sold < tranche * 2:
+                threshold, stage = 25.0, 2
+            elif sold < tranche * 3:
+                threshold, stage = 40.0, 3
+            else:
+                return
+            if pnl_pct(position, price) < threshold:
+                return
+            sell_units = min(int(position.token_amount), tranche - (sold % tranche))
+            if sell_units <= 0:
+                return
+            sell_reason = f"take_profit_{stage}"
         if not self._book.claim_ticket(ticket):
             return
         try:
             result = await self._place_sell(
-                position.mint, ticket, int(position.token_amount), reason
+                position.mint, ticket, sell_units, sell_reason
             )
         except (OrderUnknownError, TimeoutError) as exc:
             result = {"status": "unknown", "reason": str(exc)}
@@ -406,7 +436,9 @@ class ExitRules:
             return
         status = str(result["status"])
         refusal = str(result.get("reason") or "")
-        self._sell_answered(node_id, reason, status)
+        self._sell_answered(node_id, sell_reason, status)
+        if status in ("filled", "partial") and sell_units < int(position.token_amount):
+            self._book.release_ticket(ticket)
         if status == "unknown":
             self._book.hold_out(position.mint)
         elif status == "rejected" and (
@@ -419,7 +451,7 @@ class ExitRules:
         self._sold.append(
             RuleSell(
                 mint=position.mint,
-                rule=reason,
+                rule=sell_reason,
                 status=status,
                 reason=refusal,
             )

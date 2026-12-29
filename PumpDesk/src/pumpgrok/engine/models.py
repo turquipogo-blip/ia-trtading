@@ -276,7 +276,8 @@ class ExitPosition(BaseModel):
     entry_price: int = 0  # scaled by PRICE_SCALE
     peak_price: int = 0  # scaled by PRICE_SCALE; max since entry, for the trailing stop
     sol_spent: int = 0  # lamports
-    token_amount: int = 0  # token base units
+    token_amount: int = 0  # token base units currently held
+    initial_token_amount: int = 0  # original units, retained across partial exits
     opened_at: float | None = None  # epoch seconds; None = entry time unknown, time rule holds
     tx_hash: str = ""
     score: float = 0.0

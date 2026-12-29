@@ -58,6 +58,8 @@ def position(
         mint=mint,
         entry_price=_px(entry),
         sol_spent=_lamports(sol),
+        token_amount=100,
+        initial_token_amount=100,
         opened_at=opened_at,
         peak_price=_px(entry) if peak is None else _px(peak),
     )
@@ -75,6 +77,20 @@ def test_take_profit_fires(exits: ExitsSettings) -> None:
     signal = exit_signal(position(entry=1.0, opened_at=1000.0), _px(2.2), exits, now=1100.0)
     assert signal is not None and signal.reason == "take_profit"
     assert "+120" in signal.detail
+
+
+def test_progressive_take_profit_uses_original_position_slices(exits: ExitsSettings) -> None:
+    pos = position(entry=1.0)
+    pos.token_amount = 75
+    assert exit_signal(pos, _px(1.20), exits, now=1.0) is None
+    signal = exit_signal(pos, _px(1.25), exits, now=1.0)
+    assert signal is not None and signal.reason == "take_profit"
+    pos.token_amount = 50
+    assert exit_signal(pos, _px(1.39), exits, now=1.0) is None
+    signal = exit_signal(pos, _px(1.40), exits, now=1.0)
+    assert signal is not None and signal.reason == "take_profit"
+    pos.token_amount = 25
+    assert exit_signal(pos, _px(2.0), exits, now=1.0) is None
 
 
 def test_take_profit_boundary(exits: ExitsSettings) -> None:
@@ -98,6 +114,7 @@ def test_stop_loss_boundary(exits: ExitsSettings) -> None:
 
 def test_trailing_stop_fires_after_peak(exits: ExitsSettings) -> None:
     pos = position(entry=1.0, peak=2.0, opened_at=1000.0)
+    pos.token_amount = 25
     assert exit_signal(pos, _px(1.4), exits, now=1100.0) is None  # 30% drawdown
     signal = exit_signal(pos, _px(1.29), exits, now=1100.0)  # 35.5% drawdown
     assert signal is not None and signal.reason == "trailing_stop"
@@ -116,6 +133,7 @@ def test_trailing_uses_live_price_as_peak(exits: ExitsSettings) -> None:
     """Peak updates outside the pure check: the watcher writes it, so a spike
     up and back is not lost."""
     pos = position(entry=1.0, peak=1.0)
+    pos.token_amount = 25
     assert exit_signal(pos, _px(2.19), exits, now=1.0) is None  # not take-profit yet
     assert pos.peak_price == _px(1.0)  # the function itself never writes
     pos.peak_price = _px(2.19)
