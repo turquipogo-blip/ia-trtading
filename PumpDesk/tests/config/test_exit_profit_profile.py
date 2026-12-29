@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from decimal import Decimal
+import os
 
 import pytest
 
@@ -16,7 +17,7 @@ def test_profile_exits_at_fifteen_percent(
     profile: str, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     # Keep host/CI environment from silently overriding the profile under test.
-    for name in list(__import__("os").environ):
+    for name in list(os.environ):
         if name.upper().startswith("PUMPGROK_"):
             monkeypatch.delenv(name, raising=False)
     monkeypatch.setenv("PUMPGROK_PROFILE", profile)
