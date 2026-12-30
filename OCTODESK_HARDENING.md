@@ -3,7 +3,7 @@
 This branch applies conservative defaults and guardrails. It is not a profitability claim and it does not authorize live trading.
 
 ## Changes
-- Hard cap of five automatic paper entries per UTC day and two per hour.
+- Hard cap of up to five paper entries in a rolling hour (no daily entry cap).
 - At most two simultaneous positions.
 - Leverage and maximum leverage default to 1x.
 - Smaller dynamic sizing (3% of equity for A+ and 1.5% for B, capped at the configured maximum).
@@ -17,7 +17,7 @@ This branch applies conservative defaults and guardrails. It is not a profitabil
 - DexScreener snapshots are not an order book and do not prove executable depth.
 - The current entry logic is still a momentum/confirmation strategy, not a fully validated pullback/retest strategy. A 5m candle snapshot cannot reliably prove a retest without stored intrabar price history.
 - Stop-losses are simulated and cannot guarantee a fill or prevent gaps/liquidations in a live venue.
-- The five-trade limit counts both automatic entries and manual paper-buy commands in the current UTC day, using the persisted entry timestamps.
+- The rolling hourly cap applies to automatic entries; manual paper-buy commands remain subject to the desk safety controls.
 - This branch must remain paper-only. Do not raise leverage based on these code changes.
 
 ## Validation
