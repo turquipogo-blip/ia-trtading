@@ -45,6 +45,14 @@ class PullbackRetestStrategyTests(unittest.TestCase):
         result=update_pullback_retest(state,dict(self.token,price_usd=97),2.0,self.cfg)
         self.assertIn("too deep",result[2])
 
+    def test_bounce_without_reclaim_does_not_confirm(self):
+        state={}
+        update_pullback_retest(state,dict(self.token,price_usd=101),0.0,self.cfg)
+        update_pullback_retest(state,dict(self.token,price_usd=98.3),1.0,self.cfg)
+        result=update_pullback_retest(state,dict(self.token,price_usd=99.0),2.0,self.cfg)
+        self.assertFalse(result[0])
+        self.assertEqual(result[1],0)
+
 
 if __name__=="__main__":
     unittest.main()
