@@ -83,7 +83,7 @@ EXCLUDED_SYMBOLS = {
 
 DEFAULT_PAPER_CFG = {
     "leverage": 1.0,
-    "max_leverage": 20.0,
+    "max_leverage": 1.0,
     "enabled": True,
     "engine_version": "v4-expert",
     "starting_balance_eur": 100.0,
@@ -92,13 +92,13 @@ DEFAULT_PAPER_CFG = {
     "tier_a_size_eur": 12.0,
     "tier_b_size_eur": 8.0,
     "dynamic_sizing": True,
-    "tier_a_equity_pct": 12.0,
-    "tier_b_equity_pct": 8.0,
-    "min_trade_eur": 5.0,
-    "max_trade_eur": 250.0,
+    "tier_a_equity_pct": 3.0,
+    "tier_b_equity_pct": 1.5,
+    "min_trade_eur": 2.0,
+    "max_trade_eur": 3.0,
     "starting_balance_sol": 10.0,
     "position_size_sol": 0.25,
-    "max_open_positions": 3,
+    "max_open_positions": 2,
     "scan_interval_sec": 4,
     # 3-Stage Asymmetric Scale-Out (V4 Expert)
     "tp1_pct": 10.0,
@@ -114,12 +114,12 @@ DEFAULT_PAPER_CFG = {
     "moonbag_tight_arm_pct": 50.0,
     "breakeven_arm_pct": 4.5,
     "breakeven_floor_pct": 1.5,
-    "stop_loss_pct": -5.5,
+    "stop_loss_pct": -3.0,
     "rug_liquidity_drop_pct": 18.0,
     "max_hold_minutes": 8.0,
     "stagnation_max_pnl_pct": 2.0,
-    "circuit_breaker_drawdown_pct": 15.0,
-    "consecutive_loss_pause_count": 3,
+    "circuit_breaker_drawdown_pct": 8.0,
+    "consecutive_loss_pause_count": 2,
     "consecutive_loss_pause_minutes": 15,
     # SOL Market Regime Guard
     "sol_defensive_15m_pct": -1.5,
@@ -141,16 +141,17 @@ DEFAULT_PAPER_CFG = {
     "min_volume_m5_usd": 8000.0,
     "max_fdv_usd": 50000000.0,
     "max_fdv_liq_ratio": 30.0,
-    "min_pair_age_minutes": 5.0,
-    "min_signal_score": 74,
-    "min_change_5m": 2.0,
-    "max_change_5m": 18.0,
-    "min_change_1h": 0.0,
-    "max_change_1h": 120.0,
-    "min_buys_5m": 18,
-    "min_buy_ratio_5m": 0.60,
-    "min_vol_accel": 1.8,
-    "max_trades_per_hour": 15,
+    "min_pair_age_minutes": 30.0,
+    "min_signal_score": 82,
+    "min_change_5m": 0.5,
+    "max_change_5m": 8.0,
+    "min_change_1h": 1.0,
+    "max_change_1h": 40.0,
+    "min_buys_5m": 12,
+    "min_buy_ratio_5m": 0.62,
+    "min_vol_accel": 1.5,
+    "max_trades_per_hour": 2,
+    "max_trades_per_day": 5,
     "cooldown_minutes": 5,
     "win_cooldown_minutes": 25,
     "loss_cooldown_minutes": 45,
@@ -451,8 +452,10 @@ def entry_filter(tok: dict, pcfg: dict) -> tuple[bool, str]:
     if v5 < pcfg["min_volume_m5_usd"]:
         return False, f"volume 5m insuffisant (${v5:,.0f} < ${pcfg['min_volume_m5_usd']:,.0f})"
     age_h = tok.get("pair_age_hours")
-    min_age_m = float(pcfg.get("min_pair_age_minutes", 5.0))
-    if age_h is not None and (age_h * 60.0) < min_age_m:
+    min_age_m = float(pcfg.get("min_pair_age_minutes", 30.0))
+    if age_h is None:
+        return False, "age de paire indisponible (fail-closed)"
+    if (age_h * 60.0) < min_age_m:
         return False, f"paire trop jeune ({age_h * 60.0:.1f}m < {min_age_m:.0f}m)"
     if tok["fdv"] > 0 and tok["fdv_liq_ratio"] > pcfg["max_fdv_liq_ratio"]:
         return False, f"ratio FDV/liq trop eleve ({tok['fdv_liq_ratio']:.1f}x > {pcfg['max_fdv_liq_ratio']:.0f}x)"
@@ -1006,8 +1009,10 @@ def evaluate_risk(tok: dict, pcfg: dict, blocked_mints: dict) -> tuple[str, str]
     if tok["liquidity_usd"] < pcfg["min_liquidity_usd"]:
         return "KILL", f"liquidite faible (${tok['liquidity_usd']:,.0f} < ${pcfg['min_liquidity_usd']:,.0f})"
     age_h = tok.get("pair_age_hours")
-    min_age_m = float(pcfg.get("min_pair_age_minutes", 5.0))
-    if age_h is not None and (age_h * 60.0) < min_age_m:
+    min_age_m = float(pcfg.get("min_pair_age_minutes", 30.0))
+    if age_h is None:
+        return "KILL", "age de paire indisponible (fail-closed)"
+    if (age_h * 60.0) < min_age_m:
         return "KILL", f"paire trop jeune ({age_h * 60.0:.1f}m < {min_age_m:.0f}m)"
     if tok["volume_24h"] < pcfg["min_volume_h24_usd"]:
         return "KILL", f"volume 24h faible (${tok['volume_24h']:,.0f})"
@@ -1266,6 +1271,14 @@ def _prune_recent_trades(st: dict, now_ts: float) -> int:
     cutoff = now_ts - 3600.0
     st["trade_timestamps"] = [t for t in st.get("trade_timestamps", []) if isinstance(t, (int, float)) and t >= cutoff]
     return len(st["trade_timestamps"])
+
+def _count_trades_today(st: dict, now_ts: float) -> int:
+    """Count entries since 00:00 UTC; timestamps are persisted in paper state."""
+    utc_day_start = now_ts - (now_ts % 86400.0)
+    return sum(
+        1 for stamp in st.get("trade_timestamps", [])
+        if isinstance(stamp, (int, float)) and utc_day_start <= stamp <= now_ts
+    )
 
 
 def _partial_close_position(
@@ -2071,6 +2084,7 @@ def run_cycle(cfg: dict, st: dict) -> None:
         open_set = {p["mint"] for p in st["open_positions"]}
         st["cooldowns"] = {m: exp for m, exp in st.get("cooldowns", {}).items() if isinstance(exp, (int, float)) and exp > now_ts}
         trades_hr = _prune_recent_trades(st, now_ts)
+        trades_today = _count_trades_today(st, now_ts)
         open_val_now = sum(max(0.0, float(p.get("size_eur") or 0.0) + float(p.get("unrealised_pnl_eur") or 0.0)) for p in st["open_positions"])
         cur_equity_eur = float(st.get("balance_eur") or 0.0) + open_val_now
         if pcfg["dynamic_sizing"]:
@@ -2104,6 +2118,8 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 continue
             if trades_hr >= pcfg["max_trades_per_hour"]:
                 continue
+            if trades_today >= int(pcfg.get("max_trades_per_day", 5)):
+                continue
 
             confirmed, conf_cnt, conf_status = check_pending_confirmation(st, tok, now_ts, pcfg)
             tok["confirm_count"] = conf_cnt
@@ -2132,6 +2148,7 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 signal_tier=tier_name,
             )
             trades_hr += 1
+            trades_today += 1
             open_set.add(tok["mint"])
 
         # Retirer les candidats en attente qui ne sont plus eligibles sur ce cycle (confirmation doit etre consecutive)
