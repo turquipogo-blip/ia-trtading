@@ -150,8 +150,7 @@ DEFAULT_PAPER_CFG = {
     "min_buys_5m": 12,
     "min_buy_ratio_5m": 0.62,
     "min_vol_accel": 1.5,
-    "max_trades_per_hour": 2,
-    "max_trades_per_day": 5,
+    "max_trades_per_hour": 5,
     "cooldown_minutes": 5,
     "win_cooldown_minutes": 25,
     "loss_cooldown_minutes": 45,
@@ -334,8 +333,7 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "min_buys_5m": max(1, int(merged.get("min_buys_m5", merged.get("min_buys_5m", 18)))),
         "min_buy_ratio_5m": max(0.50, min(0.95, float(merged.get("min_buy_ratio_m5", merged.get("min_buy_ratio_5m", 0.60))))),
         "min_vol_accel": max(0.0, float(merged.get("min_vol_accel", 1.8))),
-        "max_trades_per_hour": max(1, min(200, int(merged.get("max_trades_per_hour", 2)))),
-        "max_trades_per_day": max(1, min(5, int(merged.get("max_trades_per_day", 5)))),
+        "max_trades_per_hour": max(1, min(5, int(merged.get("max_trades_per_hour", 5)))),
         "cooldown_minutes": max(1, int(merged.get("cooldown_minutes", 5))),
         "win_cooldown_minutes": max(1, int(merged.get("win_cooldown_minutes", 25))),
         "loss_cooldown_minutes": max(1, int(merged.get("loss_cooldown_minutes", 45))),
@@ -1947,10 +1945,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 detail = "desk HALTED (kill switch actif)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
                 add_activity(st, seat, "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
-            elif _count_trades_today(st, now_ts) >= int(pcfg.get("max_trades_per_day", 5)):
-                detail = "plafond quotidien de trades atteint"
-                cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
-                add_activity(st, "RISK", "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
             elif mint in blocked_mints:
                 detail = "mint bloque par RISK (KILL absolu)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
@@ -2094,7 +2088,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
         open_set = {p["mint"] for p in st["open_positions"]}
         st["cooldowns"] = {m: exp for m, exp in st.get("cooldowns", {}).items() if isinstance(exp, (int, float)) and exp > now_ts}
         trades_hr = _prune_recent_trades(st, now_ts)
-        trades_today = _count_trades_today(st, now_ts)
         open_val_now = sum(max(0.0, float(p.get("size_eur") or 0.0) + float(p.get("unrealised_pnl_eur") or 0.0)) for p in st["open_positions"])
         cur_equity_eur = float(st.get("balance_eur") or 0.0) + open_val_now
         if pcfg["dynamic_sizing"]:
@@ -2128,8 +2121,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 continue
             if trades_hr >= pcfg["max_trades_per_hour"]:
                 continue
-            if trades_today >= int(pcfg.get("max_trades_per_day", 5)):
-                continue
 
             confirmed, conf_cnt, conf_status = check_pending_confirmation(st, tok, now_ts, pcfg)
             tok["confirm_count"] = conf_cnt
@@ -2158,7 +2149,6 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 signal_tier=tier_name,
             )
             trades_hr += 1
-            trades_today += 1
             open_set.add(tok["mint"])
 
         # Retirer les candidats en attente qui ne sont plus eligibles sur ce cycle (confirmation doit etre consecutive)
