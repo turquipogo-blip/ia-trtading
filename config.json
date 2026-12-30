@@ -87,7 +87,8 @@
     "pullback_max_pct": 2.8,
     "pullback_rebound_pct": 0.6,
     "pullback_max_chase_pct": 0.3,
-    "setup_ttl_sec": 180
+    "setup_ttl_sec": 180,
+    "pullback_reclaim_pct": 0.25
   },
   "_comment": "OctoDesk V5 Pullback/Retest - PAPER uniquement. x1, 2 positions max, 5 entrees/heure maximum (jamais une obligation), sizing 2-3 EUR. Rentabilite non garantie; replay hors-echantillon requis."
 }
