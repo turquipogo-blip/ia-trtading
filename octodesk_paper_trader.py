@@ -39,6 +39,7 @@ except ImportError:
     fcntl = None  # Windows stdlib compatibility
 
 import octodesk_common as oc
+import octodesk_strategy as strategy
 
 LAMPORTS_PER_SOL = 1_000_000_000
 WSOL_MINT = "So11111111111111111111111111111111111111112"
@@ -83,76 +84,81 @@ EXCLUDED_SYMBOLS = {
 
 DEFAULT_PAPER_CFG = {
     "leverage": 1.0,
-    "max_leverage": 20.0,
+    "max_leverage": 1.0,
     "enabled": True,
-    "engine_version": "v4-expert",
+    "engine_version": "v5-pullback-retest",
     "starting_balance_eur": 100.0,
-    "position_size_eur": 8.0,
-    "tier_a_min_score": 85,
-    "tier_a_size_eur": 12.0,
-    "tier_b_size_eur": 8.0,
+    "position_size_eur": 2.0,
+    "tier_a_min_score": 84,
+    "tier_a_size_eur": 3.0,
+    "tier_b_size_eur": 2.0,
     "dynamic_sizing": True,
-    "tier_a_equity_pct": 12.0,
-    "tier_b_equity_pct": 8.0,
-    "min_trade_eur": 5.0,
-    "max_trade_eur": 250.0,
+    "tier_a_equity_pct": 3.0,
+    "tier_b_equity_pct": 2.0,
+    "min_trade_eur": 2.0,
+    "max_trade_eur": 3.0,
     "starting_balance_sol": 10.0,
-    "position_size_sol": 0.25,
-    "max_open_positions": 3,
+    "position_size_sol": 0.05,
+    "max_open_positions": 2,
     "scan_interval_sec": 4,
     # 3-Stage Asymmetric Scale-Out (V4 Expert)
-    "tp1_pct": 10.0,
-    "tp1_fraction": 0.40,
-    "tp1_be_floor_pct": 1.8,
-    "tp2_pct": 28.0,
-    "tp2_fraction": 0.35,
-    "partial_tp_pct": 10.0,
-    "partial_tp_fraction": 0.40,
-    "moonbag_be_floor_pct": 5.0,
-    "moonbag_trail_wide_pct": 10.0,
-    "moonbag_trail_tight_pct": 7.0,
-    "moonbag_tight_arm_pct": 50.0,
-    "breakeven_arm_pct": 4.5,
-    "breakeven_floor_pct": 1.5,
-    "stop_loss_pct": -5.5,
-    "rug_liquidity_drop_pct": 18.0,
-    "max_hold_minutes": 8.0,
-    "stagnation_max_pnl_pct": 2.0,
-    "circuit_breaker_drawdown_pct": 15.0,
-    "consecutive_loss_pause_count": 3,
-    "consecutive_loss_pause_minutes": 15,
+    "tp1_pct": 6.0,
+    "tp1_fraction": 0.50,
+    "tp1_be_floor_pct": 0.8,
+    "tp2_pct": 12.0,
+    "tp2_fraction": 0.30,
+    "partial_tp_pct": 6.0,
+    "partial_tp_fraction": 0.50,
+    "moonbag_be_floor_pct": 2.5,
+    "moonbag_trail_wide_pct": 4.0,
+    "moonbag_trail_tight_pct": 3.0,
+    "moonbag_tight_arm_pct": 20.0,
+    "breakeven_arm_pct": 3.0,
+    "breakeven_floor_pct": 0.4,
+    "stop_loss_pct": -3.0,
+    "rug_liquidity_drop_pct": 25.0,
+    "max_hold_minutes": 15.0,
+    "stagnation_max_pnl_pct": 1.5,
+    "circuit_breaker_drawdown_pct": 6.0,
+    "consecutive_loss_pause_count": 2,
+    "consecutive_loss_pause_minutes": 30,
     # SOL Market Regime Guard
     "sol_defensive_15m_pct": -1.5,
     "sol_defensive_60m_pct": -3.0,
     "sol_recover_15m_pct": -0.8,
     "sol_recover_60m_pct": -2.0,
     # 2-Tick Micro-Structure Confirmation
-    "confirm_ticks_required": 2,
-    "confirm_ttl_sec": 60.0,
-    "confirm_price_hold_ratio": 0.99,
+    "confirm_ticks_required": 3,
+    "confirm_ttl_sec": 180.0,
+    "confirm_price_hold_ratio": 0.997,
+    "pullback_min_pct": 0.6,
+    "pullback_max_pct": 2.8,
+    "pullback_rebound_pct": 0.6,
+    "pullback_max_chase_pct": 0.3,
+    "setup_ttl_sec": 180.0,
     # Realistic Execution (Pool-Depth Impact + Solana Priority Fee)
-    "base_slippage_bps": 25.0,
-    "max_impact_bps": 400.0,
+    "base_slippage_bps": 35.0,
+    "max_impact_bps": 100.0,
     "slippage_sim_bps": 25,
     "sim_priority_fee_sol": 0.0005,
     # Entry & Risk Filters
-    "min_liquidity_usd": 35000.0,
-    "min_volume_h24_usd": 60000.0,
-    "min_volume_m5_usd": 8000.0,
-    "max_fdv_usd": 50000000.0,
-    "max_fdv_liq_ratio": 30.0,
-    "min_pair_age_minutes": 5.0,
-    "min_signal_score": 74,
-    "min_change_5m": 2.0,
-    "max_change_5m": 18.0,
-    "min_change_1h": 0.0,
-    "max_change_1h": 120.0,
-    "min_buys_5m": 18,
-    "min_buy_ratio_5m": 0.60,
-    "min_vol_accel": 1.8,
-    "max_trades_per_hour": 15,
-    "cooldown_minutes": 5,
-    "win_cooldown_minutes": 25,
+    "min_liquidity_usd": 50000.0,
+    "min_volume_h24_usd": 100000.0,
+    "min_volume_m5_usd": 10000.0,
+    "max_fdv_usd": 30000000.0,
+    "max_fdv_liq_ratio": 20.0,
+    "min_pair_age_minutes": 30.0,
+    "min_signal_score": 78,
+    "min_change_5m": 0.5,
+    "max_change_5m": 8.0,
+    "min_change_1h": 1.0,
+    "max_change_1h": 40.0,
+    "min_buys_5m": 12,
+    "min_buy_ratio_5m": 0.62,
+    "min_vol_accel": 1.5,
+    "max_trades_per_hour": 5,
+    "cooldown_minutes": 10,
+    "win_cooldown_minutes": 20,
     "loss_cooldown_minutes": 45,
     "discovery_every_n_cycles": 2,
     "discovery_queries_per_refresh": 2,
@@ -283,7 +289,7 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "tier_a_equity_pct": max(1.0, min(50.0, float(merged.get("tier_a_equity_pct", 12.0)))),
         "tier_b_equity_pct": max(1.0, min(40.0, float(merged.get("tier_b_equity_pct", 8.0)))),
         "min_trade_eur": max(1.0, float(merged.get("min_trade_eur", 5.0))),
-        "max_trade_eur": max(10.0, float(merged.get("max_trade_eur", 250.0))),
+        "max_trade_eur": max(2.0, float(merged.get("max_trade_eur", 3.0))),
         "starting_balance_sol": max(0.05, float(merged.get("starting_balance_sol", 10.0))),
         "position_size_sol": max(0.01, float(merged.get("position_size_sol", 0.25))),
         "max_open_positions": max(1, min(10, int(merged.get("max_open_positions", 3)))),
@@ -312,9 +318,14 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "sol_defensive_60m_pct": min(-0.5, float(merged.get("sol_defensive_60m_pct", -3.0))),
         "sol_recover_15m_pct": float(merged.get("sol_recover_15m_pct", -0.8)),
         "sol_recover_60m_pct": float(merged.get("sol_recover_60m_pct", -2.0)),
-        "confirm_ticks_required": max(1, min(5, int(merged.get("confirm_ticks_required", 2)))),
-        "confirm_ttl_sec": max(10.0, min(300.0, float(merged.get("confirm_ttl_sec", 60.0)))),
-        "confirm_price_hold_ratio": max(0.80, min(1.05, float(merged.get("confirm_price_hold_ratio", 0.99)))),
+        "confirm_ticks_required": max(2, min(5, int(merged.get("confirm_ticks_required", 3)))),
+        "confirm_ttl_sec": max(30.0, min(600.0, float(merged.get("confirm_ttl_sec", 180.0)))),
+        "confirm_price_hold_ratio": max(0.80, min(1.05, float(merged.get("confirm_price_hold_ratio", 0.997)))),
+        "pullback_min_pct": max(0.2, min(5.0, float(merged.get("pullback_min_pct", 0.6)))),
+        "pullback_max_pct": max(0.5, min(10.0, float(merged.get("pullback_max_pct", 2.8)))),
+        "pullback_rebound_pct": max(0.2, min(5.0, float(merged.get("pullback_rebound_pct", 0.6)))),
+        "pullback_max_chase_pct": max(0.0, min(2.0, float(merged.get("pullback_max_chase_pct", 0.3)))),
+        "setup_ttl_sec": max(30.0, min(600.0, float(merged.get("setup_ttl_sec", 180.0)))),
         "base_slippage_bps": base_slip,
         "max_impact_bps": max(0.0, min(2000.0, float(merged.get("max_impact_bps", 400.0)))),
         "slippage_sim_bps": int(round(base_slip)),
@@ -333,7 +344,7 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "min_buys_5m": max(1, int(merged.get("min_buys_m5", merged.get("min_buys_5m", 18)))),
         "min_buy_ratio_5m": max(0.50, min(0.95, float(merged.get("min_buy_ratio_m5", merged.get("min_buy_ratio_5m", 0.60))))),
         "min_vol_accel": max(0.0, float(merged.get("min_vol_accel", 1.8))),
-        "max_trades_per_hour": max(1, min(200, int(merged.get("max_trades_per_hour", 15)))),
+        "max_trades_per_hour": max(1, min(5, int(merged.get("max_trades_per_hour", 5)))),
         "cooldown_minutes": max(1, int(merged.get("cooldown_minutes", 5))),
         "win_cooldown_minutes": max(1, int(merged.get("win_cooldown_minutes", 25))),
         "loss_cooldown_minutes": max(1, int(merged.get("loss_cooldown_minutes", 45))),
@@ -429,38 +440,8 @@ def ensure_capital(st: dict, pcfg: dict) -> bool:
 
 
 def entry_filter(tok: dict, pcfg: dict) -> tuple[bool, str]:
-    """Entree V3 Selective Breakout sur breakouts propres (donnees DexScreener reelles)."""
-    c5 = tok["change_5m"]
-    c1 = tok["change_1h"]
-    if not (pcfg["min_change_5m"] <= c5 <= pcfg["max_change_5m"]):
-        return False, f"momentum 5m hors zone ({c5:+.1f}%, requis {pcfg['min_change_5m']:+.1f} a {pcfg['max_change_5m']:+.1f})"
-    if not (pcfg["min_change_1h"] <= c1 <= pcfg["max_change_1h"]):
-        return False, f"variation 1h hors zone ({c1:+.1f}%, requis {pcfg['min_change_1h']:+.1f} a {pcfg['max_change_1h']:+.1f})"
-    b5, s5 = tok["buys_5m"], tok["sells_5m"]
-    if b5 < pcfg["min_buys_5m"]:
-        return False, f"activite 5m trop faible ({b5} achats < {pcfg['min_buys_5m']})"
-    if not (b5 > s5):
-        return False, f"acheteurs 5m non dominants ({b5}B/{s5}S)"
-    r5 = tok["buy_ratio_5m"]
-    if r5 < pcfg["min_buy_ratio_5m"]:
-        return False, f"ratio achats 5m {r5:.2f} < {pcfg['min_buy_ratio_5m']:.2f}"
-    va = float(tok.get("vol_accel") or 0.0)
-    if va < pcfg["min_vol_accel"]:
-        return False, f"acceleration volume faible ({va:.2f}x < {pcfg['min_vol_accel']:.1f}x)"
-    v5 = float(tok.get("volume_5m") or 0.0)
-    if v5 < pcfg["min_volume_m5_usd"]:
-        return False, f"volume 5m insuffisant (${v5:,.0f} < ${pcfg['min_volume_m5_usd']:,.0f})"
-    age_h = tok.get("pair_age_hours")
-    min_age_m = float(pcfg.get("min_pair_age_minutes", 5.0))
-    if age_h is not None and (age_h * 60.0) < min_age_m:
-        return False, f"paire trop jeune ({age_h * 60.0:.1f}m < {min_age_m:.0f}m)"
-    if tok["fdv"] > 0 and tok["fdv_liq_ratio"] > pcfg["max_fdv_liq_ratio"]:
-        return False, f"ratio FDV/liq trop eleve ({tok['fdv_liq_ratio']:.1f}x > {pcfg['max_fdv_liq_ratio']:.0f}x)"
-    if tok["liquidity_usd"] < pcfg["min_liquidity_usd"]:
-        return False, "liquidite insuffisante"
-    if tok["volume_24h"] < pcfg["min_volume_h24_usd"]:
-        return False, "volume 24h insuffisant"
-    return True, "filtres entree V3 OK"
+    """Filtre de setup: momentum encore sain, jamais achat d'une bougie deja etendue."""
+    return strategy.entry_filter(tok, pcfg)
 
 
 def compute_exec_slippage_bps(trade_eur: float, liquidity_usd: float, usd_eur: float, pcfg: dict) -> float:
@@ -545,7 +526,7 @@ def update_sol_regime(st: dict, sol_px: float | None, now_ts: float, pcfg: dict)
 
 
 def prune_pending_candidates(st: dict, now_ts: float, pcfg: dict) -> None:
-    ttl = float(pcfg.get("confirm_ttl_sec", 60.0))
+    ttl = float(pcfg.get("setup_ttl_sec", pcfg.get("confirm_ttl_sec", 180.0)))
     pending = st.get("pending_candidates") or {}
     cleaned = {}
     for mint, rec in pending.items():
@@ -559,44 +540,8 @@ def prune_pending_candidates(st: dict, now_ts: float, pcfg: dict) -> None:
 
 
 def check_pending_confirmation(st: dict, tok: dict, now_ts: float, pcfg: dict) -> tuple[bool, int, str]:
-    """Confirmation 2 ticks consecutifs + maintien du prix (>= 0.99 * first_price_usd)."""
-    req_ticks = int(pcfg.get("confirm_ticks_required", 2))
-    ttl = float(pcfg.get("confirm_ttl_sec", 60.0))
-    hold_ratio = float(pcfg.get("confirm_price_hold_ratio", 0.99))
-    mint = tok["mint"]
-    cur_px = float(tok.get("price_usd") or 0.0)
-    pending = st.setdefault("pending_candidates", {})
-    rec = pending.get(mint)
-
-    if not isinstance(rec, dict) or (now_ts - float(rec.get("first_seen_ts") or 0.0)) > ttl:
-        pending[mint] = {
-            "first_seen_ts": now_ts,
-            "last_seen_ts": now_ts,
-            "first_price_usd": cur_px,
-            "confirm_count": 1,
-        }
-        if req_ticks <= 1:
-            pending.pop(mint, None)
-            return True, 1, "confirmed"
-        return False, 1, f"confirm 1/{req_ticks}"
-
-    first_px = float(rec.get("first_price_usd") or 0.0)
-    if first_px <= 0 or cur_px < first_px * hold_ratio:
-        pending[mint] = {
-            "first_seen_ts": now_ts,
-            "last_seen_ts": now_ts,
-            "first_price_usd": cur_px,
-            "confirm_count": 1,
-        }
-        return False, 1, "price_hold_reset"
-
-    if now_ts > float(rec.get("last_seen_ts") or 0.0):
-        rec["confirm_count"] = int(rec.get("confirm_count") or 1) + 1
-        rec["last_seen_ts"] = now_ts
-    cnt = int(rec.get("confirm_count") or 1)
-    if cnt >= req_ticks:
-        return True, cnt, "confirmed"
-    return False, cnt, f"confirm {cnt}/{req_ticks}"
+    """N'achete qu'apres un repli mesurable puis une reprise confirmee."""
+    return strategy.update_pullback_retest(st, tok, now_ts, pcfg)
 
 
 def compute_quant_metrics(st: dict) -> dict:
@@ -1007,7 +952,9 @@ def evaluate_risk(tok: dict, pcfg: dict, blocked_mints: dict) -> tuple[str, str]
         return "KILL", f"liquidite faible (${tok['liquidity_usd']:,.0f} < ${pcfg['min_liquidity_usd']:,.0f})"
     age_h = tok.get("pair_age_hours")
     min_age_m = float(pcfg.get("min_pair_age_minutes", 5.0))
-    if age_h is not None and (age_h * 60.0) < min_age_m:
+    if age_h is None:
+        return "KILL", "age de paire indisponible (fail-closed)"
+    if age_h * 60.0 < min_age_m:
         return "KILL", f"paire trop jeune ({age_h * 60.0:.1f}m < {min_age_m:.0f}m)"
     if tok["volume_24h"] < pcfg["min_volume_h24_usd"]:
         return "KILL", f"volume 24h faible (${tok['volume_24h']:,.0f})"
@@ -1023,58 +970,8 @@ def evaluate_risk(tok: dict, pcfg: dict, blocked_mints: dict) -> tuple[str, str]
 
 
 def compute_signal_score(tok: dict, is_priority: bool = False) -> int:
-    """Scoring V3 Selective (0-100) : acceleration volume 5m, fraicheur PumpSwap, pression acheteuse."""
-    score = 35.0
-    score += max(-15.0, min(22.0, tok["change_5m"] * 1.1))
-    score += max(-10.0, min(14.0, tok["change_1h"] * 0.18))
-
-    # Acceleration du volume 5m par rapport au rythme 1h
-    va = tok["vol_accel"]
-    if va >= 3.0:
-        score += 16.0
-    elif va >= 2.0:
-        score += 12.0
-    elif va >= 1.5:
-        score += 8.0
-    elif va >= 1.0:
-        score += 3.0
-
-    # Fraicheur de la paire (migrations PumpSwap / paires jeunes)
-    age_h = tok.get("pair_age_hours")
-    if age_h is not None:
-        if (2.0 / 60.0) <= age_h < 6.0:
-            score += 10.0
-        elif 6.0 <= age_h < 24.0:
-            score += 6.0
-        elif 24.0 <= age_h < 72.0:
-            score += 2.0
-
-    # Bonus DEX pump.fun / PumpSwap
-    dex = str(tok.get("dex_id") or "").lower()
-    if "pump" in dex:
-        score += 4.0
-
-    # Pression acheteuse 5m & 1h
-    score += max(-10.0, min(12.0, (tok["buy_ratio_5m"] - 0.5) * 32.0))
-    score += max(-8.0, min(8.0, (tok["buy_ratio_1h"] - 0.5) * 20.0))
-    if tok["buys_5m"] >= 25 and tok["buys_5m"] > tok["sells_5m"]:
-        score += 5.0
-    elif tok["buys_5m"] >= 10 and tok["buys_5m"] > tok["sells_5m"]:
-        score += 3.0
-
-    # Sante liquidite / volume 1h
-    if tok["liquidity_usd"] >= 50000:
-        score += 5.0
-    elif tok["liquidity_usd"] >= 20000:
-        score += 3.0
-    if tok["volume_1h"] >= 25000:
-        score += 5.0
-    elif tok["volume_1h"] >= 8000:
-        score += 3.0
-
-    if is_priority:
-        score += 8.0
-    return max(0, min(100, int(round(score))))
+    """Score de qualite independant des priorites manuelles."""
+    return strategy.score_candidate(tok)
 
 
 def append_ledger_event(ledger: Path, event_type: str, correlation_id: str, payload: dict) -> None:
@@ -1264,7 +1161,10 @@ def add_activity(st: dict, seat: str, action: str, message: str, symbol: str | N
 
 def _prune_recent_trades(st: dict, now_ts: float) -> int:
     cutoff = now_ts - 3600.0
-    st["trade_timestamps"] = [t for t in st.get("trade_timestamps", []) if isinstance(t, (int, float)) and t >= cutoff]
+    st["trade_timestamps"] = [
+        t for t in st.get("trade_timestamps", [])
+        if isinstance(t, (int, float)) and cutoff <= t <= now_ts
+    ]
     return len(st["trade_timestamps"])
 
 
@@ -1928,6 +1828,14 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 detail = "desk HALTED (kill switch actif)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
                 add_activity(st, seat, "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
+            elif _prune_recent_trades(st, now_ts) >= pcfg["max_trades_per_hour"]:
+                detail = "plafond glissant de cinq entrees par heure atteint"
+                cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
+                add_activity(st, "RISK", "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
+            elif len(st["open_positions"]) >= pcfg["max_open_positions"]:
+                detail = "nombre maximum de positions simultanees atteint"
+                cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
+                add_activity(st, "RISK", "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
             elif mint in blocked_mints:
                 detail = "mint bloque par RISK (KILL absolu)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
