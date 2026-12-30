@@ -1267,14 +1267,13 @@ def add_activity(st: dict, seat: str, action: str, message: str, symbol: str | N
 
 
 def _prune_recent_trades(st: dict, now_ts: float) -> int:
-    """Retain current-UTC-day timestamps while returning the rolling-hour count."""
-    utc_day_start = now_ts - (now_ts % 86400.0)
+    """Keep only valid entry timestamps in the rolling 60-minute window."""
     hour_cutoff = now_ts - 3600.0
     st["trade_timestamps"] = [
         t for t in st.get("trade_timestamps", [])
-        if isinstance(t, (int, float)) and utc_day_start <= t <= now_ts
+        if isinstance(t, (int, float)) and hour_cutoff <= t <= now_ts
     ]
-    return sum(1 for t in st["trade_timestamps"] if t >= hour_cutoff)
+    return len(st["trade_timestamps"])
 
 def _partial_close_position(
     cfg: dict, pcfg: dict, st: dict, pos: dict, stage: str, now_ts: float, now_iso: str
