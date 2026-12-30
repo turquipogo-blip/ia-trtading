@@ -134,6 +134,7 @@ DEFAULT_PAPER_CFG = {
     "pullback_min_pct": 0.6,
     "pullback_max_pct": 2.8,
     "pullback_rebound_pct": 0.6,
+    "pullback_reclaim_pct": 0.25,
     "pullback_max_chase_pct": 0.3,
     "setup_ttl_sec": 180.0,
     # Realistic Execution (Pool-Depth Impact + Solana Priority Fee)
@@ -324,6 +325,7 @@ def get_paper_cfg(cfg: dict, overrides: dict | None = None) -> dict:
         "pullback_min_pct": max(0.2, min(5.0, float(merged.get("pullback_min_pct", 0.6)))),
         "pullback_max_pct": max(0.5, min(10.0, float(merged.get("pullback_max_pct", 2.8)))),
         "pullback_rebound_pct": max(0.2, min(5.0, float(merged.get("pullback_rebound_pct", 0.6)))),
+        "pullback_reclaim_pct": max(0.0, min(2.0, float(merged.get("pullback_reclaim_pct", 0.25)))),
         "pullback_max_chase_pct": max(0.0, min(2.0, float(merged.get("pullback_max_chase_pct", 0.3)))),
         "setup_ttl_sec": max(30.0, min(600.0, float(merged.get("setup_ttl_sec", 180.0)))),
         "base_slippage_bps": base_slip,
