@@ -17,7 +17,7 @@ This branch applies conservative defaults and guardrails. It is not a profitabil
 - DexScreener snapshots are not an order book and do not prove executable depth.
 - The current entry logic is still a momentum/confirmation strategy, not a fully validated pullback/retest strategy. A 5m candle snapshot cannot reliably prove a retest without stored intrabar price history.
 - Stop-losses are simulated and cannot guarantee a fill or prevent gaps/liquidations in a live venue.
-- The five-trade limit counts recorded automatic entries in the current UTC day. Manual bot paper-buy commands should be treated as operator overrides and are not represented as a proven daily cap.
+- The five-trade limit counts both automatic entries and manual paper-buy commands in the current UTC day, using the persisted entry timestamps.
 - This branch must remain paper-only. Do not raise leverage based on these code changes.
 
 ## Validation
