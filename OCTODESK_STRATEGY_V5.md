@@ -4,7 +4,7 @@
 1. Discover Solana pairs from the existing DexScreener read-only feed.
 2. Reject unknown pair age, weak liquidity/volume, excessive FDV-to-liquidity, weak transaction-count pressure, and overextended 5-minute moves.
 3. Score candidates using liquidity, turnover, volume acceleration, transaction-count buy ratios, moderate trend, and valuation/liquidity. Manual priority and token youth add no score.
-4. Track each candidate: impulse high → 0.6–2.8% pullback → rebound of at least 0.6% → three distinct observations confirming the rebound. Expired/deep/invalid setups reset.
+4. Track each candidate: impulse high → 0.6–2.8% pullback → rebound of at least 0.6%, reclaim to within 0.25% of the impulse high → three distinct observations holding that reclaim. Expired/deep/invalid setups reset.
 5. Paper entry only after retest confirmation, subject to risk caps and the five-entry rolling hourly ceiling.
 
 ## Data limitations
