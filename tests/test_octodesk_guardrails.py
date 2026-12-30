@@ -1,33 +1,25 @@
-"""Regression tests for OctoDesk's daily paper-entry cap."""
+"""Regression tests for OctoDesk's rolling hourly entry cap."""
 import unittest
 from datetime import datetime, timezone
 
-from octodesk_paper_trader import _count_trades_today, _prune_recent_trades
+from octodesk_paper_trader import _prune_recent_trades
 
 
-class DailyTradeCapTests(unittest.TestCase):
-    def test_counts_only_current_utc_day(self):
+class HourlyTradeCapTests(unittest.TestCase):
+    def test_counts_only_last_hour(self):
         now = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc).timestamp()
-        midnight = datetime(2026, 12, 30, 0, 0, tzinfo=timezone.utc).timestamp()
-        state = {"trade_timestamps": [midnight - 1, midnight, midnight + 60, now, now + 60, "bad"]}
-        self.assertEqual(_count_trades_today(state, now), 3)
+        state = {"trade_timestamps": [now - 3601, now - 1800, now - 60, now]}
+        self.assertEqual(_prune_recent_trades(state, now), 3)
+        self.assertEqual(state["trade_timestamps"], [now - 1800, now - 60, now])
 
     def test_empty_history(self):
-        self.assertEqual(_count_trades_today({}, 1_798_000_000.0), 0)
+        self.assertEqual(_prune_recent_trades({}, 1_798_000_000.0), 0)
 
-    def test_hourly_prune_preserves_daily_history(self):
+    def test_future_and_invalid_timestamps_are_removed(self):
         now = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc).timestamp()
-        three_hours_ago = now - 3 * 3600
-        thirty_minutes_ago = now - 1800
-        state = {"trade_timestamps": [three_hours_ago, thirty_minutes_ago]}
+        state = {"trade_timestamps": [now - 10, now + 60, "bad", None]}
         self.assertEqual(_prune_recent_trades(state, now), 1)
-        self.assertEqual(_count_trades_today(state, now), 2)
-
-    def test_utc_boundary(self):
-        now = datetime(2026, 12, 31, 0, 1, tzinfo=timezone.utc).timestamp()
-        previous_day = datetime(2026, 12, 30, 23, 59, tzinfo=timezone.utc).timestamp()
-        current_day = datetime(2026, 12, 31, 0, 0, tzinfo=timezone.utc).timestamp()
-        self.assertEqual(_count_trades_today({"trade_timestamps": [previous_day, current_day]}, now), 1)
+        self.assertEqual(state["trade_timestamps"], [now - 10])
 
 
 if __name__ == "__main__":
