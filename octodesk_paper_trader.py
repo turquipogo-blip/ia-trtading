@@ -1942,6 +1942,10 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 detail = "desk HALTED (kill switch actif)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
                 add_activity(st, seat, "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
+            elif _count_trades_today(st, now_ts) >= int(pcfg.get("max_trades_per_day", 5)):
+                detail = "plafond quotidien de trades atteint"
+                cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
+                add_activity(st, "RISK", "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
             elif mint in blocked_mints:
                 detail = "mint bloque par RISK (KILL absolu)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
