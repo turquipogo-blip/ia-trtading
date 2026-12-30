@@ -1269,9 +1269,14 @@ def add_activity(st: dict, seat: str, action: str, message: str, symbol: str | N
 
 
 def _prune_recent_trades(st: dict, now_ts: float) -> int:
-    cutoff = now_ts - 3600.0
-    st["trade_timestamps"] = [t for t in st.get("trade_timestamps", []) if isinstance(t, (int, float)) and t >= cutoff]
-    return len(st["trade_timestamps"])
+    """Retain current-UTC-day timestamps while returning the rolling-hour count."""
+    utc_day_start = now_ts - (now_ts % 86400.0)
+    hour_cutoff = now_ts - 3600.0
+    st["trade_timestamps"] = [
+        t for t in st.get("trade_timestamps", [])
+        if isinstance(t, (int, float)) and utc_day_start <= t <= now_ts
+    ]
+    return sum(1 for t in st["trade_timestamps"] if t >= hour_cutoff)
 
 def _count_trades_today(st: dict, now_ts: float) -> int:
     """Count entries since 00:00 UTC; timestamps are persisted in paper state."""
