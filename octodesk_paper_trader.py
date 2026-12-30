@@ -1276,15 +1276,6 @@ def _prune_recent_trades(st: dict, now_ts: float) -> int:
     ]
     return sum(1 for t in st["trade_timestamps"] if t >= hour_cutoff)
 
-def _count_trades_today(st: dict, now_ts: float) -> int:
-    """Count entries since 00:00 UTC; timestamps are persisted in paper state."""
-    utc_day_start = now_ts - (now_ts % 86400.0)
-    return sum(
-        1 for stamp in st.get("trade_timestamps", [])
-        if isinstance(stamp, (int, float)) and utc_day_start <= stamp <= now_ts
-    )
-
-
 def _partial_close_position(
     cfg: dict, pcfg: dict, st: dict, pos: dict, stage: str, now_ts: float, now_iso: str
 ) -> None:
@@ -1945,6 +1936,10 @@ def run_cycle(cfg: dict, st: dict) -> None:
                 detail = "desk HALTED (kill switch actif)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
                 add_activity(st, seat, "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
+            elif _prune_recent_trades(st, now_ts) >= int(pcfg.get("max_trades_per_hour", 5)):
+                detail = "plafond glissant de cinq entrees par heure atteint"
+                cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
+                add_activity(st, "RISK", "BUY_REFUSED", f"BUY PAPER refuse ({mint[:8]}): {detail}")
             elif mint in blocked_mints:
                 detail = "mint bloque par RISK (KILL absolu)"
                 cmd_results.append({"cmd": ctype, "seat": seat, "mint": mint, "status": "refused", "detail": detail, "ts": now_iso})
