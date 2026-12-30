@@ -57,7 +57,7 @@
     "min_buys_5m": 12,
     "min_buy_ratio_5m": 0.62,
     "min_vol_accel": 1.5,
-    "max_trades_per_hour": 2,
+    "max_trades_per_hour": 5,
     "cooldown_minutes": 10,
     "win_cooldown_minutes": 30,
     "loss_cooldown_minutes": 60,
@@ -82,8 +82,7 @@
     "confirm_price_hold_ratio": 0.995,
     "base_slippage_bps": 25,
     "max_impact_bps": 200,
-    "sim_priority_fee_sol": 0.00025,
-    "max_trades_per_day": 5
+    "sim_priority_fee_sol": 0.00025
   },
-  "_comment": "Profil PAPER de validation uniquement: levier x1, risque par trade reduit, maximum 5 entrees/jour et 2 positions simultanees. Les donnees de prix et la simulation ne garantissent pas la rentabilite."
+  "_comment": "Profil PAPER de validation uniquement: levier x1, risque par trade reduit, maximum 5 entrees par heure et 2 positions simultanees. Les donnees de prix et la simulation ne garantissent pas la rentabilite."
 }
