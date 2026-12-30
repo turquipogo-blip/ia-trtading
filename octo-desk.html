@@ -1,1 +1,49 @@
-PLACEHOLDER
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Octo Desk</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131c31;--line:#263451;--muted:#9aabc6;--txt:#edf3ff;--green:#48d597;--red:#ff707a;--amber:#f2c66d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172849 0,#0b1020 55%);color:var(--txt);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+main{max-width:1200px;margin:auto;padding:28px 20px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:24px}
+h1{font-size:26px;margin:0;letter-spacing:.02em}.sub{color:var(--muted);font-size:13px}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--amber);font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:linear-gradient(145deg,#17233b,#111a2d);border:1px solid var(--line);border-radius:15px;padding:18px;min-width:0}.label{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.value{font-size:23px;font-weight:700;margin-top:8px;overflow-wrap:anywhere}.detail{color:var(--muted);font-size:13px;margin-top:5px}.section{margin-top:22px}.section h2{font-size:16px;margin:0 0 12px}.status{font-weight:700}.ok{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;background:#080d18;border:1px solid var(--line);border-radius:12px;padding:14px;color:#c9d8f2;font-size:12px}.footer{margin-top:22px;color:var(--muted);font-size:12px}button{background:#263b60;color:white;border:1px solid #405a85;padding:9px 13px;border-radius:9px;cursor:pointer}button:hover{background:#314b76}
+</style>
+</head>
+<body><main>
+<header class="top"><div><h1>OCTO DESK</h1><div class="sub">Surveillance locale · moteur paper simulé · actualisation automatique</div></div><div style="display:flex;align-items:center;gap:12px"><span class="pill">PAPER / LIVE BLOQUÉ</span><button id="refresh">Actualiser</button></div></header>
+<div class="grid">
+<section class="card"><div class="label">API locale</div><div id="api" class="value">Chargement…</div><div id="apiDetail" class="detail">Vérification du serveur</div></section>
+<section class="card"><div class="label">Connecteur PumpDesk</div><div id="connection" class="value">—</div><div id="connectionDetail" class="detail">En attente des données</div></section>
+<section class="card"><div class="label">Moteur paper</div><div id="paper" class="value">—</div><div id="paperDetail" class="detail">État du moteur</div></section>
+<section class="card"><div class="label">Mode de fonctionnement</div><div id="mode" class="value">—</div><div class="detail">Aucune exécution réelle · aucun wallet connecté</div></section>
+</div>
+<div class="section"><h2>État des processus</h2><div class="grid" id="processes"></div></div>
+<div class="section"><h2>Résumé stratégie et marché</h2><div class="grid" id="metrics"></div></div>
+<div class="section"><h2>Détails techniques (diagnostic)</h2><pre id="details">Récupération des données…</pre></div>
+<div class="footer">Octo Desk · Données locales uniquement · Les performances paper ne garantissent pas la rentabilité réelle. <span id="updated"></span></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function put(id,value,cls){const e=$(id);e.textContent=value??"N/A";e.className="value "+(cls||"")}
+function tile(label,value,detail){return '<section class="card"><div class="label">'+label+'</div><div class="value">'+(value??"N/A")+'</div><div class="detail">'+(detail??"")+'</div></section>'}
+async function refresh(){
+ try{
+  const [health,state]=await Promise.all([fetch('/api/health',{cache:'no-store'}),fetch('/api/state',{cache:'no-store'})]);
+  const h=await health.json(),s=await state.json();
+  put('api',health.ok?'OPÉRATIONNEL':'ERREUR',health.ok?'ok':'bad');$('apiDetail').textContent=h.host+':'+h.port;
+  put('connection',s.connection||'INCONNU',s.connection==='CONNECTED'?'ok':s.connection==='DATA STALE'?'warn':'bad');$('connectionDetail').textContent=s.connection_message||'';
+  const p=s.paper||{};const paperOn=p.enabled!==false && p.status!=='stopped';
+  put('paper',p.status|| (s.pids?.paper?.pid?'PROCESSUS ACTIF':'NON CONFIRMÉ'),s.pids?.paper?.pid?'ok':'warn');
+  $('paperDetail').textContent=p.message||p.mode||'Simulation uniquement — vérifie le journal si le moteur ne répond pas';
+  put('mode',h.mode_label||h.engagement||'—','');
+  $('processes').innerHTML=tile('Serveur API',s.pids?.server?.pid||'Non détecté','PID')+tile('Connecteur',s.pids?.bridge?.pid||'Non détecté','PID')+tile('Paper trader',s.pids?.paper?.pid||'Non détecté','PID');
+  const b=s.bridge||{},q=b.quant_metrics||p.quant_metrics||{},reg=b.market_regime||p.market_regime||{};
+  $('metrics').innerHTML=tile('Régime marché',reg.label||reg.regime||'N/A','Classification disponible si calculée')+tile('Positions ouvertes',p.open_positions??p.positions_open??'N/A','Paper')+tile('PnL simulé',p.pnl_label||p.realized_pnl||'N/A','Ne représente pas un résultat réel')+tile('Dernier snapshot',b.updated_at_utc||'N/A','UTC');
+  $('details').textContent=JSON.stringify({health:h,connection:s.connection,connection_message:s.connection_message,safety:s.safety,processes:s.pids,paper:s.paper,bridge_summary:{updated_at_utc:b.updated_at_utc,sequence:b.sequence,errors:b.errors,doctor:b.doctor,ledger:b.ledger,quant_metrics:q,market_regime:reg}},null,2);
+  $('updated').textContent=' · Mis à jour '+new Date().toLocaleTimeString('fr-FR');
+ }catch(e){put('api','HORS LIGNE','bad');$('apiDetail').textContent='Impossible de lire l’API locale';$('details').textContent=String(e)}
+}
+$('refresh').addEventListener('click',refresh);refresh();setInterval(refresh,5000);
+</script></body></html>
