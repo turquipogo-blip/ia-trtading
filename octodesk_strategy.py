@@ -101,6 +101,7 @@ def update_pullback_retest(state: dict, tok: dict, now_ts: float, cfg: dict) -> 
     minimum = _number(cfg.get("pullback_min_pct"), 0.6)
     maximum = max(minimum, _number(cfg.get("pullback_max_pct"), 2.8))
     rebound_required = _number(cfg.get("pullback_rebound_pct"), 0.6)
+    reclaim_gap = _number(cfg.get("pullback_reclaim_pct"), 0.25)
     max_chase = _number(cfg.get("pullback_max_chase_pct"), 0.3)
     required_ticks = max(2, int(_number(cfg.get("confirm_ticks_required"), 3)))
     rec = pending.get(mint)
@@ -150,7 +151,8 @@ def update_pullback_retest(state: dict, tok: dict, now_ts: float, cfg: dict) -> 
     low = min(low, price)
     rec["pullback_low_price"] = low
     rebound = ((price - low) / low) * 100.0 if low > 0 else 0.0
-    if rebound >= rebound_required and price <= high * (1.0 + max_chase / 100.0):
+    reclaimed = price >= high * (1.0 - reclaim_gap / 100.0)
+    if rebound >= rebound_required and reclaimed and price <= high * (1.0 + max_chase / 100.0):
         rec["confirm_count"] = int(_number(rec.get("confirm_count"))) + 1
     else:
         rec["confirm_count"] = 0
