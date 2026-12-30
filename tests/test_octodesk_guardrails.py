@@ -2,7 +2,7 @@
 import unittest
 from datetime import datetime, timezone
 
-from octodesk_paper_trader import _count_trades_today
+from octodesk_paper_trader import _count_trades_today, _prune_recent_trades
 
 
 class DailyTradeCapTests(unittest.TestCase):
@@ -14,6 +14,14 @@ class DailyTradeCapTests(unittest.TestCase):
 
     def test_empty_history(self):
         self.assertEqual(_count_trades_today({}, 1_798_000_000.0), 0)
+
+    def test_hourly_prune_preserves_daily_history(self):
+        now = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc).timestamp()
+        three_hours_ago = now - 3 * 3600
+        thirty_minutes_ago = now - 1800
+        state = {"trade_timestamps": [three_hours_ago, thirty_minutes_ago]}
+        self.assertEqual(_prune_recent_trades(state, now), 1)
+        self.assertEqual(_count_trades_today(state, now), 2)
 
     def test_utc_boundary(self):
         now = datetime(2026, 12, 31, 0, 1, tzinfo=timezone.utc).timestamp()
