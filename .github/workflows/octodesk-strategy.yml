@@ -1,0 +1,23 @@
+name: OctoDesk strategy tests
+
+on:
+  push:
+    branches: [main]
+    paths: ["octodesk_paper_trader.py","octodesk_strategy.py","config*.json","tests/**",".github/workflows/octodesk-strategy.yml"]
+  pull_request:
+    paths: ["octodesk_paper_trader.py","octodesk_strategy.py","config*.json","tests/**",".github/workflows/octodesk-strategy.yml"]
+
+jobs:
+  strategy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate configuration JSON
+        run: python -m json.tool config.json >/dev/null && python -m json.tool config.example.json >/dev/null
+      - name: Compile engine and strategy
+        run: python -m py_compile octodesk_common.py octodesk_paper_trader.py octodesk_strategy.py
+      - name: Run strategy tests
+        run: python -m unittest discover -s tests -v
